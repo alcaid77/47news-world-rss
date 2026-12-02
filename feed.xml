@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>47NEWS 世界新闻</title>
+    <link>https://raw.githubusercontent.com/alcaid77/47news-world-rss/refs/heads/main/feed.xml</link>
+    <description>47NEWS世界栏目最新新闻</description>
+    <atom:link href="https://raw.githubusercontent.com/alcaid77/47news-world-rss/refs/heads/main/feed.xml" rel="self"/>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>ja</language>
+    <lastBuildDate>Wed, 02 Dec 2026 09:56:29 +0000</lastBuildDate>
+    <item>
+      <title>習主席、訪米前に中朝団結示す 対トランプ氏の外交カードに</title>
+      <link>https://www.47news.jp/15316739.html</link>
+      <description>【北京共同】中国の習近平国家主席は1日、初めて国賓として中国を訪れた北朝鮮の金正恩朝鮮労働党総書記との会談で中朝の団結を確認した。習氏は今月中旬に訪米し今年4度目の米中首脳会談に臨む予定。金氏との強 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15316739.html</guid>
+    </item>
+    <item>
+      <title>米上院民主トップに穏健派現職 シューマー氏、急進左派退ける</title>
+      <link>https://www.47news.jp/15316619.html</link>
+      <description>【ワシントン共同】米民主党は1日、来年1月3日発足の新議会で多数派となる上院の党トップ、院内総務を決める選挙を実施し、穏健派チャック・シューマー議員（76）が再選された。11月の中間選挙で台頭した急 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15316619.html</guid>
+    </item>
+    <item>
+      <title>中国、宇宙兵器の試験実施か 10月、人工衛星攻撃能力</title>
+      <link>https://www.47news.jp/15317310.html</link>
+      <description>【ワシントン共同】ロイター通信は11月30日、中国が地球の軌道上で宇宙配備型兵器の試験を10月下旬に実施していたと報じた。ミサイルや飛翔体を発射して人工衛星を攻撃する兵器システムの一部だとしている。 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15317310.html</guid>
+    </item>
+    <item>
+      <title>慰安婦少女像の除幕中止 南ア、アフリカ初の設置</title>
+      <link>https://www.47news.jp/15316790.html</link>
+      <description>【ナイロビ共同】南アフリカ・ケープタウンで、1日に予定されていた旧日本軍の従軍慰安婦問題を象徴する少女像の除幕式が中止された。設置を主導していた地元市民団体関係者は取材に「開催できなくなった」と話し ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15316790.html</guid>
+    </item>
+    <item>
+      <title>米、日本の防衛費増額を期待 当局者「責任に見合う規模を」</title>
+      <link>https://www.47news.jp/15317474.html</link>
+      <description>【ワシントン共同】米国防総省当局者は1日、日本政府が調整している5年間の防衛費総額について、増額を期待する姿勢を示した。「日本の防衛投資は、太平洋地域のリーダーとして担う責任の範囲と規模に見合ったも ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15317474.html</guid>
+    </item>
+    <item>
+      <title>今年の米人口「史上初」減少も 移民流入減少が要因</title>
+      <link>https://www.47news.jp/15317498.html</link>
+      <description>【ワシントン共同】米シンクタンク、ブルッキングズ研究所は1日、2026年の米国の人口が減少に転じる可能性があるとする分析を公表した。トランプ政権の厳格な政策で移民流入が減少したことが要因。米紙ワシン ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15317498.html</guid>
+    </item>
+    <item>
+      <title>トランプ氏の「介入」けん制 マクロン氏、仏大統領選巡り</title>
+      <link>https://www.47news.jp/15317649.html</link>
+      <description>【パリ共同】フランスのマクロン大統領は11月30日、米ニュースサイト、ポリティコとのインタビューで、来春のフランス大統領選を巡り、トランプ米大統領に対し「介入しない方がよい」とけん制した。トランプ氏 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15317649.html</guid>
+    </item>
+    <item>
+      <title>「核大国横暴、許さない」 被団協の浜住さんが演説</title>
+      <link>https://www.47news.jp/15317620.html</link>
+      <description>【ニューヨーク共同】米ニューヨークの国連本部で開催中の核兵器禁止条約の第1回再検討会議の一般討論で1日、日本原水爆被害者団体協議会（被団協）事務局長で胎内被爆者の浜住治郎さん（80）が演説した。「核 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15317620.html</guid>
+    </item>
+    <item>
+      <title>【独自】「核の危機に対抗」決意 抑止論は「誤り」と異議</title>
+      <link>https://www.47news.jp/15317757.html</link>
+      <description>【ニューヨーク共同】米ニューヨークの国連本部で開催中の核兵器禁止条約の第1回再検討会議が採択を目指す政治宣言の草案が1日、判明した。「核の危機の高まりに立ち向かう揺るぎない決意」を再確認し、核抑止は ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15317757.html</guid>
+    </item>
+    <item>
+      <title>【速報】エヌビディアCEOの非公開聴取が終了</title>
+      <link>https://www.47news.jp/15318351.html</link>
+      <description>【ワシントン共同】米下院外交委員会などによる半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）への非公開聴取が1日、終了した。米メディアによると、休憩などを挟み11時間超にわたって断 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15318351.html</guid>
+    </item>
+    <item>
+      <title>【速報】米下院外交委員長がフアン氏回答に不満表明</title>
+      <link>https://www.47news.jp/15318357.html</link>
+      <description>【ワシントン共同】米下院外交委員会のマスト委員長は1日、半導体大手エヌビディアのフアン最高経営責任者（CEO）が聴取で「覚えていない」と繰り返し、求めていた回答の全ては得られなかったと不満を記者団に ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15318357.html</guid>
+    </item>
+    <item>
+      <title>韓国、非常戒厳から2年 政治の二極化を解消するには 成均館大の趙教授に聞く</title>
+      <link>https://www.47news.jp/15318576.html</link>
+      <description>韓国の尹錫悦（ユンソンニョル）前大統領が「非常戒厳」を宣言してから、3日で2年となる。戒厳に立ち向かった市民の力を次世代にどう引き継ぎ、今も残る社会の分断をどう乗り越えればいいのか。成均館大政治外交 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15318576.html</guid>
+    </item>
+    <item>
+      <title>【速報】フアン氏、半導体の利用者把握せず</title>
+      <link>https://www.47news.jp/15318599.html</link>
+      <description>【ワシントン共同】米下院外交委員会のマスト委員長は1日、エヌビディアのフアン最高経営責任者（CEO）は同 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15318599.html</guid>
+    </item>
+    <item>
+      <title>【速報】北朝鮮第1副首相がロシア訪問へ</title>
+      <link>https://www.47news.jp/15318912.html</link>
+      <description>【平壌、北京共同】北朝鮮の金徳訓第1副首相率いる政府代表団がロシアを訪れるため ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15318912.html</guid>
+    </item>
+    <item>
+      <title>フアン氏、半導体の中国流出否定 不倫相手に「機密渡さず」</title>
+      <link>https://www.47news.jp/15316413.html</link>
+      <description>【ワシントン共同】米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）は1日、同社の先端半導体の中国流出疑惑を巡って、米下院の委員会による非公開の聴取に臨んだ。事前に公表した声明で、 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15316413.html</guid>
+    </item>
+    <item>
+      <title>米商務長官、公聴会出席拒否 エヌビディア疑惑で責任論</title>
+      <link>https://www.47news.jp/15318358.html</link>
+      <description>【ワシントン共同】米議会上院の銀行住宅都市委員会のスコット委員長は1日、ラトニック商務長官が委員会の公聴会への出席を拒否したとXで明らかにした。強制力を持つ召喚状の発出も示唆した。ラトニック氏を巡っ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15318358.html</guid>
+    </item>
+    <item>
+      <title>【速報】中国主席、北朝鮮との交流を重視</title>
+      <link>https://www.47news.jp/15319635.html</link>
+      <description>【北京共同】新華社電によると、中国の習近平国家主席は2日、共産党指導部が執務する北京の中南海に北朝鮮 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15319635.html</guid>
+    </item>
+    <item>
+      <title>【速報】中朝関係「新たな歴史的高みへ」と金正恩氏</title>
+      <link>https://www.47news.jp/15319640.html</link>
+      <description>【北京共同】北朝鮮の金正恩朝鮮労働党総書記は2日、中国の習近平国家主席との茶会で、中 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15319640.html</guid>
+    </item>
+    <item>
+      <title>【速報】金正恩氏が北京出発の情報と外交筋</title>
+      <link>https://www.47news.jp/15319774.html</link>
+      <description>【北京共同】複数の外交筋によると、北朝鮮の金正恩朝鮮労働党総書記が2日午後、列車で北京 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15319774.html</guid>
+    </item>
+    <item>
+      <title>米フロリダで21件目死刑執行 州史上最多、全米の過半数</title>
+      <link>https://www.47news.jp/15320563.html</link>
+      <description>【ニューヨーク共同】米南部フロリダ州で1日、1992年に銀行に押し入り警察官を射殺した罪で収監されていたリカルド・ゴンサレス死刑囚（56）に、薬物注射による刑が執行された。同州での今年の死刑執行は2 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15320563.html</guid>
+    </item>
+    <item>
+      <title>【速報】円下落、一時161円台</title>
+      <link>https://www.47news.jp/15320429.html</link>
+      <description>2日の外国為替市場で円相場が対ドルで下落し、一時1ドル＝161円台を ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15320429.html</guid>
+    </item>
+    <item>
+      <title>【速報】社会心理学者の加藤諦三さん死去</title>
+      <link>https://www.47news.jp/15320529.html</link>
+      <description>ニッポン放送のラジオ番組「テレフォン人生相談」のパーソナリティーを50年以上務めた早稲田大名誉教 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15320529.html</guid>
+    </item>
+    <item>
+      <title>【速報】踏切非常ボタン押した疑い、撮り鉄2人逮捕</title>
+      <link>https://www.47news.jp/15320544.html</link>
+      <description>新潟県村上市のJR羽越線の踏切で、緊急性がないのに非常停止ボタンを押したとして、県警が威力業務妨害容疑で男2人を逮捕したことが2日、捜査関係者への取材で分かった。2人は「撮り鉄」で、列車を撮影する目 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15320544.html</guid>
+    </item>
+    <item>
+      <title>【速報】AI規制見直しの工程表、来春までに策定</title>
+      <link>https://www.47news.jp/15320669.html</link>
+      <description>政府は2日、人工知能（AI）の活用を妨げる法令の規制や制度の見直しに向けた工程表を、20 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15320669.html</guid>
+    </item>
+    <item>
+      <title>【速報】SNS利用の一律年齢制限見送りへ</title>
+      <link>https://www.47news.jp/15320754.html</link>
+      <description>子どものSNS利用を巡り、こども家庭庁は、年齢による一律制限の導入を見送る方向で調整に入った。導入が進む海外の事例を踏まえ、有識者会議で是非を議論したが、慎重な意見が相次いでいた。関係者が2日、明ら ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15320754.html</guid>
+    </item>
+  </channel>
+</rss>
