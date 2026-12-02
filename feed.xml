@@ -8,13 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:28:51 +0000</lastBuildDate>
-    <item>
-      <title>【速報】北朝鮮第1副首相がロシア訪問へ</title>
-      <link>https://www.47news.jp/15318912.html</link>
-      <description>【平壌、北京共同】北朝鮮の金徳訓第1副首相率いる政府代表団がロシアを訪れるため ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15318912.html</guid>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 20:05:00 +0000</lastBuildDate>
     <item>
       <title>フアン氏、半導体の中国流出否定 不倫相手に「機密渡さず」</title>
       <link>https://www.47news.jp/15316413.html</link>
@@ -124,12 +118,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15321346.html</guid>
     </item>
     <item>
-      <title>【速報】NY円、161円08～18銭</title>
-      <link>https://www.47news.jp/15321630.html</link>
-      <description>【ニューヨーク共同】2日のニューヨーク外国為替市場の円相場は午前8時40分現在 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15321630.html</guid>
-    </item>
-    <item>
       <title>【速報】日米財務相、3日夜にオンライン会談へ</title>
       <link>https://www.47news.jp/15321783.html</link>
       <description>片山さつき財務相と米国のベセント財務長官が3日夜にオンラインで会談することが2日、分か ...</description>
@@ -152,6 +140,12 @@
       <link>https://www.47news.jp/15321846.html</link>
       <description>【ハーグ共同】中曽根康隆外務副大臣は2日、国際刑事裁判所（ICC）締約国会議で演説し、最大の分担金拠出国である日本が来年分の分担金を年内に拠出する方針について「法の支配に対する揺るぎない支援の証しだ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15321846.html</guid>
+    </item>
+    <item>
+      <title>【速報】ロ軍の攻撃で24人死亡90人負傷</title>
+      <link>https://www.47news.jp/15321940.html</link>
+      <description>【キーウ共同】ロシア軍は2日、ウクライナ首都キーウや東部ハルキウ州など各地を無人機やミサイルで攻 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15321940.html</guid>
     </item>
   </channel>
 </rss>
