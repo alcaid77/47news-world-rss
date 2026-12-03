@@ -8,13 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:06:38 +0000</lastBuildDate>
-    <item>
-      <title>中国軍「日本挑発」に対応 東シナ海上空、異例名指し</title>
-      <link>https://www.47news.jp/15321434.html</link>
-      <description>【北京共同】中国軍で台湾方面を管轄する東部戦区の報道官は2日、東シナ海の上空で最近、戦闘即応パトロールを実施したと発表した。「日本側が行った一連の権利侵害や挑発行為への必要な対応だ」とした。具体的な ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15321434.html</guid>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 20:02:09 +0000</lastBuildDate>
     <item>
       <title>中国の前地方幹部に無期懲役判決 内モンゴル自治区</title>
       <link>https://www.47news.jp/15321600.html</link>
@@ -154,12 +148,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15326840.html</guid>
     </item>
     <item>
-      <title>【速報】「高い警戒感で日米連携」と片山氏</title>
-      <link>https://www.47news.jp/15326926.html</link>
-      <description>片山さつき財務相は、日米財務相会談に関し「為替を含む市場の動向について高い警戒 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15326926.html</guid>
-    </item>
-    <item>
       <title>【速報】NY株、反落して始まる</title>
       <link>https://www.47news.jp/15326927.html</link>
       <description>【ニューヨーク共同】3日のニューヨーク株式市場のダウ工業株30種平均は反落し、午前9 ...</description>
@@ -182,6 +170,12 @@
       <link>https://www.47news.jp/15326974.html</link>
       <description>【ワシントン共同】米半導体大手エヌビディアのフアン最高経営責任者は3日の上院委員会の公聴会で「エヌビディアの半導体を搭載したコンピューターが密輸されていると思う」と語った。フアン氏が密輸の実態を認め ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15326974.html</guid>
+    </item>
+    <item>
+      <title>【速報】フアン氏の米上院委員会による公聴会終了</title>
+      <link>https://www.47news.jp/15327012.html</link>
+      <description>【ワシントン共同】米議会上院の銀行住宅都市委員会が開催した米半導体大手エヌビデ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15327012.html</guid>
     </item>
   </channel>
 </rss>
