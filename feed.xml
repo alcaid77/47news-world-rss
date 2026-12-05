@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 01:32:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:07:33 +0000</lastBuildDate>
     <item>
       <title>「小さなプーチン」継承を危惧 ロシアの国営放送辞した映画監督</title>
       <link>https://www.47news.jp/15329890.html</link>
@@ -20,12 +20,6 @@
       <link>https://www.47news.jp/15326191.html</link>
       <description>【北京共同】中国外務省の毛寧報道局長は3日の記者会見で、中国軍が東シナ海の上空で戦闘即応パトロールを実施した件を巡り「最近の日本側による海空域での権益侵害や挑発行為について、中国側は既に申し入れをし ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15326191.html</guid>
-    </item>
-    <item>
-      <title>米イラン再協議仲介に意欲 パキスタン首相</title>
-      <link>https://www.47news.jp/15332440.html</link>
-      <description>【イスラマバード共同】パキスタンのシャリフ首相は4日、訪問先のイランの首都テヘランで「米国とイランを招待し、協議を開く用意がある」と述べ、仲介国として紛争の解決に向け外交努力を続ける意向を示した。パ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15332440.html</guid>
     </item>
     <item>
       <title>マンジャロ求め対馬殺到 韓国政府が持ち帰り容認</title>
@@ -82,6 +76,12 @@
       <guid isPermaLink="false">https://www.47news.jp/15332765.html</guid>
     </item>
     <item>
+      <title>【速報】米戦闘機がホルムズ海峡付近で墜落と報道</title>
+      <link>https://www.47news.jp/15333087.html</link>
+      <description>【ワシントン共同】米紙ウォールストリート・ジャーナルは4日、米軍のF16戦闘機が同日にホルムズ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15333087.html</guid>
+    </item>
+    <item>
       <title>「英仏が戦闘長期化画策」 ロシア偽情報、交渉排除目的か</title>
       <link>https://www.47news.jp/15332514.html</link>
       <description>【ロンドン共同】ロシア国営メディアは4日までに、英仏首脳がウクライナ侵攻を巡って電話会談し、戦闘長期化を画策していた記録があると報じた。英仏両政府は荒唐無稽な偽情報だと否定。英仏の脅威を印象付けたり ...</description>
@@ -106,12 +106,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15333138.html</guid>
     </item>
     <item>
-      <title>米軍F16戦闘機が墜落 ホルムズ海峡付近で</title>
-      <link>https://www.47news.jp/15332783.html</link>
-      <description>【ワシントン共同】米紙ウォールストリート・ジャーナルは4日、米軍のF16戦闘機が同日にホルムズ海峡付近で墜落したと伝えた。米軍は無人艇を使ってパイロットを救助したといい、原因を調べている。イランによ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15332783.html</guid>
-    </item>
-    <item>
       <title>香港政府、日本歌手出演に圧力 音楽イベントで「会場貸さず」</title>
       <link>https://www.47news.jp/15333231.html</link>
       <description>【香港共同】4日に始まった香港最大の野外音楽イベントを巡り、会場を所有する香港政府が主催者側に日本のアーティストを招いたら場所を貸さないと伝え、圧力をかけていたことが5日分かった。イベント関係者が明 ...</description>
@@ -124,10 +118,16 @@
       <guid isPermaLink="false">https://www.47news.jp/15333500.html</guid>
     </item>
     <item>
-      <title>【速報】米戦闘機がホルムズ海峡付近で墜落と報道</title>
-      <link>https://www.47news.jp/15333087.html</link>
-      <description>【ワシントン共同】米紙ウォールストリート・ジャーナルは4日、米軍のF16戦闘機が同日にホルムズ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15333087.html</guid>
+      <title>フアン氏「記憶にない」138回 「分からない」122回、米議会</title>
+      <link>https://www.47news.jp/15333578.html</link>
+      <description>【ワシントン共同】米下院外交委員会などは4日、1日に実施した米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）の非公開聴取の議事録を公表した。委員会によると、フアン氏は質問に対し1 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15333578.html</guid>
+    </item>
+    <item>
+      <title>米軍F16戦闘機、撃墜か ホルムズ海峡付近、操縦士は救助</title>
+      <link>https://www.47news.jp/15332783.html</link>
+      <description>【ワシントン共同】米紙ウォールストリート・ジャーナルは4日、米軍のF16戦闘機が同日にエネルギー輸送の要衝ホルムズ海峡付近で墜落したと伝えた。米軍は無人艇を使ってパイロットを救助したといい、原因を調 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15332783.html</guid>
     </item>
     <item>
       <title>【速報】墜落F16のパイロットは無事と米大統領</title>
@@ -152,6 +152,12 @@
       <link>https://www.47news.jp/15333557.html</link>
       <description>【ワシントン共同】米下院が4日公表した1日の非公開聴取の議事録によると、半導体大手のエヌビディアのフアン最高経営責任者（CEO）は質問に対し、138回「思い出せない」、122回「分からない」とそれぞ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15333557.html</guid>
+    </item>
+    <item>
+      <title>【速報】ホンダ社長に49歳の四竈取締役</title>
+      <link>https://www.47news.jp/15333617.html</link>
+      <description>ホンダが四竈真人取締役（49）を社長に昇格させる人事を固めたことが5日、分かった。中国勢の台頭など自動車 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15333617.html</guid>
     </item>
   </channel>
 </rss>
