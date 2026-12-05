@@ -8,13 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:20:30 +0000</lastBuildDate>
-    <item>
-      <title>「小さなプーチン」継承を危惧 ロシアの国営放送辞した映画監督</title>
-      <link>https://www.47news.jp/15329890.html</link>
-      <description>ウクライナ侵攻後にロシアの国営放送を辞し、フランスで事実上の亡命生活を送る映画監督ジャンナ・アガラコワさん（60）が4日までに取材に応じ、プーチン政権後のロシアについて「思考や行動様式が（プーチン大 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15329890.html</guid>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 09:00:41 +0000</lastBuildDate>
     <item>
       <title>中国、日本に申し入れ 東シナ海、是正要求</title>
       <link>https://www.47news.jp/15326191.html</link>
@@ -26,18 +20,6 @@
       <link>https://www.47news.jp/7733685.html</link>
       <description>ロシアのウクライナ侵攻後、ロシアが通常兵器のみならず、核戦力を使用することに対する懸念が高まっている。ロシアが万が一にも核戦力を行使した場合、米国はどのような対応を取るのか。実は米国はバイデン大統領 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/7733685.html</guid>
-    </item>
-    <item>
-      <title>元米補佐官に禁錮6月 ボルトン氏、機密情報保持</title>
-      <link>https://www.47news.jp/15332765.html</link>
-      <description>【ワシントン共同】米東部メリーランド州の連邦地裁は4日、機密情報の扱いに関する罪などに問われたボルトン元大統領補佐官に禁錮6月の実刑判決を言い渡した。AP通信が伝えた。ボルトン氏は罪状の一部を認める ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15332765.html</guid>
-    </item>
-    <item>
-      <title>【速報】米戦闘機がホルムズ海峡付近で墜落と報道</title>
-      <link>https://www.47news.jp/15333087.html</link>
-      <description>【ワシントン共同】米紙ウォールストリート・ジャーナルは4日、米軍のF16戦闘機が同日にホルムズ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15333087.html</guid>
     </item>
     <item>
       <title>「英仏が戦闘長期化画策」 ロシア偽情報、交渉排除目的か</title>
@@ -136,10 +118,10 @@
       <guid isPermaLink="false">https://www.47news.jp/15334573.html</guid>
     </item>
     <item>
-      <title>【速報】米軍が嘉手納基地で降下訓練実施</title>
-      <link>https://www.47news.jp/15334045.html</link>
-      <description>米軍は5日、沖縄県嘉手納町などにある嘉手納基地で、パラシュート降下訓練を実施した。例外的 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15334045.html</guid>
+      <title>報道官にウォルツ国連大使起用へ トランプ氏発表、「返り咲き」</title>
+      <link>https://www.47news.jp/15334815.html</link>
+      <description>【ワシントン共同】トランプ米大統領は4日、空席となっているホワイトハウス報道官にマイク・ウォルツ国連大使を起用するとSNSで発表した。来年1月1日に就任する。ウォルツ氏は第2次トランプ政権発足直後、 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15334815.html</guid>
     </item>
     <item>
       <title>【速報】オマーン沖でF16操縦士が緊急脱出と米軍</title>
@@ -164,6 +146,12 @@
       <link>https://www.47news.jp/15334479.html</link>
       <description>国民民主党は5日、来春の大阪市議選で日本維新の会から離党した市議2人を擁立すると発 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15334479.html</guid>
+    </item>
+    <item>
+      <title>【速報】イラン軍事当局、米戦闘機撃墜を否定</title>
+      <link>https://www.47news.jp/15334858.html</link>
+      <description>【テヘラン共同】イラン軍事当局は5日、ホルムズ海峡付近で墜落した米軍のF16戦闘機について、友 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15334858.html</guid>
     </item>
   </channel>
 </rss>
