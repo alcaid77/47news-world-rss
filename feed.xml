@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:14:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:20:43 +0000</lastBuildDate>
     <item>
       <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
       <link>https://www.47news.jp/14542276.html</link>
@@ -20,12 +20,6 @@
       <link>https://www.47news.jp/15333231.html</link>
       <description>【香港共同】4日に始まった香港最大の野外音楽イベントを巡り、会場を所有する香港政府が主催者側に日本のアーティストを招いたら場所を貸さないと伝え、圧力をかけていたことが5日分かった。イベント関係者が明 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15333231.html</guid>
-    </item>
-    <item>
-      <title>パキスタン、襲撃で5人死亡 鉱山施設、外国人ら人質か</title>
-      <link>https://www.47news.jp/15335379.html</link>
-      <description>【イスラマバード共同】パキスタン南西部バルチスタン州政府は5日、鉱山開発事業の関連施設が武装勢力に襲撃され、民間人ら5人が死亡したと発表した。外国人ら約20人を人質に立てこもっているとみられ、治安部 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15335379.html</guid>
     </item>
     <item>
       <title>【速報】ロシア兵の死亡は60万人超と英長官</title>
@@ -142,34 +136,40 @@
       <guid isPermaLink="false">https://www.47news.jp/15337853.html</guid>
     </item>
     <item>
-      <title>【速報】酒気帯び運転容疑で在沖縄米兵を逮捕</title>
-      <link>https://www.47news.jp/15336796.html</link>
-      <description>沖縄県警は6日、北谷町で酒気帯び運転をしたとして、道交法違反（酒気帯び運転）の疑いで、米軍キ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15336796.html</guid>
+      <title>神埼中と千代田中の生徒が韓国霊岩郡を訪問 姉妹校の絆深める 皿作りや伝統衣装着付けなど体験</title>
+      <link>https://www.47news.jp/15338114.html</link>
+      <description>神埼市の神埼中、千代田中の生徒が11月25～27日の3日間、韓国霊岩（ヨンアム）郡の姉妹校を訪れた。伝統衣装の着用や皿作りを体験し、異文化に触れながら親睦を深めた。 神埼中の15人が訪れた朗州（ナン ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15338114.html</guid>
     </item>
     <item>
-      <title>【速報】前橋でクマに襲われ2人けが</title>
-      <link>https://www.47news.jp/15336812.html</link>
-      <description>前橋市によると、同市で6日、男女2人がクマに襲われ、けがをした。11月下旬に市街地の地下水路に入ったクマとみられる。水路の開口部に箱わなを設置し、捕獲しようとしていたが、一部が壊されているのが確認さ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15336812.html</guid>
+      <title>【速報】被団協代表団が羽田空港到着</title>
+      <link>https://www.47news.jp/15338000.html</link>
+      <description>米ニューヨークの国連本部で開かれていた核兵器禁止条約第1回再検討会議に参加し ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15338000.html</guid>
     </item>
     <item>
-      <title>【速報】愛知の路上に高齢女性遺体</title>
-      <link>https://www.47news.jp/15337172.html</link>
-      <description>6日午前3時55分ごろ、愛知県豊田市の路上で、全身血だらけの高齢女性が倒れているのが見つかった。 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15337172.html</guid>
+      <title>【速報】中国船2隻が尖閣周辺の領海出る</title>
+      <link>https://www.47news.jp/15338083.html</link>
+      <description>第11管区海上保安本部によると、沖縄県・尖閣諸島周辺の領海に侵入していた中国海警 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15338083.html</guid>
     </item>
     <item>
-      <title>【速報】福岡国際マラソンが悪天候で中止</title>
-      <link>https://www.47news.jp/15337298.html</link>
-      <description>福岡国際マラソン実行委員会は6日、大雨による悪天候の影響により、同日開 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15337298.html</guid>
+      <title>【速報】男子ゴルフ最終戦は勝俣が優勝</title>
+      <link>https://www.47news.jp/15338086.html</link>
+      <description>男子ゴルフの今季最終戦、日本シリーズJTカップは6日、東京よみうりCCで最終ラ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15338086.html</guid>
     </item>
     <item>
-      <title>【速報】米軍が嘉手納基地で2日連続の降下訓練</title>
-      <link>https://www.47news.jp/15337660.html</link>
-      <description>米軍は6日、沖縄県嘉手納町などにある嘉手納基地で、5日に続きパラシュート降下訓練を実施した。例 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15337660.html</guid>
+      <title>【速報】日銀、今月利上げ方針を政府に伝達</title>
+      <link>https://www.47news.jp/15338106.html</link>
+      <description>日銀が17、18日に開く次回の金融政策決定会合で、政策金利を現在の1.25％程度 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15338106.html</guid>
+    </item>
+    <item>
+      <title>【速報】前橋市のクマ、緊急銃猟で捕獲</title>
+      <link>https://www.47news.jp/15338107.html</link>
+      <description>前橋市によると、6日午後、市内でクマ1頭を緊急銃猟で捕獲した ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15338107.html</guid>
     </item>
   </channel>
 </rss>
