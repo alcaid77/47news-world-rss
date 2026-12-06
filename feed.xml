@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:19:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:59:00 +0000</lastBuildDate>
     <item>
       <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
       <link>https://www.47news.jp/14542276.html</link>
@@ -20,12 +20,6 @@
       <link>https://www.47news.jp/15333231.html</link>
       <description>【香港共同】4日に始まった香港最大の野外音楽イベントを巡り、会場を所有する香港政府が主催者側に日本のアーティストを招いたら場所を貸さないと伝え、圧力をかけていたことが5日分かった。イベント関係者が明 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15333231.html</guid>
-    </item>
-    <item>
-      <title>【速報】パキスタン鉱山施設襲撃で5人死亡</title>
-      <link>https://www.47news.jp/15335163.html</link>
-      <description>【イスラマバード共同】パキスタン南西部バルチスタン州政府は5日、鉱山開発事業の関連施設への武装勢力による襲撃で、民間人ら5人が死亡したと発表した。外国人ら約20人を人質に立てこもっているとみられる。</description>
-      <guid isPermaLink="false">https://www.47news.jp/15335163.html</guid>
     </item>
     <item>
       <title>北海道新聞記者の解放に全力 武藤駐ロシア大使が離任会見</title>
@@ -100,6 +94,12 @@
       <guid isPermaLink="false">https://www.47news.jp/15336264.html</guid>
     </item>
     <item>
+      <title>【速報】米国防長官、日本の防衛費増額期待</title>
+      <link>https://www.47news.jp/15336520.html</link>
+      <description>【ワシントン共同】ヘグセス米国防長官は5日、西部カリフォルニア州で開かれた国防関連会合で演説し、日本の防衛費増額に関して「自国の利害に見合う責任を果たすよう期待している。それは防衛にさらに多く支出す ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15336520.html</guid>
+    </item>
+    <item>
       <title>米長官、日本の防衛費増額期待 安保文書改定前に、米関連会合で</title>
       <link>https://www.47news.jp/15336573.html</link>
       <description>【ワシントン共同】ヘグセス米国防長官は5日、西部カリフォルニア州で開かれた国防関連会合で演説し、日本の防衛費に関し「自国の利害に見合う責任を果たすよう期待している。それは防衛にさらに多く支出すること ...</description>
@@ -130,10 +130,10 @@
       <guid isPermaLink="false">https://www.47news.jp/15337194.html</guid>
     </item>
     <item>
-      <title>【速報】米国防長官、日本の防衛費増額期待</title>
-      <link>https://www.47news.jp/15336520.html</link>
-      <description>【ワシントン共同】ヘグセス米国防長官は5日、西部カリフォルニア州で開かれた国防関連会合で演説し、日本の防衛費増額に関して「自国の利害に見合う責任を果たすよう期待している。それは防衛にさらに多く支出す ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15336520.html</guid>
+      <title>アジア系市民の安全求めデモ 米NY地下鉄襲撃事件</title>
+      <link>https://www.47news.jp/15337253.html</link>
+      <description>【ニューヨーク共同】米ニューヨーク・ブルックリンの地下鉄で帰宅途中の中国人移民ジエ・ツァイ・リャンさん（42）が若者3人に襲撃されて死亡した事件で、公共交通機関の治安改善やアジア系市民の安全を求める ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15337253.html</guid>
     </item>
     <item>
       <title>【速報】米国防総省高官、安保3文書改定前に訪日へ</title>
@@ -158,6 +158,12 @@
       <link>https://www.47news.jp/15337172.html</link>
       <description>6日午前3時55分ごろ、愛知県豊田市の路上で、全身血だらけの高齢女性が倒れているのが見つかった。 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15337172.html</guid>
+    </item>
+    <item>
+      <title>【速報】福岡国際マラソンが悪天候で中止</title>
+      <link>https://www.47news.jp/15337298.html</link>
+      <description>福岡国際マラソン実行委員会は6日、大雨による悪天候の影響により、同日開 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15337298.html</guid>
     </item>
   </channel>
 </rss>
