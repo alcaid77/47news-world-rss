@@ -8,7 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:57:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:55:24 +0000</lastBuildDate>
+    <item>
+      <title>日本経由で半導体を対中密輸か 台湾エヌビディア社員起訴</title>
+      <link>https://www.47news.jp/15337853.html</link>
+      <description>【台北共同】米エヌビディアの先端半導体が中国に流出した問題が注目される中、台湾では日本経由で中国にエヌビディアの半導体を密輸したとされる事件が浮上している。台湾の検察当局が8月、エヌビディア台湾法人 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15337853.html</guid>
+    </item>
     <item>
       <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
       <link>https://www.47news.jp/14542276.html</link>
@@ -20,42 +26,6 @@
       <link>https://www.47news.jp/15333231.html</link>
       <description>【香港共同】4日に始まった香港最大の野外音楽イベントを巡り、会場を所有する香港政府が主催者側に日本のアーティストを招いたら場所を貸さないと伝え、圧力をかけていたことが5日分かった。イベント関係者が明 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15333231.html</guid>
-    </item>
-    <item>
-      <title>アジア系市民の安全求めデモ 米NY地下鉄襲撃事件</title>
-      <link>https://www.47news.jp/15337253.html</link>
-      <description>【ニューヨーク共同】米ニューヨーク・ブルックリンの地下鉄で帰宅途中の中国人移民ジエ・ツァイ・リャンさん（42）が若者3人に襲撃されて死亡した事件で、公共交通機関の治安改善やアジア系市民の安全を求める ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15337253.html</guid>
-    </item>
-    <item>
-      <title>ホテル経営者、破壊の街に「希望の一歩」 国際通年企画「はたらく世界地図」シリア編 苦難と混迷、復興と和解へ</title>
-      <link>https://www.47news.jp/15086611.html</link>
-      <description>砂漠のオアシスに夜のとばりが降りた。モスク（イスラム教礼拝所）から祈りを呼びかけるアザーンが響く。シルクロードの要衝として栄えたシリアの古都パルミラ。荷物を引く馬やロバも行き交う。独裁 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15086611.html</guid>
-    </item>
-    <item>
-      <title>米戦闘機墜落は味方の誤射か F16、ホルムズ海峡付近</title>
-      <link>https://www.47news.jp/15337741.html</link>
-      <description>【ワシントン共同】米CNNテレビは5日、エネルギー輸送の要衝ホルムズ海峡付近での米軍F16戦闘機墜落について、別の米軍機が誤射した可能性を米軍が調査していると報じた。イランによる撃墜との見方も報じら ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15337741.html</guid>
-    </item>
-    <item>
-      <title>日本経由で半導体を対中密輸か 台湾エヌビディア社員起訴</title>
-      <link>https://www.47news.jp/15337853.html</link>
-      <description>【台北共同】米エヌビディアの先端半導体が中国に流出した問題が注目される中、台湾では日本経由で中国にエヌビディアの半導体を密輸したとされる事件が浮上している。台湾の検察当局が8月、エヌビディア台湾法人 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15337853.html</guid>
-    </item>
-    <item>
-      <title>神埼中と千代田中の生徒が韓国霊岩郡を訪問 姉妹校の絆深める 皿作りや伝統衣装着付けなど体験</title>
-      <link>https://www.47news.jp/15338114.html</link>
-      <description>神埼市の神埼中、千代田中の生徒が11月25～27日の3日間、韓国霊岩（ヨンアム）郡の姉妹校を訪れた。伝統衣装の着用や皿作りを体験し、異文化に触れながら親睦を深めた。 神埼中の15人が訪れた朗州（ナン ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15338114.html</guid>
-    </item>
-    <item>
-      <title>【速報】中国の新型強襲揚陸艦「四川」が近く就役へ</title>
-      <link>https://www.47news.jp/15338348.html</link>
-      <description>【北京共同】中国海軍の報道官は6日、新型強襲揚陸艦「四川」が近く就役すると発表した。中国国営中央テレビが報じた。四川は艦載機を発進させる電磁式カタパルトを備えることから「準空母」とも指摘されている。</description>
-      <guid isPermaLink="false">https://www.47news.jp/15338348.html</guid>
     </item>
     <item>
       <title>韓国大統領、青瓦台に入居 文在寅政権以来、完全復帰</title>
@@ -112,16 +82,40 @@
       <guid isPermaLink="false">https://www.47news.jp/15339557.html</guid>
     </item>
     <item>
+      <title>ゼレンスキー氏、米に不満 対ロシア融和で「和平見えず」</title>
+      <link>https://www.47news.jp/15339756.html</link>
+      <description>【キーウ共同】ウクライナのゼレンスキー大統領は、ロシアとの和平を仲介する米国がロシアに融和的な対応を続けているとして不満を表明した。5日公開の米メディア、ニュースマックスのインタビューで「どのように ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15339756.html</guid>
+    </item>
+    <item>
+      <title>サウジ首都の高層ビル攻撃 フーシ派、無人機と報道</title>
+      <link>https://www.47news.jp/15339762.html</link>
+      <description>【カイロ共同】サウジアラビアの首都リヤド中心部にある高層ビル「ファイサリア・タワー」に6日、攻撃があった。ロイター通信は無人機がビルに衝突、爆発したと報じた。イエメンの親イラン武装組織フーシ派が攻撃 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15339762.html</guid>
+    </item>
+    <item>
+      <title>米上院民主トップが引退へ シューマー氏、29年1月で</title>
+      <link>https://www.47news.jp/15339767.html</link>
+      <description>【ワシントン共同】米上院民主党トップのチャック・シューマー院内総務（76）は6日、記者会見し、2028年11月の上院選に出馬せず、任期満了の29年1月で政界から引退すると表明した。今月1日に院内総務 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15339767.html</guid>
+    </item>
+    <item>
+      <title>別の米軍機が誤って捕捉 F16戦闘機墜落、中央軍</title>
+      <link>https://www.47news.jp/15339865.html</link>
+      <description>【ワシントン共同】米中央軍は6日、ホルムズ海峡付近で4日に墜落したF16戦闘機を巡り、別の米軍機が誤って標的として捕捉したため、操縦士が緊急脱出したとX（旧ツイッター）で発表した。イラン革命防衛隊が ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15339865.html</guid>
+    </item>
+    <item>
       <title>ネタニヤフ首相退陣の公算 イスラエル、新政権樹立合意</title>
       <link>https://www.47news.jp/15339673.html</link>
-      <description>【エルサレム共同】イスラエルのアイゼンコット元軍参謀総長は6日、政権樹立の準備が整ったとヘルツォグ大統領に報告した。10月の総選挙（国会、定数120）を受けて組閣協議を進め、右派政党などと連立合意し ...</description>
+      <description>【エルサレム共同】イスラエルのアイゼンコット元軍参謀総長は6日、政権樹立の準備が整ったとヘルツォグ大統領に報告した。10月の総選挙を受けて組閣協議を進め、右派政党などと連立合意した。国会は近くアイゼ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15339673.html</guid>
     </item>
     <item>
-      <title>【速報】滝川さん事故で小泉防衛相、Xで「おわび」</title>
-      <link>https://www.47news.jp/15339408.html</link>
-      <description>フリーアナウンサー滝川クリステルさん（49）による交通事故で警備員の男性らがけがをしたことを受け、夫の小泉進次郎防衛相は6日、X（旧ツイッター）に「被害に遭われた方に心よりおわび申し上げます」と投稿 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339408.html</guid>
+      <title>ルペン、メローニ両氏接近 仏伊選挙後の新連携視野</title>
+      <link>https://www.47news.jp/15339761.html</link>
+      <description>【ローマ共同】フランスの極右政党、国民連合（RN）の大統領選候補マリーヌ・ルペン氏は6日、イタリア・ローマで開かれたメローニ首相の右派政党のイベントで演説した。これまで距離を置いていた両氏が、来年予 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15339761.html</guid>
     </item>
     <item>
       <title>【速報】米上院民主党トップ、29年の引退表明</title>
@@ -146,6 +140,12 @@
       <link>https://www.47news.jp/15339672.html</link>
       <description>【エルサレム共同】イスラエルのネタニヤフ首相が率いる右派リクードは6日の声明で、アイゼンコット元軍参謀総 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15339672.html</guid>
+    </item>
+    <item>
+      <title>【速報】墜落F16戦闘機、別の米軍機が誤って捕捉</title>
+      <link>https://www.47news.jp/15339783.html</link>
+      <description>【ワシントン共同】米中央軍は6日、ホルムズ海峡付近で墜落したF16戦闘機を巡り、別の米軍機が誤 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15339783.html</guid>
     </item>
   </channel>
 </rss>
