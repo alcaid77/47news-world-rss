@@ -8,18 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:07:48 +0000</lastBuildDate>
-    <item>
-      <title>日本経由で半導体を対中密輸か 台湾エヌビディア社員起訴</title>
-      <link>https://www.47news.jp/15337853.html</link>
-      <description>【台北共同】米エヌビディアの先端半導体が中国に流出した問題が注目される中、台湾では日本経由で中国にエヌビディアの半導体を密輸したとされる事件が浮上している。台湾の検察当局が8月、エヌビディア台湾法人 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15337853.html</guid>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 05:26:07 +0000</lastBuildDate>
     <item>
       <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
       <link>https://www.47news.jp/14542276.html</link>
       <description>【キーウ共同】ウクライナのブラシウク大統領顧問は28日までに共同通信と単独会見し、ロシア軍がウクライナ侵攻で使用している巡航・弾道ミサイルと無人機の機種のうち「約9割に日本企業が製造した部品が含まれ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/14542276.html</guid>
+    </item>
+    <item>
+      <title>日本経由で半導体を対中密輸か 台湾エヌビディア社員起訴</title>
+      <link>https://www.47news.jp/15337853.html</link>
+      <description>【台北共同】米エヌビディアの先端半導体が中国に流出した問題が注目される中、台湾では日本経由で中国にエヌビディアの半導体を密輸したとされる事件が浮上している。台湾の検察当局が8月、エヌビディア台湾法人 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15337853.html</guid>
     </item>
     <item>
       <title>なぜイスラエルは苛烈な暴力をいとわない国家になったのか？ 長く迫害されたユダヤ人の矛盾、イスラエル人歴史家に聞いた</title>
@@ -32,24 +32,6 @@
       <link>https://www.47news.jp/15333231.html</link>
       <description>【香港共同】4日に始まった香港最大の野外音楽イベントを巡り、会場を所有する香港政府が主催者側に日本のアーティストを招いたら場所を貸さないと伝え、圧力をかけていたことが5日分かった。イベント関係者が明 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15333231.html</guid>
-    </item>
-    <item>
-      <title>【速報】イスラエル元参謀総長、政権樹立合意を報告</title>
-      <link>https://www.47news.jp/15339531.html</link>
-      <description>【エルサレム共同】イスラエルの組閣協議を進めていたアイゼンコット元軍参謀総長は6日、連立協議が合意に至り、政権樹立の準備が整ったとヘルツォグ大統領に報告したと発表した。ネタニヤフ首相退陣の公算が大き ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339531.html</guid>
-    </item>
-    <item>
-      <title>韓国移籍の岩下、巨人の泉両投手 ふるさとで球児と交流 金沢で教室</title>
-      <link>https://www.47news.jp/15339557.html</link>
-      <description>石川出身のプロ野球選手が、ふるさとの児童に技を伝授した。石川ミリオンスターズの岩下大輝投手（能登町出身）と巨人の泉圭輔投手（金沢市出身）による野球教室（北國新聞社後援）は６日、金沢市の星稜高野球部室 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339557.html</guid>
-    </item>
-    <item>
-      <title>【速報】少数与党で政権発足とイスラエル元参謀総長</title>
-      <link>https://www.47news.jp/15339585.html</link>
-      <description>【エルサレム共同】イスラエル総選挙の結果を受け、政権樹立合意を表明したアイゼンコット元軍参謀総長は6日の声明で、少数与党で政権を発足させ連立拡大を目指すと述べた。「一刻も早く現政権を退陣させる責務が ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339585.html</guid>
     </item>
     <item>
       <title>【速報】ネタニヤフ氏の政党「破滅的な政権」と批判</title>
@@ -154,34 +136,52 @@
       <guid isPermaLink="false">https://www.47news.jp/15341318.html</guid>
     </item>
     <item>
-      <title>【速報】所得連動給付、世帯最大28万円と財務相</title>
-      <link>https://www.47news.jp/15341179.html</link>
-      <description>片山さつき財務相は7日の参院特別委員会で、所得連動型の現金給付制度「就業者負担軽減支援金」を巡り、本格導入する2029年度以降は夫婦共働きで子どもが2人いるモデル世帯の支給額を年間最大28万円程度と ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15341179.html</guid>
+      <title>メタ、豪でアカウント停止拡大 16歳未満、153万件超</title>
+      <link>https://www.47news.jp/15341628.html</link>
+      <description>【シドニー共同】米メタは、オーストラリアで16歳未満のSNSアカウント保有を禁じる法施行からの約1年間で、対象と判断したアカウント計153万6千件を停止した。同社が禁止法の対応状況として7日に明らか ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15341628.html</guid>
     </item>
     <item>
-      <title>【速報】父親に有害物質飲ませ殺人未遂疑い、娘逮捕</title>
-      <link>https://www.47news.jp/15341266.html</link>
-      <description>70代の父親に有害物質「エチレングリコール」を飲ませて殺害しようとしたとして、警視庁は ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15341266.html</guid>
+      <title>ロシアは「来春以降に外交検討」 CIA長官が見解、対ウクライナ</title>
+      <link>https://www.47news.jp/15341633.html</link>
+      <description>【ワシントン共同】米CIAのラトクリフ長官は5日、ロシアが侵攻を続けるウクライナが今冬に陥落しなければ、ロシアのプーチン大統領は来春以降に「外交的選択肢」の検討を迫られるとの見解を示した。ロシアは苦 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15341633.html</guid>
     </item>
     <item>
-      <title>【速報】東証、午前終値26円安</title>
-      <link>https://www.47news.jp/15341304.html</link>
-      <description>週明け7日の東京株式市場の日経平均株価（225種）午前終値は、前週 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15341304.html</guid>
+      <title>NY治安対策介入「用意」 トランプ氏、市長けん制</title>
+      <link>https://www.47news.jp/15341634.html</link>
+      <description>【ワシントン共同】米ニューヨーク市の地下鉄で中国人移民の男性が10代の男女3人に襲撃されて死亡する事件があり、トランプ大統領は6日「犯罪一掃に向けて手助けする用意がある。マムダニ市長から連絡があれば ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15341634.html</guid>
     </item>
     <item>
-      <title>【速報】米株「23時間取引」開始</title>
-      <link>https://www.47news.jp/15341308.html</link>
-      <description>【ニューヨーク共同】米国のニューヨーク証券取引所の電子取引所や、ハイテク株主体のナスダックは6日午後9時 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15341308.html</guid>
+      <title>【速報】福岡県の蔵内前議長「議会不信深めおわび」</title>
+      <link>https://www.47news.jp/15341373.html</link>
+      <description>福岡県議会の高額な海外視察に関する公文書偽造問題で、蔵内勇夫前議長は7日、「県議会に対する ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15341373.html</guid>
     </item>
     <item>
-      <title>【速報】「記憶にないので分からない」と容疑者</title>
-      <link>https://www.47news.jp/15341312.html</link>
-      <description>福岡県警によると、福岡市の駐輪場刺殺事件で、強盗殺人の疑いで逮捕された川谷典 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15341312.html</guid>
+      <title>【速報】蔵内氏、費用弁済の可能性に言及</title>
+      <link>https://www.47news.jp/15341376.html</link>
+      <description>福岡県議会の蔵内勇夫前議長は7日のコメントで「本来、私自身が負担すべきだった経費が、公費で支出されていた ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15341376.html</guid>
+    </item>
+    <item>
+      <title>【速報】福岡百条委、知事らの証人尋問を検討</title>
+      <link>https://www.47news.jp/15341650.html</link>
+      <description>福岡県議会の一連の疑惑を調べる百条委員会は7日、海外視察の公文書偽造を巡り、服部誠太郎知事や ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15341650.html</guid>
+    </item>
+    <item>
+      <title>【速報】VIVANT初日興収が19億円、歴代1位</title>
+      <link>https://www.47news.jp/15341676.html</link>
+      <description>4日に封切られた映画「VIVANT」の初日の興行収入が19億円を超え、週末3日間で58億円を記録し ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15341676.html</guid>
+    </item>
+    <item>
+      <title>【速報】8月の北陸大雨で災害関連死認定、初の死者</title>
+      <link>https://www.47news.jp/15341956.html</link>
+      <description>富山県氷見市は7日、8月下旬の北陸の記録的大雨で、避難中に体調が悪化して死亡した50 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15341956.html</guid>
     </item>
   </channel>
 </rss>
