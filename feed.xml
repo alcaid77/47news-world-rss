@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:39:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:19:54 +0000</lastBuildDate>
     <item>
       <title>中国、新型強襲揚陸艦が就役へ 海軍発表「四川」、艦載機も発進</title>
       <link>https://www.47news.jp/15338511.html</link>
@@ -38,24 +38,6 @@
       <link>https://www.47news.jp/15333231.html</link>
       <description>【香港共同】4日に始まった香港最大の野外音楽イベントを巡り、会場を所有する香港政府が主催者側に日本のアーティストを招いたら場所を貸さないと伝え、圧力をかけていたことが5日分かった。イベント関係者が明 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15333231.html</guid>
-    </item>
-    <item>
-      <title>別の米軍機が誤って捕捉 F16戦闘機墜落、中央軍</title>
-      <link>https://www.47news.jp/15339865.html</link>
-      <description>【ワシントン共同】米中央軍は6日、ホルムズ海峡付近で4日に墜落したF16戦闘機を巡り、別の米軍機が誤って標的として捕捉したため、操縦士が緊急脱出したとX（旧ツイッター）で発表した。イラン革命防衛隊が ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339865.html</guid>
-    </item>
-    <item>
-      <title>ルペン、メローニ両氏接近 仏伊選挙後の新連携視野</title>
-      <link>https://www.47news.jp/15339761.html</link>
-      <description>【ローマ共同】フランスの極右政党、国民連合（RN）の大統領選候補マリーヌ・ルペン氏は6日、イタリア・ローマで開かれたメローニ首相の右派政党のイベントで演説した。これまで距離を置いていた両氏が、来年予 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339761.html</guid>
-    </item>
-    <item>
-      <title>元参謀総長、組閣完了を報告 ネタニヤフ首相退陣可能性強まる</title>
-      <link>https://www.47news.jp/15339673.html</link>
-      <description>【エルサレム共同】イスラエルのアイゼンコット元軍参謀総長は6日、連立政党と組閣を完了し政権樹立の準備が整ったとヘルツォグ大統領に報告した。10月の総選挙（国会、定数120）を受けて右派政党などと連立 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339673.html</guid>
     </item>
     <item>
       <title>サウジ首都の高層ビル攻撃 フーシ派、無人機と報道</title>
@@ -160,34 +142,46 @@
       <guid isPermaLink="false">https://www.47news.jp/15343370.html</guid>
     </item>
     <item>
-      <title>【速報】中小零細農家に売上高の5.4％給付</title>
-      <link>https://www.47news.jp/15343023.html</link>
-      <description>高市首相は、飲食料品の消費税減税で手取り減が見込まれる中小零細農家に ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15343023.html</guid>
+      <title>【速報】ICC、米制裁解除の交渉担う協議団設置</title>
+      <link>https://www.47news.jp/15343478.html</link>
+      <description>【ブリュッセル共同】国際刑事裁判所（ICC）締約国会議は最終日の7日、非加盟国との協議を行う最大11カ国から成る「コンタクトグループ」の設置を決めた。ICCに制裁を科す米国に対し、制裁解除に向けた交 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343478.html</guid>
     </item>
     <item>
-      <title>【速報】AI活用の行動計画決定、分野別に目標値</title>
-      <link>https://www.47news.jp/15343048.html</link>
-      <description>政府は7日、人工知能（AI）の積極活用に向けた行動計画を決定した。「病院でのAI導入率を2 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15343048.html</guid>
+      <title>ICC、米と交渉へ協議団設置 制裁解除目指す</title>
+      <link>https://www.47news.jp/15343756.html</link>
+      <description>【ブリュッセル共同】国際刑事裁判所（ICC）締約国会議は最終日の7日、非加盟国との協議に向けて最大11カ国で構成する「コンタクトグループ」の設置を決めた。ICC解体をもくろみ制裁を科しているトランプ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343756.html</guid>
     </item>
     <item>
-      <title>【速報】消費減税、外食事業者のクーポン発行支援</title>
-      <link>https://www.47news.jp/15343085.html</link>
-      <description>高市首相は、飲食料品の消費税減税で客足の鈍化が懸念される外食業界に対し、事 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15343085.html</guid>
+      <title>【速報】総務省、発信者情報の開示制度改正へ</title>
+      <link>https://www.47news.jp/15343624.html</link>
+      <description>総務省は7日、SNS上の悪質な匿名の投稿による被害を訴えようと、インターネットプ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343624.html</guid>
     </item>
     <item>
-      <title>【速報】生活保護受給者を紹介、収賄疑いで職員逮捕</title>
-      <link>https://www.47news.jp/15343122.html</link>
-      <description>神奈川県警は7日、病院や施設への入所に伴い家財処分が必要となる生活保護受給者を、優先的に処分業者に紹介した見返りに現金計25万円を受け取ったとして、収賄の疑いで同県小田原市職員の神尾広明容疑者（38 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15343122.html</guid>
+      <title>【速報】京都の男児殺害、来年1月に父親の初公判</title>
+      <link>https://www.47news.jp/15343649.html</link>
+      <description>京都府南丹市で3月、小学生の男児＝当時（11）＝を殺害、遺棄したとして、殺人と死体遺棄の罪に問われた父親安達優季被告（37）の初公判が、来年1月18日に京都地裁で開かれることが分かった。地裁が7日、 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343649.html</guid>
     </item>
     <item>
-      <title>【速報】日ロ漁業交渉、期限内に妥結せず</title>
-      <link>https://www.47news.jp/15343295.html</link>
-      <description>日本とロシア両政府による排他的経済水域（EEZ）内での漁獲枠などを巡る交渉が、当初期限内で妥結しなかったことが7日、水産庁への取材で分かった。今年の操業開始時期の遅れが原因で、早期妥結に向けて協議を ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15343295.html</guid>
+      <title>【速報】「生命起源を追究したい」とノーベル硤合氏</title>
+      <link>https://www.47news.jp/15343682.html</link>
+      <description>【ストックホルム共同】ノーベル化学賞を受賞する硤合憲三・東京理科大栄誉教授（76）は7日、スウェーデンの王立科学アカデミーで記者会見し「簡単なことではないが、生命の起源を追究していきたい」と述べた。</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343682.html</guid>
+    </item>
+    <item>
+      <title>【速報】中国副首相が上海トップ兼任と新華社</title>
+      <link>https://www.47news.jp/15343741.html</link>
+      <description>【北京共同】中国国営通信新華社は7日、張国清副首相が上海市トップの市共産党委員会書記を兼任す ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343741.html</guid>
+    </item>
+    <item>
+      <title>【速報】中国船4隻が尖閣周辺の領海出る</title>
+      <link>https://www.47news.jp/15343769.html</link>
+      <description>第11管区海上保安本部によると、沖縄県・尖閣諸島周辺の領海に侵入していた中国海警 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343769.html</guid>
     </item>
   </channel>
 </rss>
