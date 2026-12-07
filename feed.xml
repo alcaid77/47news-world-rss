@@ -8,7 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:26:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:44:36 +0000</lastBuildDate>
+    <item>
+      <title>中国、新型強襲揚陸艦が就役へ 海軍発表「四川」、艦載機も発進</title>
+      <link>https://www.47news.jp/15338511.html</link>
+      <description>【珠海共同】中国海軍の報道官は6日、広東省珠海市での記者会見で、新型強襲揚陸艦「四川」が近く就役すると発表した。国営中央テレビが報じた。四川は艦載機を発進させる電磁式カタパルトを備えることから「準空 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15338511.html</guid>
+    </item>
     <item>
       <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
       <link>https://www.47news.jp/14542276.html</link>
@@ -32,18 +38,6 @@
       <link>https://www.47news.jp/15333231.html</link>
       <description>【香港共同】4日に始まった香港最大の野外音楽イベントを巡り、会場を所有する香港政府が主催者側に日本のアーティストを招いたら場所を貸さないと伝え、圧力をかけていたことが5日分かった。イベント関係者が明 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15333231.html</guid>
-    </item>
-    <item>
-      <title>【速報】ネタニヤフ氏の政党「破滅的な政権」と批判</title>
-      <link>https://www.47news.jp/15339672.html</link>
-      <description>【エルサレム共同】イスラエルのネタニヤフ首相が率いる右派リクードは6日の声明で、アイゼンコット元軍参謀総 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339672.html</guid>
-    </item>
-    <item>
-      <title>ゼレンスキー氏、米に不満 対ロシア融和で「和平見えず」</title>
-      <link>https://www.47news.jp/15339756.html</link>
-      <description>【キーウ共同】ウクライナのゼレンスキー大統領は、ロシアとの和平を仲介する米国がロシアに融和的な対応を続けているとして不満を表明した。5日公開の米メディア、ニュースマックスのインタビューで「どのように ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339756.html</guid>
     </item>
     <item>
       <title>米上院民主トップが引退へ シューマー氏、29年1月で</title>
@@ -154,34 +148,46 @@
       <guid isPermaLink="false">https://www.47news.jp/15341634.html</guid>
     </item>
     <item>
-      <title>【速報】福岡県の蔵内前議長「議会不信深めおわび」</title>
-      <link>https://www.47news.jp/15341373.html</link>
-      <description>福岡県議会の高額な海外視察に関する公文書偽造問題で、蔵内勇夫前議長は7日、「県議会に対する ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15341373.html</guid>
+      <title>「日本への愛伝えたい」 来日後に学んだ書や日本画など約40点 ウクライナから避難のアリナさんが初個展 佐賀市で12月18日まで</title>
+      <link>https://www.47news.jp/15342504.html</link>
+      <description>戦禍を逃れウクライナから佐賀市に避難したアリナ・グルシャイエワさん（53）の個展が、同市柳町の木陰礼賛コーヒー（旧中村家）2階で開かれている。来日して学んだ書や日本画などが並び、来場者の目を引いてい ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15342504.html</guid>
     </item>
     <item>
-      <title>【速報】蔵内氏、費用弁済の可能性に言及</title>
-      <link>https://www.47news.jp/15341376.html</link>
-      <description>福岡県議会の蔵内勇夫前議長は7日のコメントで「本来、私自身が負担すべきだった経費が、公費で支出されていた ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15341376.html</guid>
+      <title>25年世界の軍需販売額最高更新 上位100社、日本23％増</title>
+      <link>https://www.47news.jp/15342202.html</link>
+      <description>【ロンドン共同】スウェーデンのストックホルム国際平和研究所（SIPRI）は7日、世界の軍需企業の2025年販売額に関する報告書を発表した。上位100社の軍需関連の販売額は前年比で7.7％増加し、76 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15342202.html</guid>
     </item>
     <item>
-      <title>【速報】福岡百条委、知事らの証人尋問を検討</title>
-      <link>https://www.47news.jp/15341650.html</link>
-      <description>福岡県議会の一連の疑惑を調べる百条委員会は7日、海外視察の公文書偽造を巡り、服部誠太郎知事や ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15341650.html</guid>
+      <title>【速報】疑問指摘されれば文科相自身が説明をと首相</title>
+      <link>https://www.47news.jp/15342433.html</link>
+      <description>高市首相は関文科相について「政治活動の在り方に疑問や指摘があれば、本人が適 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15342433.html</guid>
     </item>
     <item>
-      <title>【速報】VIVANT初日興収が19億円、歴代1位</title>
-      <link>https://www.47news.jp/15341676.html</link>
-      <description>4日に封切られた映画「VIVANT」の初日の興行収入が19億円を超え、週末3日間で58億円を記録し ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15341676.html</guid>
+      <title>【速報】文科相の任命責任は私にあると首相</title>
+      <link>https://www.47news.jp/15342451.html</link>
+      <description>高市首相は、政治資金パーティーの問題が指摘される関文科相を ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15342451.html</guid>
     </item>
     <item>
-      <title>【速報】8月の北陸大雨で災害関連死認定、初の死者</title>
-      <link>https://www.47news.jp/15341956.html</link>
-      <description>富山県氷見市は7日、8月下旬の北陸の記録的大雨で、避難中に体調が悪化して死亡した50 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15341956.html</guid>
+      <title>【速報】消費税減税、財源に外為特会の剰余金活用</title>
+      <link>https://www.47news.jp/15342457.html</link>
+      <description>高市首相は2年間の消費税減税に必要な財源に関し、為替介入の原資を管理する外国為替資金特別会計（外為特会）の剰余金を活用する考えを示した。今後2、3年に限り剰余金全てを一般会計に繰り入れられるよう、現 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15342457.html</guid>
+    </item>
+    <item>
+      <title>【速報】東証終値、321円安</title>
+      <link>https://www.47news.jp/15342477.html</link>
+      <description>週明け7日の東京株式市場の日経平均株価（225種）終値は、前週 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15342477.html</guid>
+    </item>
+    <item>
+      <title>【速報】麻生コンクリ20年から計画と異なる配合</title>
+      <link>https://www.47news.jp/15342484.html</link>
+      <description>福岡県は7日、麻生グループの「麻生コンクリート工業」が2020年1月から26年9月にかけ、配合 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15342484.html</guid>
     </item>
   </channel>
 </rss>
