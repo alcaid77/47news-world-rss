@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:44:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:39:07 +0000</lastBuildDate>
     <item>
       <title>中国、新型強襲揚陸艦が就役へ 海軍発表「四川」、艦載機も発進</title>
       <link>https://www.47news.jp/15338511.html</link>
@@ -16,16 +16,16 @@
       <guid isPermaLink="false">https://www.47news.jp/15338511.html</guid>
     </item>
     <item>
-      <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
-      <link>https://www.47news.jp/14542276.html</link>
-      <description>【キーウ共同】ウクライナのブラシウク大統領顧問は28日までに共同通信と単独会見し、ロシア軍がウクライナ侵攻で使用している巡航・弾道ミサイルと無人機の機種のうち「約9割に日本企業が製造した部品が含まれ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/14542276.html</guid>
-    </item>
-    <item>
       <title>日本経由で半導体を対中密輸か 台湾エヌビディア社員起訴</title>
       <link>https://www.47news.jp/15337853.html</link>
       <description>【台北共同】米エヌビディアの先端半導体が中国に流出した問題が注目される中、台湾では日本経由で中国にエヌビディアの半導体を密輸したとされる事件が浮上している。台湾の検察当局が8月、エヌビディア台湾法人 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15337853.html</guid>
+    </item>
+    <item>
+      <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
+      <link>https://www.47news.jp/14542276.html</link>
+      <description>【キーウ共同】ウクライナのブラシウク大統領顧問は28日までに共同通信と単独会見し、ロシア軍がウクライナ侵攻で使用している巡航・弾道ミサイルと無人機の機種のうち「約9割に日本企業が製造した部品が含まれ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/14542276.html</guid>
     </item>
     <item>
       <title>なぜイスラエルは苛烈な暴力をいとわない国家になったのか？ 長く迫害されたユダヤ人の矛盾、イスラエル人歴史家に聞いた</title>
@@ -38,24 +38,6 @@
       <link>https://www.47news.jp/15333231.html</link>
       <description>【香港共同】4日に始まった香港最大の野外音楽イベントを巡り、会場を所有する香港政府が主催者側に日本のアーティストを招いたら場所を貸さないと伝え、圧力をかけていたことが5日分かった。イベント関係者が明 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15333231.html</guid>
-    </item>
-    <item>
-      <title>米上院民主トップが引退へ シューマー氏、29年1月で</title>
-      <link>https://www.47news.jp/15339767.html</link>
-      <description>【ワシントン共同】米上院民主党トップのチャック・シューマー院内総務（76）は6日、記者会見し、2028年11月の上院選に出馬せず、任期満了の29年1月で政界から引退すると表明した。今月1日に院内総務 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339767.html</guid>
-    </item>
-    <item>
-      <title>マンジャロ渡航、福岡照準 韓国人「旅のついで」受診殺到 半額以下の〝聖地〟「医師はモラルを」</title>
-      <link>https://www.47news.jp/15340001.html</link>
-      <description>ダイエットのための目的外使用が広まる糖尿病治療薬「マンジャロ」を求め、福岡市の都心部を訪れる韓国人が急増している。釜山に近い長崎県対馬市が受け取り場所としてクローズアップされる中、釜山から空路で1時 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15340001.html</guid>
-    </item>
-    <item>
-      <title>【速報】墜落F16戦闘機、別の米軍機が誤って捕捉</title>
-      <link>https://www.47news.jp/15339783.html</link>
-      <description>【ワシントン共同】米中央軍は6日、ホルムズ海峡付近で墜落したF16戦闘機を巡り、別の米軍機が誤 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15339783.html</guid>
     </item>
     <item>
       <title>別の米軍機が誤って捕捉 F16戦闘機墜落、中央軍</title>
@@ -160,34 +142,52 @@
       <guid isPermaLink="false">https://www.47news.jp/15342202.html</guid>
     </item>
     <item>
-      <title>【速報】疑問指摘されれば文科相自身が説明をと首相</title>
-      <link>https://www.47news.jp/15342433.html</link>
-      <description>高市首相は関文科相について「政治活動の在り方に疑問や指摘があれば、本人が適 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15342433.html</guid>
+      <title>「核は私たちを守らない」 被爆マリア像囲みミサ</title>
+      <link>https://www.47news.jp/15342773.html</link>
+      <description>【サンタフェ共同】米ニューメキシコ州の州都サンタフェの大聖堂で6日、長崎原爆に遭った「被爆マリア像」を囲むミサが開かれ、市民らは手を合わせ平和を祈った。ミサを執り行ったサンタフェ大司教区のジョン・ウ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15342773.html</guid>
     </item>
     <item>
-      <title>【速報】文科相の任命責任は私にあると首相</title>
-      <link>https://www.47news.jp/15342451.html</link>
-      <description>高市首相は、政治資金パーティーの問題が指摘される関文科相を ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15342451.html</guid>
+      <title>中国、都知事発言に反論 突き落とし事件は「遺憾」</title>
+      <link>https://www.47news.jp/15343289.html</link>
+      <description>【北京共同】東京都中央区のJR馬喰町駅のホームで女性が線路に突き落とされて死亡し、中国籍の男が逮捕された事件を巡り、小池百合子都知事が中国の抗日映画を絡めて犯行を非難した発言に対し、中国外務省の毛寧 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343289.html</guid>
     </item>
     <item>
-      <title>【速報】消費税減税、財源に外為特会の剰余金活用</title>
-      <link>https://www.47news.jp/15342457.html</link>
-      <description>高市首相は2年間の消費税減税に必要な財源に関し、為替介入の原資を管理する外国為替資金特別会計（外為特会）の剰余金を活用する考えを示した。今後2、3年に限り剰余金全てを一般会計に繰り入れられるよう、現 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15342457.html</guid>
+      <title>中国、27年は「雇用対策重視」 党大会見据え方針決定</title>
+      <link>https://www.47news.jp/15343370.html</link>
+      <description>【北京共同】中国共産党は7日、習近平総書記（国家主席）が主宰する重要政策を決める中央政治局会議を開き、2027年の経済運営は「内需拡大・雇用優先戦略の実施を重要な位置に据える」との方針を決めた。若者 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343370.html</guid>
     </item>
     <item>
-      <title>【速報】東証終値、321円安</title>
-      <link>https://www.47news.jp/15342477.html</link>
-      <description>週明け7日の東京株式市場の日経平均株価（225種）終値は、前週 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15342477.html</guid>
+      <title>【速報】中小零細農家に売上高の5.4％給付</title>
+      <link>https://www.47news.jp/15343023.html</link>
+      <description>高市首相は、飲食料品の消費税減税で手取り減が見込まれる中小零細農家に ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343023.html</guid>
     </item>
     <item>
-      <title>【速報】麻生コンクリ20年から計画と異なる配合</title>
-      <link>https://www.47news.jp/15342484.html</link>
-      <description>福岡県は7日、麻生グループの「麻生コンクリート工業」が2020年1月から26年9月にかけ、配合 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15342484.html</guid>
+      <title>【速報】AI活用の行動計画決定、分野別に目標値</title>
+      <link>https://www.47news.jp/15343048.html</link>
+      <description>政府は7日、人工知能（AI）の積極活用に向けた行動計画を決定した。「病院でのAI導入率を2 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343048.html</guid>
+    </item>
+    <item>
+      <title>【速報】消費減税、外食事業者のクーポン発行支援</title>
+      <link>https://www.47news.jp/15343085.html</link>
+      <description>高市首相は、飲食料品の消費税減税で客足の鈍化が懸念される外食業界に対し、事 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343085.html</guid>
+    </item>
+    <item>
+      <title>【速報】生活保護受給者を紹介、収賄疑いで職員逮捕</title>
+      <link>https://www.47news.jp/15343122.html</link>
+      <description>神奈川県警は7日、病院や施設への入所に伴い家財処分が必要となる生活保護受給者を、優先的に処分業者に紹介した見返りに現金計25万円を受け取ったとして、収賄の疑いで同県小田原市職員の神尾広明容疑者（38 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343122.html</guid>
+    </item>
+    <item>
+      <title>【速報】日ロ漁業交渉、期限内に妥結せず</title>
+      <link>https://www.47news.jp/15343295.html</link>
+      <description>日本とロシア両政府による排他的経済水域（EEZ）内での漁獲枠などを巡る交渉が、当初期限内で妥結しなかったことが7日、水産庁への取材で分かった。今年の操業開始時期の遅れが原因で、早期妥結に向けて協議を ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15343295.html</guid>
     </item>
   </channel>
 </rss>
