@@ -8,24 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:07:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:28:34 +0000</lastBuildDate>
     <item>
       <title>真珠湾攻撃「忘れない」 トランプ氏、85年で表明</title>
       <link>https://www.47news.jp/15344803.html</link>
       <description>【ワシントン共同】トランプ米大統領は7日、同日で85年となった旧日本軍によるハワイの真珠湾攻撃について「残虐な攻撃」だったと指摘した上で「決して忘れない」とSNSに投稿した。 バイデン前大統領は攻 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15344803.html</guid>
-    </item>
-    <item>
-      <title>イラン、山中の核開発否定 原子力長官「何もない」</title>
-      <link>https://www.47news.jp/15344806.html</link>
-      <description>【テヘラン共同】イランのエスラミ副大統領兼原子力庁長官は7日、トランプ米大統領が攻撃すると示唆してきた中部のピックアックス山について「単なる山だ。攻撃したところで何も起きない」と述べ、山中での核開発 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15344806.html</guid>
-    </item>
-    <item>
-      <title>対イラン大規模攻撃否定的 バンス氏、海峡の緊張巡り</title>
-      <link>https://www.47news.jp/15344839.html</link>
-      <description>【ワシントン共同】バンス米副大統領は7日、現時点でイランへの大規模攻撃に踏み切る必要性はないとの認識を示した。エネルギー輸送の要衝ホルムズ海峡付近での軍事的緊張を念頭に「米軍部隊へのリスクが、大規模 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15344839.html</guid>
     </item>
     <item>
       <title>中国ロボット兵士初披露 人間代替で危険任務想定</title>
@@ -100,16 +88,16 @@
       <guid isPermaLink="false">https://www.47news.jp/15348481.html</guid>
     </item>
     <item>
-      <title>ドイツ極右、戦後初政権目指す 東部議会で州首相選</title>
-      <link>https://www.47news.jp/15348868.html</link>
-      <description>【マクデブルク共同】ドイツで反移民を掲げる極右、ドイツのための選択肢（AfD）が9月の議会選で第1党となった東部ザクセン・アンハルト州の議会で8日、州首相選挙を実施する臨時会議が開かれた。AfDは州 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15348868.html</guid>
-    </item>
-    <item>
       <title>【速報】独東部州首相選、極右候補が過半数届かず</title>
       <link>https://www.47news.jp/15348958.html</link>
       <description>【マクデブルク共同】ドイツ東部ザクセン・アンハルト州議会で8日、州首相選が実施され、極右、ドイツのための選択肢（AfD）の候補は過半数に1票届かず、選出されなかった。中断を経て2度目の投票が実施され ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15348958.html</guid>
+    </item>
+    <item>
+      <title>【速報】中ロ高官「日本軍国主義の阻止」で一致</title>
+      <link>https://www.47news.jp/15348961.html</link>
+      <description>【北京共同】中国の王毅外相は8日、ロシアのショイグ安全保障会議書記と北京で会談し「日本の再軍備のたく ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15348961.html</guid>
     </item>
     <item>
       <title>英、来年5月にSNS禁止 16歳未満、Xやインスタ</title>
@@ -124,34 +112,58 @@
       <guid isPermaLink="false">https://www.47news.jp/15349104.html</guid>
     </item>
     <item>
-      <title>【速報】中ロ高官「日本軍国主義の阻止」で一致</title>
-      <link>https://www.47news.jp/15348961.html</link>
-      <description>【北京共同】中国の王毅外相は8日、ロシアのショイグ安全保障会議書記と北京で会談し「日本の再軍備のたく ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15348961.html</guid>
+      <title>【速報】アフガン空爆で30人超死亡とパキスタン軍</title>
+      <link>https://www.47news.jp/15349180.html</link>
+      <description>【イスラマバード共同】パキスタン政府は8日、自国軍がアフガニスタン南西部ニムルズ州にあ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15349180.html</guid>
     </item>
     <item>
-      <title>【速報】生活保護受給者の病院特別料、結論持ち越し</title>
-      <link>https://www.47news.jp/15349024.html</link>
-      <description>厚生労働省は、紹介状なしで大病院を受診する際に支払う特別の料金に関し、生活保護受給者から徴収するかどうかの結論を持ち越す方針を固めた。有識者会議で議論したが、慎重意見が出た。関係者への取材で8日分か ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15349024.html</guid>
+      <title>【速報】独東部州議会、極右政党候補を州首相に選出</title>
+      <link>https://www.47news.jp/15349491.html</link>
+      <description>【マクデブルク共同】ドイツ東部ザクセン・アンハルト州議会は8日、極右、ドイツのための選択肢（AfD）の ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15349491.html</guid>
     </item>
     <item>
-      <title>【速報】テレビ欄配信にシステム障害</title>
-      <link>https://www.47news.jp/15349095.html</link>
-      <description>日刊スポーツ新聞東京本社は8日、システム障害が発生したと明らかにした。 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15349095.html</guid>
+      <title>パキスタンがアフガン空爆 鉱山襲撃報復で30人死亡か</title>
+      <link>https://www.47news.jp/15349478.html</link>
+      <description>【イスラマバード共同】パキスタン政府は8日、国軍が7日夜から8日未明にかけてアフガニスタン南西部ニムルズ州にあるテロ組織の拠点を空爆し、指導者ら30人以上が死亡したと発表した。同州に接するパキスタン ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15349478.html</guid>
     </item>
     <item>
-      <title>【速報】沖縄知事「例外明記は非核三原則と矛盾」</title>
-      <link>https://www.47news.jp/15349122.html</link>
-      <description>沖縄県の古謝玄太知事は8日、安全保障関連3文書改定で非核三原則の例外を明記する是非に関し「世界で唯一の被爆国として、非核三原則は堅持すべきだ。例外明記は矛盾すると考えている」と述べた。県議会の一般質 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15349122.html</guid>
+      <title>ドイツ、戦後初の極右州首相選出 東部議会選で第1党、政権発足へ</title>
+      <link>https://www.47news.jp/15348868.html</link>
+      <description>【マクデブルク共同】ドイツで反移民を掲げる極右、ドイツのための選択肢（AfD）が9月の議会選で第1党となった東部ザクセン・アンハルト州の議会で8日、AfDのジークムント氏が州首相に選出された。ドイツ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15348868.html</guid>
     </item>
     <item>
-      <title>【速報】扶養家族人数で保険料増額、厚労省検討</title>
-      <link>https://www.47news.jp/15349123.html</link>
-      <description>健康保険組合などの保険者が、会社員や公務員の公的医療保険料を、扶養する家族の人数に応じて増 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15349123.html</guid>
+      <title>【速報】岡山市の市立小で児童に「踏み絵」踏ませる</title>
+      <link>https://www.47news.jp/15349622.html</link>
+      <description>岡山市内の市立小に勤務する20代男性教諭が、6年生の社会科の授業で、教科書に載っていた「踏み絵」の写真のコピーを児童に踏ませたことが8日、市教育委員会への取材で分かった。市教委は「不適切で非常に重く ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15349622.html</guid>
+    </item>
+    <item>
+      <title>【速報】不同意わいせつ罪で元小学校教員の男起訴</title>
+      <link>https://www.47news.jp/15349632.html</link>
+      <description>福岡県内の文化系習い事教室に通う複数の女子児童の体を触ったとして、福岡地検飯塚支部が不同意わいせつ罪で、教室を経営する元小学校教員の男（65）を起訴していたことが8日、捜査関係者への取材で分かった。</description>
+      <guid isPermaLink="false">https://www.47news.jp/15349632.html</guid>
+    </item>
+    <item>
+      <title>【速報】りくりゅう、五輪委連合から表彰</title>
+      <link>https://www.47news.jp/15349675.html</link>
+      <description>【香港共同】フィギュアスケートのペアで活躍し、昨季限りで引退した愛称「りくりゅう」の三浦璃来さんと木原龍一さんが8日、香港で行われた各国オリンピック委員会連合（ANOC）の表彰式で、最優秀混合チーム ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15349675.html</guid>
+    </item>
+    <item>
+      <title>【速報】姉の首絞め殺害疑い、岩手県警が妹逮捕</title>
+      <link>https://www.47news.jp/15349742.html</link>
+      <description>岩手県滝沢市の自宅で同居する姉の首を絞めて殺害したとして、県警は8日 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15349742.html</guid>
+    </item>
+    <item>
+      <title>【速報】ランサム攻撃受けた可能性と日刊スポーツ</title>
+      <link>https://www.47news.jp/15349790.html</link>
+      <description>日刊スポーツ新聞東京本社は8日、システム障害が発生した原因として、身代金要求型コンピュ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15349790.html</guid>
     </item>
   </channel>
 </rss>
