@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:01:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:48:46 +0000</lastBuildDate>
     <item>
       <title>正面衝突でロシア高速無人機迎撃 ウクライナ、AI技術で初成功</title>
       <link>https://www.47news.jp/15350377.html</link>
@@ -20,24 +20,6 @@
       <link>https://www.47news.jp/15339762.html</link>
       <description>【カイロ共同】サウジアラビアの首都リヤド中心部にある高層ビル「ファイサリア・タワー」に6日、攻撃があった。ロイター通信は無人機がビルに衝突、爆発したと報じた。イエメンの親イラン武装組織フーシ派が攻撃 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15339762.html</guid>
-    </item>
-    <item>
-      <title>中国情報機関と深く関係か エヌビディアの取引企業、米報道</title>
-      <link>https://www.47news.jp/15351110.html</link>
-      <description>【ワシントン共同】米紙ニューヨーク・タイムズ（NYT）は8日、半導体大手エヌビディアと取引があったシンガポール拠点のデータセンター企業メガスピードの複数の幹部が、中国の情報機関の国家安全省と接触を続 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15351110.html</guid>
-    </item>
-    <item>
-      <title>真珠湾で日米合同追悼式典 攻撃85年、「和解と友情」</title>
-      <link>https://www.47news.jp/15350599.html</link>
-      <description>【ホノルル共同】旧日本軍による米ハワイの真珠湾攻撃から85年となり、日米合同の追悼式典が8日、湾内のフォード島で開かれ、出席者が黙とうをささげた。日本の長徳英晶駐ホノルル総領事はあいさつで「将来の世 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15350599.html</guid>
-    </item>
-    <item>
-      <title>米「好戦的」広報部長が退任へ ホワイトハウス、来年初め</title>
-      <link>https://www.47news.jp/15351241.html</link>
-      <description>【ワシントン共同】米ホワイトハウスのスティーブン・チョン広報部長は8日、来年初めに退任するとX（旧ツイッター）で発表した。「史上最高の大統領に仕えた」とトランプ大統領に謝意を示した。政権に批判的な報 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15351241.html</guid>
     </item>
     <item>
       <title>NY市長、富裕層への増税構想 無料保育の財源、州との調整焦点</title>
@@ -136,34 +118,58 @@
       <guid isPermaLink="false">https://www.47news.jp/15354510.html</guid>
     </item>
     <item>
-      <title>【速報】福岡百条委、複数の元議長らを証人尋問へ</title>
-      <link>https://www.47news.jp/15354375.html</link>
-      <description>福岡県議会の一連の疑惑を調べる百条委員会は9日、元議長や議会事務局元幹部計6人を18日に、 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15354375.html</guid>
-    </item>
-    <item>
-      <title>【速報】109シネマズ、11日から全館営業再開へ</title>
-      <link>https://www.47news.jp/15354477.html</link>
-      <description>不正アクセスを受けた影響で休館中の映画館「109シネマズ」を運営する東急レク ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15354477.html</guid>
-    </item>
-    <item>
-      <title>【速報】広島の発砲、死亡の2人は歯科医と85歳男</title>
-      <link>https://www.47news.jp/15354511.html</link>
-      <description>広島県警は9日、広島市の歯科医院での発砲で死亡した2人の身元が歯科医谷口雅昭さん（67）と、韓国籍で広島市安佐北区の職業不詳崔正夫容疑者（85）と確認されたと明らかにした。患者として訪れており、殺人 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15354511.html</guid>
-    </item>
-    <item>
-      <title>【速報】自民が減税法案の11日採決提案、立民拒否</title>
-      <link>https://www.47news.jp/15354520.html</link>
-      <description>自民党の磯崎仁彦参院国対委員長は9日、立憲民主党の斎藤嘉隆国対委員長と会談し、消費税減税関連法案を11日に参院特別委員会で採決し、本会議に緊急上程する日程を提案した。斎藤氏は拒否した。斎藤氏が記者団 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15354520.html</guid>
-    </item>
-    <item>
       <title>【速報】北朝鮮ミサイルは800キロ以上飛行と韓国軍</title>
       <link>https://www.47news.jp/15354533.html</link>
       <description>【ソウル共同】韓国軍は9日、北朝鮮が発射した短距離弾道ミ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15354533.html</guid>
+    </item>
+    <item>
+      <title>【速報】イスラエル新政権の信任投票、10日実施へ</title>
+      <link>https://www.47news.jp/15354930.html</link>
+      <description>【エルサレム共同】イスラエルの国会議長は9日、アイゼンコット元参謀総長が主導する新政権の信任投票を行う ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15354930.html</guid>
+    </item>
+    <item>
+      <title>台湾、高速鉄道を追加購入 日本から、新幹線ベース</title>
+      <link>https://www.47news.jp/15354902.html</link>
+      <description>【台北共同】台湾高速鉄道（台湾高鉄）は9日、日本から高速鉄道車両を追加購入すると発表した。東海道新幹線の車両をベースにした新型車両「N700ST」を12編成導入する。日立製作所と東芝から約1247億 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15354902.html</guid>
+    </item>
+    <item>
+      <title>イスラエル10日信任投票へ ネタニヤフ氏退陣に現実味</title>
+      <link>https://www.47news.jp/15355085.html</link>
+      <description>【エルサレム共同】イスラエルの国会議長は9日、中道ヤシャルの党首アイゼンコット元参謀総長が主導する新政権の信任投票を行う本会議を10日午後2時（日本時間同日午後9時）に開くよう議会へ要請した。地元メ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15355085.html</guid>
+    </item>
+    <item>
+      <title>【速報】陸自3尉死亡、遺族が記者会見</title>
+      <link>https://www.47news.jp/15355073.html</link>
+      <description>陸上自衛隊の3等陸尉が死亡した事件で、いったん中止となった遺族の記者会見が ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15355073.html</guid>
+    </item>
+    <item>
+      <title>【速報】厚労省、介護負担算定に金融所得反映へ</title>
+      <link>https://www.47news.jp/15355076.html</link>
+      <description>厚生労働省は、金融機関が持つ金融所得情報を介護サービスの保険料の算定や自己負担割合の ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15355076.html</guid>
+    </item>
+    <item>
+      <title>【速報】「毎日とてもつらい」と3尉の遺族</title>
+      <link>https://www.47news.jp/15355079.html</link>
+      <description>陸上自衛隊の3等陸尉が死亡した事件で、記者会見した遺族は、「あの ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15355079.html</guid>
+    </item>
+    <item>
+      <title>【速報】「全身傷だらけでかわいそう」と遺族</title>
+      <link>https://www.47news.jp/15355083.html</link>
+      <description>陸上自衛隊の3等陸尉が死亡した事件で、会見した3尉の遺族は「 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15355083.html</guid>
+    </item>
+    <item>
+      <title>【速報】「人のため自衛官になった」と遺族</title>
+      <link>https://www.47news.jp/15355124.html</link>
+      <description>陸上自衛隊の3等陸尉が死亡した事件で、会見した遺族は、3尉について「人のためになることがしたい ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15355124.html</guid>
     </item>
   </channel>
 </rss>
