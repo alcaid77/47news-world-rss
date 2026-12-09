@@ -8,25 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:49:07 +0000</lastBuildDate>
-    <item>
-      <title>日韓「友好協力の継続へ努力」 次期大統領候補のソウル市長</title>
-      <link>https://www.47news.jp/15353215.html</link>
-      <description>【ソウル共同】韓国の呉世勲ソウル市長は9日までに市庁で共同通信のインタビューに応じ「日韓間の友好協力の雰囲気が今後も続くよう努力していく」と述べた。保守系野党「国民の力」所属の呉氏は6月の市長選で通 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15353215.html</guid>
-    </item>
-    <item>
-      <title>【速報】北朝鮮が日本海に飛翔体発射と韓国軍</title>
-      <link>https://www.47news.jp/15353994.html</link>
-      <description>【ソウル共同】韓国軍は9日、北朝鮮が日本海に向 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15353994.html</guid>
-    </item>
-    <item>
-      <title>CIA、米AI企業と機密共有 対中優位維持へ方針転換か</title>
-      <link>https://www.47news.jp/15353927.html</link>
-      <description>【ワシントン共同】米紙ワシントン・ポスト電子版は8日、中国の人工知能（AI）開発を巡り、米中央情報局（CIA）が最高機密に当たる情報や分析の一部を米国の主要なAI関連企業に共有していると報じた。当局 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15353927.html</guid>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 17:40:26 +0000</lastBuildDate>
     <item>
       <title>大統領会見参加日本人記者を警戒 「諜報員」の可能性とロシア高官</title>
       <link>https://www.47news.jp/15354295.html</link>
@@ -76,12 +58,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15355487.html</guid>
     </item>
     <item>
-      <title>イスラエル10日信任投票へ 政権交代の可能性高まる</title>
-      <link>https://www.47news.jp/15355085.html</link>
-      <description>【エルサレム共同】イスラエル国会（定数120）は9日、中道ヤシャルの党首アイゼンコット元参謀総長が主導する新政権の信任投票を行う本会議を10日午後3時半（日本時間同日午後10時半）に開くことを決定し ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15355085.html</guid>
-    </item>
-    <item>
       <title>【速報】ピレイ氏、ロヒンギャ巡るICJ判決を評価</title>
       <link>https://www.47news.jp/15355594.html</link>
       <description>【オスロ共同】ピレイ元国連人権高等弁務官はノーベル平和賞授賞式を前にした9日の記者会見で、国際司法裁判所（ICJ）がミャンマーによる少数民族ロヒンギャ迫害を集団殺害と認定した判決を「国際刑事司法制度 ...</description>
@@ -112,16 +88,22 @@
       <guid isPermaLink="false">https://www.47news.jp/15355555.html</guid>
     </item>
     <item>
-      <title>【速報】NY株、続伸して始まる</title>
-      <link>https://www.47news.jp/15355696.html</link>
-      <description>【ニューヨーク共同】9日のニューヨーク株式市場のダウ工業株30種平均は続伸し、午前9 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15355696.html</guid>
-    </item>
-    <item>
       <title>【速報】「私は北海道新聞の記者」とスパイ容疑否定</title>
       <link>https://www.47news.jp/15355701.html</link>
       <description>【モスクワ共同】北海道新聞の今井裕紀記者は9日の勾留延長の可否を巡る審理が行われたモスクワの地区裁判所 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15355701.html</guid>
+    </item>
+    <item>
+      <title>イスラエル10日信任投票へ 政権交代の可能性高まる</title>
+      <link>https://www.47news.jp/15355085.html</link>
+      <description>【エルサレム共同】イスラエル国会（定数120）は9日、中道ヤシャルの党首アイゼンコット元参謀総長が主導する新政権の信任投票を行う本会議を10日午後3時半（日本時間同日午後10時半）に開くことを決定し ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15355085.html</guid>
+    </item>
+    <item>
+      <title>北海道新聞記者、スパイ罪で起訴 今井さん、勾留3カ月延長</title>
+      <link>https://www.47news.jp/15355744.html</link>
+      <description>【モスクワ共同】モスクワの地区裁判所は9日、ロシア当局によるスパイ容疑での拘束が続く北海道新聞の今井裕紀記者（34）の3カ月の勾留延長を決定した。今井さんの捜査を続ける連邦保安局（FSB）が延長を申 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15355744.html</guid>
     </item>
     <item>
       <title>【速報】「パパは元気と伝えて」と拘束の道新記者</title>
@@ -140,6 +122,18 @@
       <link>https://www.47news.jp/15355721.html</link>
       <description>【モスクワ共同】モスクワの地区裁判所は9日、スパイ容疑で10月から拘束が続 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15355721.html</guid>
+    </item>
+    <item>
+      <title>【速報】イスラエル新政権の信任投票、10日に決定</title>
+      <link>https://www.47news.jp/15355741.html</link>
+      <description>【エルサレム共同】イスラエル国会は9日、中道ヤシャルの党首アイゼンコット元参謀総長が主導する新政権の ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15355741.html</guid>
+    </item>
+    <item>
+      <title>【速報】北海道新聞記者をスパイ罪で起訴とロ外務省</title>
+      <link>https://www.47news.jp/15355786.html</link>
+      <description>【モスクワ共同】ロシア外務省のザハロワ情報局長は9日の記者会見で、北海道新聞の今井裕紀記者がス ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15355786.html</guid>
     </item>
   </channel>
 </rss>
