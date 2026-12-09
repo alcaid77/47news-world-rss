@@ -8,19 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:22:18 +0000</lastBuildDate>
-    <item>
-      <title>【速報】ロが道新記者の不服申し立て退けたと報道</title>
-      <link>https://www.47news.jp/15350009.html</link>
-      <description>【モスクワ共同】ロシアの独立系メディアは8日、スパイ容疑で拘束された北海道新聞 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15350009.html</guid>
-    </item>
-    <item>
-      <title>【速報】独東部州で戦後初の極右政権発足</title>
-      <link>https://www.47news.jp/15350091.html</link>
-      <description>【マクデブルク共同】ドイツ東部ザクセン・アンハルト州で8日、極右、ドイツのための選 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15350091.html</guid>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 05:44:24 +0000</lastBuildDate>
     <item>
       <title>ドイツ、戦後初の極右州政権発足 AfD首相選出、歴史的転換</title>
       <link>https://www.47news.jp/15348868.html</link>
@@ -32,6 +20,12 @@
       <link>https://www.47news.jp/15350033.html</link>
       <description>【モスクワ共同】ロシア独立系メディアは8日、スパイ容疑で拘束されている北海道新聞の今井裕紀記者（34）の拘束に対する不服申し立てを、モスクワの裁判所が退けたと報じた。今井さんの勾留期限は12日。 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15350033.html</guid>
+    </item>
+    <item>
+      <title>ポーランドのピアニスト、18日演奏会 入場無料 沖縄コンベンションセンター</title>
+      <link>https://www.47news.jp/15352763.html</link>
+      <description>ポーランド出身のピアニスト、ピョートル・オルロフさんによるピアノリサイタルが18日午後6時30分から、宜野湾市の沖縄コンベンションセンター劇場棟である。入場無料。障がい者週間の一環で、東欧諸国で活動 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15352763.html</guid>
     </item>
     <item>
       <title>フランス、新たに原発8基建設へ 計14基、電力需要増に対応</title>
@@ -112,9 +106,21 @@
       <guid isPermaLink="false">https://www.47news.jp/15351425.html</guid>
     </item>
     <item>
-      <title>フーシ派、サウジのビル攻撃か 首都リヤド、高さ300メートル</title>
+      <title>【速報】韓国与党、最高裁長官の弾劾訴追案提出</title>
+      <link>https://www.47news.jp/15352292.html</link>
+      <description>【ソウル共同】韓国の革新系与党「共に民主党」などは9日、☆（曹の曲が由）喜大最高裁長官の弾劾訴追案を国会に提出した。週内にも採決する見通し。与党は国会で議席の過半数を占めており、可決される公算が大き ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15352292.html</guid>
+    </item>
+    <item>
+      <title>韓国、最高裁長官の弾劾案を提出 革新系与党、週内にも採決</title>
+      <link>https://www.47news.jp/15352592.html</link>
+      <description>【ソウル共同】韓国の革新系与党「共に民主党」などは9日、チョ喜大最高裁長官の弾劾訴追案を国会に提出した。週内にも採決する見通し。与党は国会で議席の過半数を占めており、可決される公算が大きい。与党は李 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15352592.html</guid>
+    </item>
+    <item>
+      <title>フーシ派、サウジ高層ビル攻撃か 首都リヤド、高さ300mの象徴</title>
       <link>https://www.47news.jp/15351541.html</link>
-      <description>【カイロ共同】サウジアラビアの国営通信は9日、首都リヤドに向けてイエメンの親イラン武装組織フーシ派がミサイルを発射したと伝えた。ロイター通信によると、リヤドでは9日、大きな爆発音が聞こえ、中心部から ...</description>
+      <description>【カイロ共同】ロイター通信は9日、サウジアラビアの首都リヤドにある高層ビル「キングダム・センター」が、イエメンの親イラン武装組織フーシ派の攻撃を受けたと報じた。99階建てで高さ約300メートルのキン ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15351541.html</guid>
     </item>
     <item>
@@ -124,34 +130,34 @@
       <guid isPermaLink="false">https://www.47news.jp/15352510.html</guid>
     </item>
     <item>
-      <title>【速報】規制委、浜岡原発不正の深刻度「最悪」了承</title>
-      <link>https://www.47news.jp/15352263.html</link>
-      <description>中部電力浜岡原発の耐震データ不正を巡り、原子力規制委員会は9日の定例会合で、不正の深刻 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15352263.html</guid>
+      <title>【速報】規制委評価「重く受け止める」と中部電</title>
+      <link>https://www.47news.jp/15352591.html</link>
+      <description>中部電力は9日、浜岡原発データ不正を巡る原子力規制委員会の暫定評価を「大変重く受け止めてい ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15352591.html</guid>
     </item>
     <item>
-      <title>【速報】参院5野党、減税法案を否決方針で一致</title>
-      <link>https://www.47news.jp/15352272.html</link>
-      <description>立憲民主、国民民主など参院野党5党の国対委員長は9日の会談で、消費税減税関連法案の採決を巡り、一 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15352272.html</guid>
+      <title>【速報】福岡県議会の視察文書偽造、改めて監査へ</title>
+      <link>https://www.47news.jp/15352944.html</link>
+      <description>福岡県議会の高額な海外視察に関する公文書偽造問題で、県監査委員が改めて視察費用を監査する方向で調整していることが9日、分かった。3月には住民監査請求を棄却しており、委員の職権で調べる方針。異例の対応 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15352944.html</guid>
     </item>
     <item>
-      <title>【速報】減税法、本会議への緊急上程認めずと野党</title>
-      <link>https://www.47news.jp/15352288.html</link>
-      <description>立憲民主など参院野党5党の国対委員長は、消費税減税関連法案の採決を巡り、参院特別委員会で ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15352288.html</guid>
+      <title>【速報】国民、会館パーティー利用で2議員処分</title>
+      <link>https://www.47news.jp/15353156.html</link>
+      <description>国民民主党は9日の総務会で、労働組合系の政治団体が開催した政治資金パーティーを巡り、衆参両院の議員会館の利用を申請した浅野哲副代表と平戸航太参院議員を、党倫理規則に基づく「幹事長名による注意」とした ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15353156.html</guid>
     </item>
     <item>
-      <title>【速報】韓国与党、最高裁長官の弾劾訴追案提出</title>
-      <link>https://www.47news.jp/15352292.html</link>
-      <description>【ソウル共同】韓国の革新系与党「共に民主党」などは9日、☆（曹の曲が由）喜大最高裁長官の弾劾訴追案を国会に提出した。週内にも採決する見通し。与党は国会で議席の過半数を占めており、可決される公算が大き ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15352292.html</guid>
+      <title>【速報】自民党本部前火炎瓶、男に懲役15年</title>
+      <link>https://www.47news.jp/15353159.html</link>
+      <description>東京都千代田区の自民党本部前で警戒中の機動隊員らに火炎瓶を投げたなどとして、殺人未遂や火炎瓶処罰法違反の罪に問われた職業不詳臼田敦伸被告（51）の裁判員裁判で、東京地裁は9日、求刑通り懲役15年の判 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15353159.html</guid>
     </item>
     <item>
-      <title>【速報】規制委、浜岡原発の再稼働審査凍結へ</title>
-      <link>https://www.47news.jp/15352513.html</link>
-      <description>中部電力浜岡原発の耐震データ不正を巡り、原子力規制委員会は、中部電が自律的な改善が見込める状態 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15352513.html</guid>
+      <title>【速報】ガソリン171円80銭、2週連続値上がり</title>
+      <link>https://www.47news.jp/15353162.html</link>
+      <description>経済産業省が9日発表した7日時点のレギュラーガソリン1リットル当たりの全国平均小売価格は ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15353162.html</guid>
     </item>
   </channel>
 </rss>
