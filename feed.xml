@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:55:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:45:21 +0000</lastBuildDate>
     <item>
       <title>Ｋ－ＰＯＰに「どんどんはまってしまう」日本の若者たち…その裏側に韓国政府の政策があった ファンは単なる消費者ではない「プロシューマー」とは？</title>
       <link>https://www.47news.jp/15357209.html</link>
@@ -130,18 +130,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15361561.html</guid>
     </item>
     <item>
-      <title>【速報】米中「貿易休戦」を延長するとトランプ氏</title>
-      <link>https://www.47news.jp/15361652.html</link>
-      <description>【ワシントン共同】トランプ米大統領は10日、来年1月に期限を迎える中国との「貿易 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15361652.html</guid>
-    </item>
-    <item>
-      <title>【速報】NY株、続落して始まる</title>
-      <link>https://www.47news.jp/15361676.html</link>
-      <description>【ニューヨーク共同】10日のニューヨーク株式市場のダウ工業株30種平均は続落し、午前9 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15361676.html</guid>
-    </item>
-    <item>
       <title>【速報】ノーベル賞授賞式始まる</title>
       <link>https://www.47news.jp/15361694.html</link>
       <description>【ストックホルム共同】ノーベル賞の授賞式が10日夕（日本時間11日 ...</description>
@@ -158,6 +146,18 @@
       <link>https://www.47news.jp/15361729.html</link>
       <description>【エルサレム共同】イスラエル国会は10日、中道政党ヤシャルのアイゼンコ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15361729.html</guid>
+    </item>
+    <item>
+      <title>【速報】「非常に感激」と硤合氏</title>
+      <link>https://www.47news.jp/15361759.html</link>
+      <description>【ストックホルム共同】ノーベル化学賞を受賞した硤合憲三・東京理科大栄誉教授は、授賞式 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15361759.html</guid>
+    </item>
+    <item>
+      <title>【速報】NY株、一時1100ドル超安</title>
+      <link>https://www.47news.jp/15361760.html</link>
+      <description>【ニューヨーク共同】10日のニューヨーク株式市場のダウ工業株30種平均 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15361760.html</guid>
     </item>
   </channel>
 </rss>
