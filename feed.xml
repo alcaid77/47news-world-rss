@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:45:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:41:07 +0000</lastBuildDate>
     <item>
       <title>NY中国人移民殺害、17歳起訴 地下鉄駅で襲撃</title>
       <link>https://www.47news.jp/15345223.html</link>
@@ -130,12 +130,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15367195.html</guid>
     </item>
     <item>
-      <title>【速報】衆院本会議、23日までの国会延長議決</title>
-      <link>https://www.47news.jp/15367053.html</link>
-      <description>衆院は11日夜の本会議で、臨時国会の会期を23日まで11日間延長することを賛成多数で議決した。 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15367053.html</guid>
-    </item>
-    <item>
       <title>【速報】減税法案、14日午後の参院本会議で採決</title>
       <link>https://www.47news.jp/15367103.html</link>
       <description>参院議院運営委員会は11日夜の理事会で、消費税減税関連法案を ...</description>
@@ -158,6 +152,12 @@
       <link>https://www.47news.jp/15367188.html</link>
       <description>【ニューヨーク共同】11日のニューヨーク株式市場のダウ工業株30種平均は小動きで始まり、 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15367188.html</guid>
+    </item>
+    <item>
+      <title>【速報】NY原油下落、一時75ドル台</title>
+      <link>https://www.47news.jp/15367242.html</link>
+      <description>【ニューヨーク共同】ニューヨークの原油先物相場は11日午前（日本時間12日未明）の取引で下落し ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15367242.html</guid>
     </item>
   </channel>
 </rss>
