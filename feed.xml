@@ -8,24 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:41:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:31:59 +0000</lastBuildDate>
     <item>
       <title>NY中国人移民殺害、17歳起訴 地下鉄駅で襲撃</title>
       <link>https://www.47news.jp/15345223.html</link>
       <description>【ニューヨーク共同】米ニューヨーク・ブルックリンの地下鉄で中国人移民の男性が10代の若者3人に襲撃されて死亡し、ニューヨーク州の大陪審は7日、17歳の少年を殺人罪で起訴した。米メディアが報じた。暴行 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15345223.html</guid>
-    </item>
-    <item>
-      <title>【速報】イスラエル新首相、トランプ米大統領と電話</title>
-      <link>https://www.47news.jp/15362428.html</link>
-      <description>【エルサレム共同】イスラエルのアイゼンコット新首相は10日、トランプ米大統領と電話 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15362428.html</guid>
-    </item>
-    <item>
-      <title>道新記者の拘束は「対日圧力」 ウクライナ外務省が非難</title>
-      <link>https://www.47news.jp/15362075.html</link>
-      <description>【キーウ共同】ウクライナ外務省のチーヒー報道官は10日の記者会見で、ロシア当局による北海道新聞社の今井裕紀記者（34）拘束について、日本から譲歩を引き出すための「圧力戦略だ」と非難した。日本との連帯 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15362075.html</guid>
     </item>
     <item>
       <title>【速報】「新たな道の始まり」とイスラエル新首相</title>
@@ -124,22 +112,16 @@
       <guid isPermaLink="false">https://www.47news.jp/15367022.html</guid>
     </item>
     <item>
-      <title>ロシア軍、バス攻撃20人死亡 ウクライナ南部、11人負傷</title>
-      <link>https://www.47news.jp/15367195.html</link>
-      <description>【キーウ共同】ロシア軍は11日、ウクライナ南部ザポリージャでバスを攻撃し、20人が死亡、11人が負傷した。ザポリージャ州当局が発表した。10日には首都キーウや東部ドニプロをミサイルで攻撃した。首都近 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15367195.html</guid>
-    </item>
-    <item>
-      <title>【速報】減税法案、14日午後の参院本会議で採決</title>
-      <link>https://www.47news.jp/15367103.html</link>
-      <description>参院議院運営委員会は11日夜の理事会で、消費税減税関連法案を ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15367103.html</guid>
-    </item>
-    <item>
       <title>【速報】ロ軍、ウクライナ南部でバス攻撃20人死亡</title>
       <link>https://www.47news.jp/15367170.html</link>
       <description>【キーウ共同】ロシア軍は11日、ウクライナ南部ザポリージャ州でバスを ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15367170.html</guid>
+    </item>
+    <item>
+      <title>ロシア軍、バス攻撃20人死亡 ウクライナ南部、11人負傷</title>
+      <link>https://www.47news.jp/15367195.html</link>
+      <description>【キーウ共同】ロシア軍は11日、ウクライナ南部ザポリージャでバスを攻撃し、20人が死亡、11人が負傷した。ザポリージャ州当局が発表した。10日には首都キーウや東部ドニプロをミサイルで攻撃した。首都近 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15367195.html</guid>
     </item>
     <item>
       <title>【速報】首相、G20出席のため13日から米国訪問</title>
@@ -158,6 +140,18 @@
       <link>https://www.47news.jp/15367242.html</link>
       <description>【ニューヨーク共同】ニューヨークの原油先物相場は11日午前（日本時間12日未明）の取引で下落し ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15367242.html</guid>
+    </item>
+    <item>
+      <title>【速報】ロがウクライナとの一時停戦合意と米大統領</title>
+      <link>https://www.47news.jp/15367303.html</link>
+      <description>【ワシントン共同】トランプ米大統領は11日、ロシアのプーチン大統領がウクライナと年末年始に一時停 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15367303.html</guid>
+    </item>
+    <item>
+      <title>【速報】ロとウクライナが1702人ずつ捕虜交換へ</title>
+      <link>https://www.47news.jp/15367304.html</link>
+      <description>【ワシントン共同】トランプ米大統領は11日、ロシアのプーチン大統領と協議し、ロシ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15367304.html</guid>
     </item>
   </channel>
 </rss>
