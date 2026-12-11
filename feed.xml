@@ -8,18 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:47:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:49:59 +0000</lastBuildDate>
     <item>
       <title>Ｋ－ＰＯＰに「どんどんはまってしまう」日本の若者たち…その裏側に韓国政府の政策があった ファンは単なる消費者ではない「プロシューマー」とは？</title>
       <link>https://www.47news.jp/15357209.html</link>
       <description>東京都内に住む会社員の斉藤渚さん（仮名、２８歳）は、韓国のカルチャーに最近まで「流行として触れる程度」だった。幼い頃、母や祖母が韓国ドラマ「冬のソナタ」に熱中していた記憶はある。周囲にＫ－ＰＯＰ好き ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15357209.html</guid>
-    </item>
-    <item>
-      <title>今年の人はアモデイCEO 米誌タイム、アンソロピック</title>
-      <link>https://www.47news.jp/15361520.html</link>
-      <description>【ニューヨーク共同】米誌タイムは10日、毎年恒例の「パーソン・オブ・ザ・イヤー（今年の人）」に、米人工知能（AI）開発企業アンソロピックのダリオ・アモデイ最高経営責任者（CEO）を選んだと発表した。 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15361520.html</guid>
     </item>
     <item>
       <title>【速報】ピレイ氏、米中ロ首脳のICCけん制に反発</title>
@@ -124,40 +118,52 @@
       <guid isPermaLink="false">https://www.47news.jp/15363022.html</guid>
     </item>
     <item>
-      <title>ロシアのミサイル攻撃で2人死亡 キーウ、再開のバレエ公演中止</title>
-      <link>https://www.47news.jp/15363541.html</link>
-      <description>【キーウ共同】ロシア軍は10日、ウクライナの首都キーウや東部ドニプロをミサイルで攻撃した。首都近郊キーウ州の地元当局者は11日、ミサイル攻撃により2人が死亡したと発表した。無人機攻撃で被害を受けてか ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15363541.html</guid>
-    </item>
-    <item>
-      <title>【速報】東証、午前終値1925円安</title>
-      <link>https://www.47news.jp/15363659.html</link>
-      <description>11日の東京株式市場の日経平均株価（225種）午前終値は、前日終 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15363659.html</guid>
-    </item>
-    <item>
-      <title>【速報】大分女性刺殺・遺棄事件で拘禁刑19年求刑</title>
-      <link>https://www.47news.jp/15363682.html</link>
-      <description>大分市の自宅で3月、出会い系サイトで知り合った女性を刺殺し、大分県の山中に遺棄したとして、殺人罪などに問われた無職姫野忠文被告（59）の裁判員裁判が11日、大分地裁で開かれ、検察側は拘禁刑19年を求 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15363682.html</guid>
-    </item>
-    <item>
       <title>【速報】米サイバー軍にハッキングと報道</title>
       <link>https://www.47news.jp/15363728.html</link>
       <description>【ワシントン共同】米NBCテレビは10日、サイバー空間での防御・攻撃を担うサイバー軍のネットワー ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15363728.html</guid>
     </item>
     <item>
-      <title>【速報】非核三原則の例外規定、予断控えると首相</title>
-      <link>https://www.47news.jp/15363779.html</link>
-      <description>高市首相は参院本会議で、安保関連3文書改定を巡り、非核三原則の例外規定は盛り込むべきではないとの指摘に「改定は厳しさを増す安保環境を踏まえ検討を進めている。具体的な内容や表現ぶりについて予断すること ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15363779.html</guid>
+      <title>ロシアのミサイル攻撃で2人死亡 キーウ、再開のバレエ公演中止</title>
+      <link>https://www.47news.jp/15363541.html</link>
+      <description>【キーウ共同】ロシア軍は10日、ウクライナの首都キーウや東部ドニプロをミサイルで攻撃した。首都近郊キーウ州の地元当局者は11日、ミサイル攻撃により2人が死亡したと発表した。無人機攻撃で被害を受けてか ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15363541.html</guid>
     </item>
     <item>
-      <title>【速報】山形の潜水死亡事故で県部長ら8人処分</title>
-      <link>https://www.47news.jp/15363785.html</link>
-      <description>山形県鶴岡市の沖合で2025年4月、県水産研究所の研究員が潜水作業中に死亡した事故に関し、県が農林水産部長ら計8人を減給や停職などの懲戒処分にしたことが11日分かった。10日付。関係者が明らかにした ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15363785.html</guid>
+      <title>米サイバー軍にハッキングか FBIは10万人超の情報流出</title>
+      <link>https://www.47news.jp/15364064.html</link>
+      <description>【ワシントン共同】米NBCテレビは10日、サイバー空間での防御・攻撃を担うサイバー軍のネットワークが最近、外国の敵対勢力にハッキングされたと報じた。どの程度の被害が生じたかは不明。関係筋の話としてい ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15364064.html</guid>
+    </item>
+    <item>
+      <title>【速報】スノーボードW杯ハーフパイプで山田が優勝</title>
+      <link>https://www.47news.jp/15364461.html</link>
+      <description>スノーボードのワールドカップ（W杯）は11日、中国の張家口・密苑でハーフパイ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15364461.html</guid>
+    </item>
+    <item>
+      <title>【速報】不明小型機、訓練空域進入報告後に連絡なし</title>
+      <link>https://www.47news.jp/15364616.html</link>
+      <description>国土交通省大分空港事務所は11日、消息不明となっている小型機と国交省側が最後に連絡が取れたのは、離陸約10分後の午前8時20分ごろで、訓練空域に入ったとの報告だと説明した。救難信号は受信していないと ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15364616.html</guid>
+    </item>
+    <item>
+      <title>【速報】NY原油急落、一時80ドル割れ</title>
+      <link>https://www.47news.jp/15364621.html</link>
+      <description>【ニューヨーク共同】ニューヨーク・マーカンタイル取引所の原油先物相場は10日深夜（日本時間11日午後）の取引で急落し、指標となる米国産標準油種（WTI）の2027年1月渡しが一時1バレル＝80ドルを ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15364621.html</guid>
+    </item>
+    <item>
+      <title>【速報】重要土地取得の許可制導入へ改正法成立</title>
+      <link>https://www.47news.jp/15364623.html</link>
+      <description>自衛隊基地周辺などの安全保障上重要な土地の取得に事前許可制を導入する ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15364623.html</guid>
+    </item>
+    <item>
+      <title>【速報】法人実質支配者の報告義務化の新法が成立</title>
+      <link>https://www.47news.jp/15364641.html</link>
+      <description>法人の「実質的支配者」の届け出を義務付ける新法が11日の参院本会議で、与野党の賛成多数により可決、成立 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15364641.html</guid>
     </item>
   </channel>
 </rss>
