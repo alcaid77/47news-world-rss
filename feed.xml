@@ -8,24 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:42:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:33:09 +0000</lastBuildDate>
     <item>
       <title>ポケモンカード25億円超で落札 米競売、ギネス記録更新</title>
       <link>https://www.47news.jp/13875725.html</link>
       <description>【ニューヨーク共同】人気ゲーム「ポケットモンスター」の希少なトレーディングカードが16日、米競売会社ゴールディン主催のオンライン競売で、手数料を含め1649万2千ドル（約25億2800万円）で落札さ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/13875725.html</guid>
-    </item>
-    <item>
-      <title>【速報】ロとウクライナが1702人ずつ捕虜交換へ</title>
-      <link>https://www.47news.jp/15367304.html</link>
-      <description>【ワシントン共同】トランプ米大統領は11日、ロシアのプーチン大統領と協議し、ロシ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15367304.html</guid>
-    </item>
-    <item>
-      <title>【イスラエル】新首相は中東安定目指せ</title>
-      <link>https://www.47news.jp/15367379.html</link>
-      <description>イスラエルに新首相が誕生した。国際世論に背を向けた強硬路線を改め中東の安定を取り戻すことができるか、手腕が注目される。 イスラエル国会は１０日、新連立政権を承認した。中道政党ヤシャルのアイゼンコット ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15367379.html</guid>
     </item>
     <item>
       <title>ウクライナの星に願いを 羽咋市でクリスマスの星模した飾り作る催し</title>
@@ -118,6 +106,12 @@
       <guid isPermaLink="false">https://www.47news.jp/15368795.html</guid>
     </item>
     <item>
+      <title>【速報】米国務省、日本の防衛費増額を評価</title>
+      <link>https://www.47news.jp/15368966.html</link>
+      <description>【ワシントン共同】米国務省の報道担当者は11日、高市政権が2031年度に国内総生産（GDP）比3％程度となる見通しの防衛費増額を表明したことについて「35年までに3.5％になる軌道に乗っている」と評 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15368966.html</guid>
+    </item>
+    <item>
       <title>米、日本の防衛費増額評価 「GDP3.5％へ道」</title>
       <link>https://www.47news.jp/15368993.html</link>
       <description>【ワシントン共同】米国務省の報道担当者は11日、高市政権が2031年度に国内総生産（GDP）比3％程度となる見通しの防衛費増額を表明したことについて「35年までに3.5％になる軌道に乗っている」と評 ...</description>
@@ -130,34 +124,34 @@
       <guid isPermaLink="false">https://www.47news.jp/15369390.html</guid>
     </item>
     <item>
-      <title>【速報】米つなぎ予算案が議会通過、政府閉鎖回避へ</title>
-      <link>https://www.47news.jp/15368665.html</link>
-      <description>【ワシントン共同】米上院は11日、来年3月までの政府支出を賄うつなぎ予算案を賛成多数で可決した。米メディアが報じた。下院は可決済みで、議会を通過。トランプ大統領の署名を経て成立する見通しで政府閉鎖は ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15368665.html</guid>
+      <title>【速報】愛媛県沖の海底で墜落小型機の翼発見と海保</title>
+      <link>https://www.47news.jp/15369918.html</link>
+      <description>第6管区海上保安本部によると、小型機が墜落した愛媛県沖で12日、水深約66メートルの海底から小型機の翼らしきものが見つかり、機体に書かれた文字などから事故機と判断した。乗っていた3人の行方は分からず ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15369918.html</guid>
     </item>
     <item>
-      <title>【速報】米国務省、日本の防衛費増額を評価</title>
-      <link>https://www.47news.jp/15368966.html</link>
-      <description>【ワシントン共同】米国務省の報道担当者は11日、高市政権が2031年度に国内総生産（GDP）比3％程度となる見通しの防衛費増額を表明したことについて「35年までに3.5％になる軌道に乗っている」と評 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15368966.html</guid>
+      <title>【速報】ロシア軍のバス攻撃、死者27人に</title>
+      <link>https://www.47news.jp/15369927.html</link>
+      <description>【キーウ共同】ウクライナ国家非常事態庁は12日、南部ザポリージャで11日にあったロシア軍に ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15369927.html</guid>
     </item>
     <item>
-      <title>【速報】小型機墜落で事故調査官が大分の事業所入り</title>
-      <link>https://www.47news.jp/15369318.html</link>
-      <description>愛媛・佐田岬北東の海上で11日に本田航空の小型機が墜落した事故で、運輸安全委員会の航空事故 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15369318.html</guid>
+      <title>【速報】熊本の被災小学校に「活断層の可能性」</title>
+      <link>https://www.47news.jp/15370008.html</link>
+      <description>熊本大の地質学の専門家は12日、7月の熊本地震でグラウンドに断層が現れた熊本県八代市の龍峯 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15370008.html</guid>
     </item>
     <item>
-      <title>【速報】整備や訓練記録など調べると事故調査官</title>
-      <link>https://www.47news.jp/15369461.html</link>
-      <description>愛媛県沖で小型機が墜落した事故で運輸安全委員会の航空事故調査官は12日、報道陣の取材に、小型機はエンジンが二つあったとして「通常であれば事故に至る状況ではないと思われる」と述べた。整備や訓練記録、天 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15369461.html</guid>
+      <title>【速報】セルビアで工場爆発、負傷者600人超</title>
+      <link>https://www.47news.jp/15370028.html</link>
+      <description>【ウィーン共同】セルビアの首都ベオグラード近郊の爆発物製造工場で12日、大規模な爆発が ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15370028.html</guid>
     </item>
     <item>
-      <title>【速報】津田塾大教授の萱野氏が愛知知事選出馬表明</title>
-      <link>https://www.47news.jp/15369476.html</link>
-      <description>津田塾大の萱野稔人教授は12日、名古屋市内で記者会見を開き、任期満 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15369476.html</guid>
+      <title>【速報】マンション一室に女性遺体、警視庁が捜査</title>
+      <link>https://www.47news.jp/15370041.html</link>
+      <description>警視庁によると、12日午前、東京都足立区島根4丁目のマンション一室から、血を流した女性 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15370041.html</guid>
     </item>
   </channel>
 </rss>
