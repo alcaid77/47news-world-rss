@@ -8,18 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:38:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:42:06 +0000</lastBuildDate>
     <item>
       <title>ポケモンカード25億円超で落札 米競売、ギネス記録更新</title>
       <link>https://www.47news.jp/13875725.html</link>
       <description>【ニューヨーク共同】人気ゲーム「ポケットモンスター」の希少なトレーディングカードが16日、米競売会社ゴールディン主催のオンライン競売で、手数料を含め1649万2千ドル（約25億2800万円）で落札さ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/13875725.html</guid>
-    </item>
-    <item>
-      <title>【速報】ロがウクライナとの一時停戦合意と米大統領</title>
-      <link>https://www.47news.jp/15367303.html</link>
-      <description>【ワシントン共同】トランプ米大統領は11日、ロシアのプーチン大統領がウクライナと年末年始に一時停 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15367303.html</guid>
     </item>
     <item>
       <title>【速報】ロとウクライナが1702人ずつ捕虜交換へ</title>
@@ -62,6 +56,12 @@
       <link>https://www.47news.jp/15367462.html</link>
       <description>【ニューヨーク共同】カナダ東部ケベック州は11日、高カフェインのエナジードリンクを16歳未満の子どもに対して販売することを禁じた。薬を服用中の子どもがエナジードリンク「レッドブル」を飲んだ後、不整脈 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15367462.html</guid>
+    </item>
+    <item>
+      <title>【速報】キーウの爆弾テロ容疑者、ロシアと関係か</title>
+      <link>https://www.47news.jp/15367845.html</link>
+      <description>【キーウ共同】ウクライナ首都キーウで軍幹部らが殺害された爆弾テロで、ゼレンスキー大統領は11日、容疑 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15367845.html</guid>
     </item>
     <item>
       <title>米財務長官に責任転嫁画策か 先端半導体の流出でラトニック氏</title>
@@ -124,16 +124,10 @@
       <guid isPermaLink="false">https://www.47news.jp/15368993.html</guid>
     </item>
     <item>
-      <title>【速報】キーウの爆弾テロ容疑者、ロシアと関係か</title>
-      <link>https://www.47news.jp/15367845.html</link>
-      <description>【キーウ共同】ウクライナ首都キーウで軍幹部らが殺害された爆弾テロで、ゼレンスキー大統領は11日、容疑 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15367845.html</guid>
-    </item>
-    <item>
-      <title>【速報】夫婦漫才の宮川花子さん死去</title>
-      <link>https://www.47news.jp/15368092.html</link>
-      <description>夫婦漫才で人気を集めた「宮川大助・花子」の宮川花子さんが死去したことが1 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15368092.html</guid>
+      <title>豪の乱射事件1年、銃規制進まず ユダヤ教行事狙い15人犠牲</title>
+      <link>https://www.47news.jp/15369390.html</link>
+      <description>【シドニー共同】オーストラリア・シドニーの観光名所ボンダイビーチで昨年12月、15人が犠牲になった銃乱射事件は14日で発生から1年。ユダヤ教の行事を狙った事件は社会に大きな衝撃を与えた。政府は銃規制 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15369390.html</guid>
     </item>
     <item>
       <title>【速報】米つなぎ予算案が議会通過、政府閉鎖回避へ</title>
@@ -152,6 +146,18 @@
       <link>https://www.47news.jp/15369318.html</link>
       <description>愛媛・佐田岬北東の海上で11日に本田航空の小型機が墜落した事故で、運輸安全委員会の航空事故 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15369318.html</guid>
+    </item>
+    <item>
+      <title>【速報】整備や訓練記録など調べると事故調査官</title>
+      <link>https://www.47news.jp/15369461.html</link>
+      <description>愛媛県沖で小型機が墜落した事故で運輸安全委員会の航空事故調査官は12日、報道陣の取材に、小型機はエンジンが二つあったとして「通常であれば事故に至る状況ではないと思われる」と述べた。整備や訓練記録、天 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15369461.html</guid>
+    </item>
+    <item>
+      <title>【速報】津田塾大教授の萱野氏が愛知知事選出馬表明</title>
+      <link>https://www.47news.jp/15369476.html</link>
+      <description>津田塾大の萱野稔人教授は12日、名古屋市内で記者会見を開き、任期満 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15369476.html</guid>
     </item>
   </channel>
 </rss>
