@@ -8,18 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:28:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:16:06 +0000</lastBuildDate>
     <item>
       <title>ポケモンカード25億円超で落札 米競売、ギネス記録更新</title>
       <link>https://www.47news.jp/13875725.html</link>
       <description>【ニューヨーク共同】人気ゲーム「ポケットモンスター」の希少なトレーディングカードが16日、米競売会社ゴールディン主催のオンライン競売で、手数料を含め1649万2千ドル（約25億2800万円）で落札さ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/13875725.html</guid>
-    </item>
-    <item>
-      <title>ロシア、年末年始の停戦合意 米大統領表明、実現不透明</title>
-      <link>https://www.47news.jp/15367474.html</link>
-      <description>【ワシントン、モスクワ共同】トランプ米大統領は11日、ロシアのプーチン大統領、ウクライナのゼレンスキー大統領とそれぞれ電話会談した。トランプ氏はSNSで、プーチン氏がウクライナと年末年始に一時停戦す ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15367474.html</guid>
     </item>
     <item>
       <title>韓国の大スターＢＴＳのファンコミュニティーで起きた「ある騒動」とは… 「ライブに当選したのに喜べないなんて」巨大ファンダムが生む連帯と息苦しさ</title>
@@ -88,6 +82,18 @@
       <guid isPermaLink="false">https://www.47news.jp/15370204.html</guid>
     </item>
     <item>
+      <title>【速報】セルビア爆発で消防士1人死亡と報道</title>
+      <link>https://www.47news.jp/15370321.html</link>
+      <description>【ウィーン共同】セルビアで12日起きた工場の爆発で、地 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15370321.html</guid>
+    </item>
+    <item>
+      <title>【速報】セルビア工場爆発の負傷者千人以上と保健省</title>
+      <link>https://www.47news.jp/15370444.html</link>
+      <description>【ウィーン共同】セルビアで12日起きた工場の爆発で、同国 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15370444.html</guid>
+    </item>
+    <item>
       <title>世界最高齢117歳の英女性死去 エセル・ケータラムさん</title>
       <link>https://www.47news.jp/15370452.html</link>
       <description>【ロンドン共同】世界最高齢の英国人女性エセル・ケータラムさんが10日、117歳で死去した。長寿を検証する国際団体「ロンジェビクエスト」が11日、発表した。英南部サリー州の介護施設で暮らしていたケータ ...</description>
@@ -100,28 +106,16 @@
       <guid isPermaLink="false">https://www.47news.jp/15370105.html</guid>
     </item>
     <item>
-      <title>北海道ミサイル配備に反発 北朝鮮、対抗措置を警告</title>
+      <title>北朝鮮「日本を重要標的」 長射程ミサイル配備に反発</title>
       <link>https://www.47news.jp/15370651.html</link>
-      <description>【北京共同】北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は12日、北海道の陸上自衛隊上富良野駐屯地に長射程ミサイル「25式高速滑空弾」が配備されたことが周辺国に脅威を及ぼしていると反発し「 ...</description>
+      <description>【北京共同】北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は12日、北海道の陸上自衛隊上富良野駐屯地に長射程ミサイル「25式高速滑空弾」が配備されたことに反発し、北海道を含む長射程ミサイルの ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15370651.html</guid>
     </item>
     <item>
-      <title>爆発で7人死亡、千人超負傷 セルビア首都近郊の軍需工場</title>
+      <title>爆発で11人死亡、千人超負傷 セルビア首都近郊の軍需工場</title>
       <link>https://www.47news.jp/15370108.html</link>
-      <description>【ウィーン共同】セルビアの首都ベオグラード近郊の爆発物製造工場で12日未明、大規模な爆発があり、警察や地元メディアによると、消防士を含む7人が死亡、周辺住民ら1300人以上が重軽傷を負った。軍事用爆 ...</description>
+      <description>【ウィーン共同】セルビアの首都ベオグラード近郊の爆発物製造工場で12日未明、大規模な爆発があり、内務省や地元メディアによると、少なくとも11人が死亡、周辺住民らの重軽傷者は1600人を超えた。軍事用 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15370108.html</guid>
-    </item>
-    <item>
-      <title>【速報】セルビア爆発で消防士1人死亡と報道</title>
-      <link>https://www.47news.jp/15370321.html</link>
-      <description>【ウィーン共同】セルビアで12日起きた工場の爆発で、地 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15370321.html</guid>
-    </item>
-    <item>
-      <title>【速報】セルビア工場爆発の負傷者千人以上と保健省</title>
-      <link>https://www.47news.jp/15370444.html</link>
-      <description>【ウィーン共同】セルビアで12日起きた工場の爆発で、同国 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15370444.html</guid>
     </item>
     <item>
       <title>【速報】フィギュア女子で島田優勝、日本表彰台独占</title>
@@ -140,6 +134,18 @@
       <link>https://www.47news.jp/15370650.html</link>
       <description>【ウィーン共同】セルビアで12日起きた工場の爆発で、地元警察は消防士を含む ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15370650.html</guid>
+    </item>
+    <item>
+      <title>【速報】W杯ジャンプ女子の伊藤が3位</title>
+      <link>https://www.47news.jp/15370853.html</link>
+      <description>ノルディックスキーのワールドカップ（W杯）ジャンプは12日、ドイツのティティゼーノイシュタットで女子 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15370853.html</guid>
+    </item>
+    <item>
+      <title>【速報】セルビア工場爆発の死者11人に</title>
+      <link>https://www.47news.jp/15370858.html</link>
+      <description>【ウィーン共同】セルビアで12日起きた工場の爆発で、同国内務省の当局者は死 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15370858.html</guid>
     </item>
   </channel>
 </rss>
