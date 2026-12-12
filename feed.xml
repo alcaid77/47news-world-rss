@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:17:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:20:00 +0000</lastBuildDate>
     <item>
       <title>米高裁、退役軍人議員処分認めず 命令拒否要求巡り、下級審支持</title>
       <link>https://www.47news.jp/15368424.html</link>
@@ -88,6 +88,12 @@
       <guid isPermaLink="false">https://www.47news.jp/15370452.html</guid>
     </item>
     <item>
+      <title>【速報】北朝鮮、北海道の長射程ミサイル配備に反発</title>
+      <link>https://www.47news.jp/15370624.html</link>
+      <description>【北京共同】北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は12日、北海道に長射程ミサイルが配備されたことに反発し、配備地域を「重要な標的に指定するしかない」と警告した。朝鮮中央通信が報じた ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15370624.html</guid>
+    </item>
+    <item>
       <title>カタルーニャ独立運動指導者帰国 スペインのプチデモン元州首相</title>
       <link>https://www.47news.jp/15370105.html</link>
       <description>【バルセロナ共同】スペイン北東部カタルーニャ州で独立の是非を問う住民投票を強行した後、ベルギーに逃れたプチデモン元州首相が12日、スペインに帰国した。住民投票関連費用を公金から不正に支出したなどとし ...</description>
@@ -104,12 +110,6 @@
       <link>https://www.47news.jp/15370651.html</link>
       <description>【北京共同】北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は12日、北海道の陸上自衛隊上富良野駐屯地に長射程ミサイル「25式高速滑空弾」が配備されたことに反発し、北海道を含む長射程ミサイルの ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15370651.html</guid>
-    </item>
-    <item>
-      <title>【速報】北朝鮮、北海道の長射程ミサイル配備に反発</title>
-      <link>https://www.47news.jp/15370624.html</link>
-      <description>【北京共同】北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は12日、北海道に長射程ミサイルが配備されたことに反発し、配備地域を「重要な標的に指定するしかない」と警告した。朝鮮中央通信が報じた ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15370624.html</guid>
     </item>
     <item>
       <title>【速報】セルビア工場爆発の死者7人に</title>
@@ -134,6 +134,12 @@
       <link>https://www.47news.jp/15371154.html</link>
       <description>【ワシントン共同】ホワイトハウスのケリー副報道官は12日、トランプ大統領が南部マイアミで開かれる20カ国・地域首脳会議（G20サミット）に合わせ、中国の習近平国家主席と15日に少人数の夕食会を開催す ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15371154.html</guid>
+    </item>
+    <item>
+      <title>【速報】W杯ジャンプ男子の小林陵が2位</title>
+      <link>https://www.47news.jp/15371173.html</link>
+      <description>ノルディックスキーのワールドカップ（W杯）ジャンプは12日、ドイツのティティゼーノイシュタットで男子個 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15371173.html</guid>
     </item>
   </channel>
 </rss>
