@@ -8,19 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:16:06 +0000</lastBuildDate>
-    <item>
-      <title>ポケモンカード25億円超で落札 米競売、ギネス記録更新</title>
-      <link>https://www.47news.jp/13875725.html</link>
-      <description>【ニューヨーク共同】人気ゲーム「ポケットモンスター」の希少なトレーディングカードが16日、米競売会社ゴールディン主催のオンライン競売で、手数料を含め1649万2千ドル（約25億2800万円）で落札さ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/13875725.html</guid>
-    </item>
-    <item>
-      <title>韓国の大スターＢＴＳのファンコミュニティーで起きた「ある騒動」とは… 「ライブに当選したのに喜べないなんて」巨大ファンダムが生む連帯と息苦しさ</title>
-      <link>https://www.47news.jp/15368411.html</link>
-      <description>東京都内に住む４０代会社員の佐藤理恵さん（仮名）は、１０代の頃からビジュアル系バンドを追いかけてきた。洋楽のオルタナティブロックにも親しみ、メディア関係の仕事を経験した。だからこそ「人が作った曲を歌 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15368411.html</guid>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 17:17:57 +0000</lastBuildDate>
     <item>
       <title>米高裁、退役軍人議員処分認めず 命令拒否要求巡り、下級審支持</title>
       <link>https://www.47news.jp/15368424.html</link>
@@ -106,22 +94,16 @@
       <guid isPermaLink="false">https://www.47news.jp/15370105.html</guid>
     </item>
     <item>
-      <title>北朝鮮「日本を重要標的」 長射程ミサイル配備に反発</title>
-      <link>https://www.47news.jp/15370651.html</link>
-      <description>【北京共同】北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は12日、北海道の陸上自衛隊上富良野駐屯地に長射程ミサイル「25式高速滑空弾」が配備されたことに反発し、北海道を含む長射程ミサイルの ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15370651.html</guid>
-    </item>
-    <item>
       <title>爆発で11人死亡、千人超負傷 セルビア首都近郊の軍需工場</title>
       <link>https://www.47news.jp/15370108.html</link>
       <description>【ウィーン共同】セルビアの首都ベオグラード近郊の爆発物製造工場で12日未明、大規模な爆発があり、内務省や地元メディアによると、少なくとも11人が死亡、周辺住民らの重軽傷者は1600人を超えた。軍事用 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15370108.html</guid>
     </item>
     <item>
-      <title>【速報】フィギュア女子で島田優勝、日本表彰台独占</title>
-      <link>https://www.47news.jp/15370567.html</link>
-      <description>【重慶共同】フィギュアスケートのグランプリ（GP）ファイナルで、女子は初出場の島田麻央（木下グループ）が優勝した。中井亜美（TOKIOインカラミ）が2位、千葉百音（木下グループ）が3位となり、日本勢 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15370567.html</guid>
+      <title>北朝鮮「日本を重要標的」 長射程ミサイル配備に反発</title>
+      <link>https://www.47news.jp/15370651.html</link>
+      <description>【北京共同】北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は12日、北海道の陸上自衛隊上富良野駐屯地に長射程ミサイル「25式高速滑空弾」が配備されたことに反発し、北海道を含む長射程ミサイルの ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15370651.html</guid>
     </item>
     <item>
       <title>【速報】北朝鮮、北海道の長射程ミサイル配備に反発</title>
@@ -146,6 +128,12 @@
       <link>https://www.47news.jp/15370858.html</link>
       <description>【ウィーン共同】セルビアで12日起きた工場の爆発で、同国内務省の当局者は死 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15370858.html</guid>
+    </item>
+    <item>
+      <title>【速報】米中首脳、15日に夕食会へ</title>
+      <link>https://www.47news.jp/15371154.html</link>
+      <description>【ワシントン共同】ホワイトハウスのケリー副報道官は12日、トランプ大統領が南部マイアミで開かれる20カ国・地域首脳会議（G20サミット）に合わせ、中国の習近平国家主席と15日に少人数の夕食会を開催す ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15371154.html</guid>
     </item>
   </channel>
 </rss>
