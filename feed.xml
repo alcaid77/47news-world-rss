@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:10:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:03:51 +0000</lastBuildDate>
     <item>
       <title>【速報】米中首脳、15日に夕食会へ</title>
       <link>https://www.47news.jp/15371154.html</link>
@@ -70,6 +70,12 @@
       <guid isPermaLink="false">https://www.47news.jp/15372227.html</guid>
     </item>
     <item>
+      <title>【速報】プーチン氏G20オンライン参加と米大統領</title>
+      <link>https://www.47news.jp/15372521.html</link>
+      <description>【マイアミ共同】トランプ米大統領は12日、南部フロリダ州マイアミでの20カ国・地域首脳会議（G2 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15372521.html</guid>
+    </item>
+    <item>
       <title>８千メートル超、死と隣り合わせのシェルパ 国際通年企画「はたらく世界地図」（３２）パキスタン、ネパール編 新記録樹立、登山家の面も</title>
       <link>https://www.47news.jp/15102233.html</link>
       <description>空気が薄い。数メートル歩くだけで鼓動が速まる。やけどするほどの日差しの先に、雪に覆われた真っ白の山が迫る。標高世界第９位を誇るパキスタンのナンガパルバット（８１２６メートル）だ。「キラ ...</description>
@@ -112,24 +118,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15371402.html</guid>
     </item>
     <item>
-      <title>【速報】全日空、不正アクセスで会員サービス停止</title>
-      <link>https://www.47news.jp/15372256.html</link>
-      <description>全日本空輸は13日、不正アクセスによる被害を防ぐ予防的措置として、会員情報に基づきオンラインで航空券の予約などができるサービスを12日午前から停止していることを明らかにした。運航への影響は出ていない ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15372256.html</guid>
-    </item>
-    <item>
-      <title>【速報】香港系投資ファンドがニデック永守氏ら提訴</title>
-      <link>https://www.47news.jp/15372498.html</link>
-      <description>香港系投資ファンドがニデックの旧経営陣を相手取り、京都地裁に株主代表訴訟を起こしていたことが13日、分 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15372498.html</guid>
-    </item>
-    <item>
-      <title>【速報】プーチン氏G20オンライン参加と米大統領</title>
-      <link>https://www.47news.jp/15372521.html</link>
-      <description>【マイアミ共同】トランプ米大統領は12日、南部フロリダ州マイアミでの20カ国・地域首脳会議（G2 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15372521.html</guid>
-    </item>
-    <item>
       <title>【速報】習氏、今年2度目の訪米へ中国出発</title>
       <link>https://www.47news.jp/15372867.html</link>
       <description>【北京共同】中国の習近平国家主席は13日、米南部マイアミで開かれる20カ国・地域首脳会議（G20サミ ...</description>
@@ -140,6 +128,24 @@
       <link>https://www.47news.jp/15373101.html</link>
       <description>【ワシントン共同】米中間選挙の下院選のうち、南部ルイジアナ州の2選挙区で12日行われた決選投票で、米メディアはいずれも共和党候補が勝利したと伝えた。民主党が260、共和党が175で全議席が決まった。</description>
       <guid isPermaLink="false">https://www.47news.jp/15373101.html</guid>
+    </item>
+    <item>
+      <title>【速報】競馬、前川調教師が女性調教師初のG1制覇</title>
+      <link>https://www.47news.jp/15373396.html</link>
+      <description>日本中央競馬会（JRA）の前川恭子調教師は13日、管理するジーティーマイカが兵庫県宝塚市の阪神競馬場で ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15373396.html</guid>
+    </item>
+    <item>
+      <title>【速報】全日空系、航空貨物の受け付け停止</title>
+      <link>https://www.47news.jp/15373397.html</link>
+      <description>全日本空輸系の貨物会社ANAカーゴは13日、全日空で不正アクセスが検知された影響で航空貨物の受け付けを停止したと発表した。日本郵便やヤマト運輸、佐川急便は一部の荷物の配達に遅れが出る見込みだと明らか ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15373397.html</guid>
+    </item>
+    <item>
+      <title>【速報】再処理工場の完成目標、2年程度延期へ</title>
+      <link>https://www.47news.jp/15373490.html</link>
+      <description>日本原燃が青森県六ケ所村に建設中の使用済み核燃料再処理工場を巡り、これまで2026年度中としてきた完成目標を2年程度延期する方向で調整していることが13日、関係者への取材で分かった。延期は28回目。</description>
+      <guid isPermaLink="false">https://www.47news.jp/15373490.html</guid>
     </item>
   </channel>
 </rss>
