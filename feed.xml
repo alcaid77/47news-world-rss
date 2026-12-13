@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:03:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:52:58 +0000</lastBuildDate>
     <item>
       <title>【速報】米中首脳、15日に夕食会へ</title>
       <link>https://www.47news.jp/15371154.html</link>
@@ -82,6 +82,12 @@
       <guid isPermaLink="false">https://www.47news.jp/15102233.html</guid>
     </item>
     <item>
+      <title>【速報】習氏、今年2度目の訪米へ中国出発</title>
+      <link>https://www.47news.jp/15372867.html</link>
+      <description>【北京共同】中国の習近平国家主席は13日、米南部マイアミで開かれる20カ国・地域首脳会議（G20サミ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15372867.html</guid>
+    </item>
+    <item>
       <title>ロシア大統領がオンライン参加 G20サミット、トランプ氏</title>
       <link>https://www.47news.jp/15372868.html</link>
       <description>【マイアミ共同】トランプ米大統領は12日、米南部フロリダ州マイアミで14、15日に開かれる20カ国・地域首脳会議（G20サミット）を巡り、ロシアのプーチン大統領がオンラインで参加すると述べた。エネル ...</description>
@@ -118,12 +124,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15371402.html</guid>
     </item>
     <item>
-      <title>【速報】習氏、今年2度目の訪米へ中国出発</title>
-      <link>https://www.47news.jp/15372867.html</link>
-      <description>【北京共同】中国の習近平国家主席は13日、米南部マイアミで開かれる20カ国・地域首脳会議（G20サミ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15372867.html</guid>
-    </item>
-    <item>
       <title>【速報】米下院、民主260、共和175で議席決定</title>
       <link>https://www.47news.jp/15373101.html</link>
       <description>【ワシントン共同】米中間選挙の下院選のうち、南部ルイジアナ州の2選挙区で12日行われた決選投票で、米メディアはいずれも共和党候補が勝利したと伝えた。民主党が260、共和党が175で全議席が決まった。</description>
@@ -146,6 +146,12 @@
       <link>https://www.47news.jp/15373490.html</link>
       <description>日本原燃が青森県六ケ所村に建設中の使用済み核燃料再処理工場を巡り、これまで2026年度中としてきた完成目標を2年程度延期する方向で調整していることが13日、関係者への取材で分かった。延期は28回目。</description>
       <guid isPermaLink="false">https://www.47news.jp/15373490.html</guid>
+    </item>
+    <item>
+      <title>【速報】G20で供給網強靱化の必要性訴えると首相</title>
+      <link>https://www.47news.jp/15373736.html</link>
+      <description>高市早苗首相は13日、米南部マイアミでの20カ国・地域首脳会議（G20サミット）出席を前に公邸で記者団の取材に応じ「サプライチェーン（供給網）強靭化や国際社会の協調した対応の必要性を訴える」と強調し ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15373736.html</guid>
     </item>
   </channel>
 </rss>
