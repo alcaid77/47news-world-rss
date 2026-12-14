@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:01:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:47:24 +0000</lastBuildDate>
     <item>
       <title>【速報】「多くの首脳と会談」とトランプ米大統領</title>
       <link>https://www.47news.jp/15375180.html</link>
@@ -124,12 +124,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15379095.html</guid>
     </item>
     <item>
-      <title>【速報】ランサムウエア集団の犯罪インフラ無害化</title>
-      <link>https://www.47news.jp/15379025.html</link>
-      <description>警察庁は14日、米国や英国といった12カ国の国際共同捜査で、身代金要求型コンピューターウイルス「ランサムウエア」集団などが使う犯罪インフラを無害化したと発表した。この集団によって、世界で617億円相 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15379025.html</guid>
-    </item>
-    <item>
       <title>【速報】新潟のトキエア、民事再生法申請へ</title>
       <link>https://www.47news.jp/15379026.html</link>
       <description>新潟空港を拠点とする地域航空会社「トキエア」（新潟市）が、民事再生法の適用を申請する方向で最終調整に入ったことが14日、関係者への取材で分かった。燃料費高騰などで赤字経営が続き、資金繰りが悪化してい ...</description>
@@ -152,6 +146,12 @@
       <link>https://www.47news.jp/15379081.html</link>
       <description>高市早苗首相は14日、中国北西部の甘粛省で発生した地震を受け、習近平国家主席と李強 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15379081.html</guid>
+    </item>
+    <item>
+      <title>【速報】「今は大きな好機で変革の時」とトランプ氏</title>
+      <link>https://www.47news.jp/15379142.html</link>
+      <description>【マイアミ共同】トランプ米大統領は、米南部フロリダ州で14日開幕した20カ国・地域首脳会議（G2 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15379142.html</guid>
     </item>
   </channel>
 </rss>
