@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:32:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:20:21 +0000</lastBuildDate>
     <item>
       <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
       <link>https://www.47news.jp/14542276.html</link>
@@ -136,24 +136,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15384410.html</guid>
     </item>
     <item>
-      <title>【速報】32年五輪、ゴルフやホッケー、馬術除外も</title>
-      <link>https://www.47news.jp/15384497.html</link>
-      <description>【ローザンヌ（スイス）共同】国際オリンピック委員会は15日、2032年ブリスベン五輪の実施競技選定で、ゴ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15384497.html</guid>
-    </item>
-    <item>
-      <title>【速報】フットサルが32年ブリスベン五輪採用候補</title>
-      <link>https://www.47news.jp/15384498.html</link>
-      <description>【ローザンヌ（スイス）共同】国際オリンピック委員会（IOC）は、2032 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15384498.html</guid>
-    </item>
-    <item>
-      <title>【速報】高市首相、G20会場で習氏と数分間会話</title>
-      <link>https://www.47news.jp/15384514.html</link>
-      <description>【マイアミ共同】高市早苗首相は15日（日本時間16日）、20カ国・地域首脳会議（G2 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15384514.html</guid>
-    </item>
-    <item>
       <title>【速報】AI規制の国際管理体制を拒否とトランプ氏</title>
       <link>https://www.47news.jp/15384526.html</link>
       <description>【マイアミ共同】トランプ米大統領は15日、20カ国・地域首脳会議（G20サミット）で、人工知能（AI）を制限したり、過度に規制したりするための国際的な管理体制を構築する動きを「断固拒否する」と話した ...</description>
@@ -164,6 +146,24 @@
       <link>https://www.47news.jp/15384528.html</link>
       <description>【マイアミ共同】トランプ大統領はG20サミットの討議で、AIを巡る予期せぬ事故 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15384528.html</guid>
+    </item>
+    <item>
+      <title>【速報】G20「ドラル宣言」策定とトランプ氏</title>
+      <link>https://www.47news.jp/15384547.html</link>
+      <description>【ワシントン共同】トランプ米大統領は15日、20カ国・地域首脳会議（G20サ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15384547.html</guid>
+    </item>
+    <item>
+      <title>【速報】経済成長促す政策の重要性確認とトランプ氏</title>
+      <link>https://www.47news.jp/15384548.html</link>
+      <description>【ワシントン共同】トランプ大統領は、G20サミットで、経済成長を促す政策 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15384548.html</guid>
+    </item>
+    <item>
+      <title>【速報】G20サミットが閉幕</title>
+      <link>https://www.47news.jp/15384549.html</link>
+      <description>【マイアミ共同】G20サミットは15日、米南部マイ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15384549.html</guid>
     </item>
   </channel>
 </rss>
