@@ -8,18 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:32:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:47:18 +0000</lastBuildDate>
     <item>
       <title>中国甘粛で地震、62人死亡 M5.8、100人超負傷</title>
       <link>https://www.47news.jp/15375494.html</link>
       <description>【上海共同】中国甘粛省白銀市会寧県で14日午前5時13分（日本時間同6時13分）ごろ、マグニチュード（M）5.8の地震があり、甘粛省と、隣接する寧夏回族自治区で計62人が死亡した。国営通信新華社が報 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15375494.html</guid>
-    </item>
-    <item>
-      <title>英、サイバー攻撃でロシア制裁 情報機関関与「ほぼ確実」</title>
-      <link>https://www.47news.jp/15378780.html</link>
-      <description>【ロンドン共同】英政府は14日、ロシア連邦保安局（FSB）でサイバー関連の任務を担当する「第16センター」が6月、英国のエネルギー部門へのサイバー攻撃を実行したのはほぼ確実だとして、資産凍結などの制 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15378780.html</guid>
     </item>
     <item>
       <title>【速報】年末年始とXマスに一時停戦とロ国防省</title>
@@ -70,12 +64,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15379295.html</guid>
     </item>
     <item>
-      <title>ICC分担金、日本が支払い完了 来年分、第1副所長が明らかに</title>
-      <link>https://www.47news.jp/15379379.html</link>
-      <description>【ストラスブール共同】国際刑事裁判所（ICC、赤根智子所長）のロザリオ・アイタラ第1副所長（59）は14日、日本によるICCへの来年の分担金支払いが既に完了したと明らかにした。ICC解体をもくろむ米 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15379379.html</guid>
-    </item>
-    <item>
       <title>公立学校の十戒掲示は合憲 米最高裁、上告不受理</title>
       <link>https://www.47news.jp/15379553.html</link>
       <description>【ワシントン共同】米連邦最高裁は14日、南部テキサス州の公立学校の教室に旧約聖書の十戒を掲示するよう義務付けた州法の合憲性が争われた訴訟で、合憲とした高裁判断を維持した。憲法修正第1条で保障された信 ...</description>
@@ -88,16 +76,16 @@
       <guid isPermaLink="false">https://www.47news.jp/15379563.html</guid>
     </item>
     <item>
+      <title>【速報】北朝鮮、日本のミサイル配備で核方針見直し</title>
+      <link>https://www.47news.jp/15379570.html</link>
+      <description>【北京共同】北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は15日、日本の長射程ミサイル配備を念頭に改めて反発し、地域情勢に応じて核兵器に関する方針を見直す考えを示した。朝鮮中央通信が報じた ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15379570.html</guid>
+    </item>
+    <item>
       <title>ウクライナ支持の指導者に感謝 G20でゼレンスキー大統領</title>
       <link>https://www.47news.jp/15379577.html</link>
       <description>【キーウ共同】ウクライナのゼレンスキー大統領は14日、米南部マイアミで開幕した20カ国・地域首脳会議（G20サミット）で、ロシアのプーチン大統領に毅然と対応しウクライナを支持した全ての指導者に感謝し ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15379577.html</guid>
-    </item>
-    <item>
-      <title>日本に反発、核方針を見直し 北朝鮮、重要会議で協議</title>
-      <link>https://www.47news.jp/15379580.html</link>
-      <description>【北京共同】北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は15日、日本の長射程ミサイル配備を念頭に改めて反発し、地域情勢に応じて核兵器に関する方針を見直す考えを示した。朝鮮中央通信を通じて ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15379580.html</guid>
     </item>
     <item>
       <title>ウクライナ政権正統性の確認要求 プーチン大統領、G20で</title>
@@ -112,46 +100,70 @@
       <guid isPermaLink="false">https://www.47news.jp/15379767.html</guid>
     </item>
     <item>
-      <title>G20、イラン情勢に懸念噴出 米の主張に理解広がらず</title>
-      <link>https://www.47news.jp/15379786.html</link>
-      <description>【マイアミ共同】トランプ米大統領は、米南部フロリダ州で14日開幕した20カ国・地域首脳会議（G20サミット）でイランについて「核兵器保有は許されない」と述べ、長期化する対イラン軍事作戦を正当化した。 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15379786.html</guid>
-    </item>
-    <item>
       <title>欧州首脳相次ぎロシア批判 米は停戦評価、G20会議</title>
       <link>https://www.47news.jp/15379800.html</link>
       <description>【マイアミ共同】欧州各国首脳は14日、米南部マイアミで開かれた20カ国・地域首脳会議（G20サミット）で、ロシアによるウクライナ侵攻を相次いで批判した。オンライン参加したロシアのプーチン大統領に侵攻 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15379800.html</guid>
     </item>
     <item>
-      <title>【速報】北朝鮮、日本のミサイル配備で核方針見直し</title>
-      <link>https://www.47news.jp/15379570.html</link>
+      <title>ICC分担金、日本が支払い完了 来年分、第1副所長が明らかに</title>
+      <link>https://www.47news.jp/15379379.html</link>
+      <description>【ストラスブール共同】国際刑事裁判所（ICC、赤根智子所長）のロザリオ・アイタラ第1副所長（59）は14日、日本によるICCへの来年の分担金支払いが既に完了したと明らかにした。ICC解体をもくろむ米 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15379379.html</guid>
+    </item>
+    <item>
+      <title>米、政府職員の大量解雇撤回へ トランプ政権、労組と和解</title>
+      <link>https://www.47news.jp/15380190.html</link>
+      <description>【ワシントン共同】米政府機関の解体・再編や大規模人員削減を命じた2025年2月の大統領令の合憲性が争われた訴訟を巡り、原告の労働組合などは14日、トランプ政権と和解したと発表した。地裁の承認を経て有 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15380190.html</guid>
+    </item>
+    <item>
+      <title>日本とモナコ、国交20年で式典 関係発展に意欲</title>
+      <link>https://www.47news.jp/15380157.html</link>
+      <description>【モナコ共同】日本とモナコ公国の外交関係樹立から20年を迎えた14日、モナコのホテルで記念式典が開かれた。鈴木秀生駐モナコ日本大使（駐フランス日本大使兼任）やモナコのベロアマデイ外務・協力相らがあい ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15380157.html</guid>
+    </item>
+    <item>
+      <title>北朝鮮、核方針見直す考え 日本に反発、年内に標的指定か</title>
+      <link>https://www.47news.jp/15379580.html</link>
       <description>【北京共同】北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は15日、日本の長射程ミサイル配備を念頭に改めて反発し、地域情勢に応じて核兵器に関する方針を見直す考えを示した。朝鮮中央通信が報じた ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15379570.html</guid>
+      <guid isPermaLink="false">https://www.47news.jp/15379580.html</guid>
     </item>
     <item>
-      <title>【速報】全日空、会員向け航空券予約サービスを再開</title>
-      <link>https://www.47news.jp/15379731.html</link>
-      <description>全日本空輸は15日、不正アクセスの被害を防ぐ予防的措置として停止していたオンライ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15379731.html</guid>
+      <title>G20、イラン情勢に懸念噴出 米の主張に理解広がらず</title>
+      <link>https://www.47news.jp/15379786.html</link>
+      <description>【マイアミ共同】トランプ米大統領は、米南部フロリダ州で14日開幕した20カ国・地域首脳会議（G20サミット）でイランについて「核兵器保有は許されない」と述べ、長期化する対イラン軍事作戦を正当化した。 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15379786.html</guid>
     </item>
     <item>
-      <title>【速報】NY円、161円76～86銭</title>
-      <link>https://www.47news.jp/15379741.html</link>
-      <description>【ニューヨーク共同】週明け14日のニューヨーク外国為替市場の円相場は午後5時現在 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15379741.html</guid>
+      <title>【速報】文民統制の観点考えると防衛相</title>
+      <link>https://www.47news.jp/15380169.html</link>
+      <description>小泉進次郎防衛相は記者会見で、3等陸尉死亡の当初報告を巡り、日常的に膨大な報告があり一つ一つ詳細なまでの確認は限界があると指摘。「シビリアンコントロールの観点からどうなのかは、甘んじて受けなければな ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15380169.html</guid>
     </item>
     <item>
-      <title>【速報】日EU、EV優遇策の対話継続</title>
-      <link>https://www.47news.jp/15379825.html</link>
-      <description>【マイアミ共同】欧州連合（EU）は14日、フォンデアライエン欧州委員長と高市早苗首相との共同声明を公表した。EUが検討する欧州製の電気自動車（EV）の優遇策を巡る動向を含め、産業協力に関する対話を継 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15379825.html</guid>
+      <title>【速報】報道前から捜査対象と把握と防衛相</title>
+      <link>https://www.47news.jp/15380191.html</link>
+      <description>小泉進次郎防衛相は記者会見で、3等陸尉の死亡に関し、「捜査の対象になっているということは、報道の前から把握をしていた」と明らかにした。「いつ、どのような内容を把握したかは、捜査情報になるので差し控え ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15380191.html</guid>
     </item>
     <item>
-      <title>【速報】首相、EU首脳にEV優遇策への懸念伝達</title>
-      <link>https://www.47news.jp/15379878.html</link>
-      <description>【マイアミ共同】高市早苗首相は14日（日本時間15日）、欧州連合（EU）のフォンデアライエン欧州委員長と会談し、EUが検討する欧州製電気自動車（EV）優遇策に懸念を伝えた。日本から輸出するEVへの同 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15379878.html</guid>
+      <title>【速報】情報の上げ方の課題、率直に感じると防衛相</title>
+      <link>https://www.47news.jp/15380207.html</link>
+      <description>小泉進次郎防衛相は記者会見で、3等陸尉死亡の報告内容が適切だったかどうかを問われ、「大切な隊員が命を失った責任は、防衛省・自衛隊が受け止めなければならない。情報の上げ方の課題も率直に感じる」と述べた ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15380207.html</guid>
+    </item>
+    <item>
+      <title>【速報】病死でない疑いと9月27日に報告と防衛相</title>
+      <link>https://www.47news.jp/15380239.html</link>
+      <description>小泉進次郎防衛相は記者会見で、3等陸尉の死亡に関し、「死因が病死などではなく、ほかの疑いがあり得る」との報告が9月27日にあったと明らかにした。翌28日に陸上幕僚長が捜査への全面協力を指示していると ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15380239.html</guid>
+    </item>
+    <item>
+      <title>【速報】7人死傷事故で内閣府公用車運転手書類送検</title>
+      <link>https://www.47news.jp/15380369.html</link>
+      <description>1月に東京・赤坂の交差点で内閣府の公用車が絡み、1人が死亡、6人が負傷した多重事故で、警視庁は15日、自動車運転処罰法違反の過失致死傷容疑で、公用車を運転していた横浜市の男性会社員（70）を書類送検 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15380369.html</guid>
     </item>
   </channel>
 </rss>
