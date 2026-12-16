@@ -8,36 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:56:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:49:02 +0000</lastBuildDate>
     <item>
       <title>民主支持層ハリス氏望まず 28年米大統領選、世論調査</title>
       <link>https://www.47news.jp/15384821.html</link>
       <description>【ワシントン共同】米紙ワシントン・ポストが15日公表した世論調査結果によると、2028年大統領選の野党民主党候補指名争いへの出馬を検討しているハリス前副大統領（62）を巡り、同党支持層の54％が「出 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15384821.html</guid>
-    </item>
-    <item>
-      <title>松尾県議、マッサージ代の公費負担認める 「いかがわしい店ではない」 福岡県議会の韓国訪問</title>
-      <link>https://www.47news.jp/15387588.html</link>
-      <description>福岡県議会の海外活動を巡り、松尾統章議員は16日、記者団の取材に応じ、2025年3月の韓国訪問の際にマッサージを利用し、費用を支払っていないことを認めた。これまでの関係者への取材で、議員らのマッサー ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15387588.html</guid>
-    </item>
-    <item>
-      <title>武装勢力襲撃、民間人10人死亡 パキスタン、兵士1人殉職</title>
-      <link>https://www.47news.jp/15387221.html</link>
-      <description>【イスラマバード共同】パキスタン軍は15日、南西部バルチスタン州の高速道路沿いで武装勢力が民間人らに向けて発砲し、10人が死亡したと発表した。治安部隊と銃撃戦となり、武装勢力6人が死亡、兵士1人が殉 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15387221.html</guid>
-    </item>
-    <item>
-      <title>米軍、グアンタナモで演習計画 キューバに圧力強化</title>
-      <link>https://www.47news.jp/15387072.html</link>
-      <description>【ワシントン共同】米NBCテレビは15日、国防総省が数週間以内にキューバのグアンタナモ米海軍基地に数百人規模の兵士を派遣し、有事を想定した演習を計画していると報じた。キューバ指導部の退陣をもくろむト ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15387072.html</guid>
-    </item>
-    <item>
-      <title>ロシアとウクライナ捕虜交換 500人ずつ、最大規模</title>
-      <link>https://www.47news.jp/15384792.html</link>
-      <description>【スキトク、モスクワ共同】ロシアとウクライナは15日、ベラルーシとウクライナの国境地帯で500人ずつの捕虜交換を実施した。交換は16日にも継続される。トランプ米大統領が明らかにしていた1702人ずつ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15384792.html</guid>
     </item>
     <item>
       <title>ロシアの外国兵採用工作を検知 米AI企業3社が悪用防止対策</title>
@@ -124,40 +100,58 @@
       <guid isPermaLink="false">https://www.47news.jp/15388369.html</guid>
     </item>
     <item>
-      <title>英BBC受信料が全世帯負担へ テレビ離れ、抜本改革踏み切る</title>
-      <link>https://www.47news.jp/15389277.html</link>
-      <description>【ロンドン共同】英政府は16日、公共放送BBCの受信料を巡り、テレビ視聴の有無にかかわらず、原則として全世帯に支払いを義務付ける改革案を発表した。これまではテレビ番組を見る世帯や事業所が負担していた ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15389277.html</guid>
-    </item>
-    <item>
-      <title>【速報】不明の機長は全日空グループ出向者</title>
-      <link>https://www.47news.jp/15389009.html</link>
-      <description>大分空港を離陸した訓練用小型機が愛媛県伊方町沖に墜落し、搭乗していた3人が行方不明になった事故で、全日空グループのANAウイングスは16日までに、うち2人は同社から出向していた機長と同社の訓練生だっ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15389009.html</guid>
-    </item>
-    <item>
       <title>【速報】ロ、ウクライナが捕虜502人ずつ交換</title>
       <link>https://www.47news.jp/15389159.html</link>
       <description>【モスクワ共同】ロシア国防省は16日、ロシアとウクライナが捕虜5 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15389159.html</guid>
     </item>
     <item>
-      <title>【速報】訓練参加漏らしたと3尉に金銭要求</title>
-      <link>https://www.47news.jp/15389343.html</link>
-      <description>陸上自衛隊の3等陸尉が死亡した事件で、訓練を企画した陸自OBらが、3尉に対し、訓練に参加してい ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15389343.html</guid>
+      <title>英BBC受信料が全世帯負担へ テレビ離れ、抜本改革踏み切る</title>
+      <link>https://www.47news.jp/15389277.html</link>
+      <description>【ロンドン共同】英政府は16日、公共放送BBCの受信料を巡り、テレビ視聴の有無にかかわらず、原則として全世帯に支払いを義務付ける改革案を発表した。これまではテレビ番組を見る世帯や事業所が負担していた ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15389277.html</guid>
     </item>
     <item>
-      <title>【速報】米11月の小売売上高横ばい</title>
-      <link>https://www.47news.jp/15389365.html</link>
-      <description>【ワシントン共同】米商務省が16日発表した11月の小売売上高（速報値、季節調 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15389365.html</guid>
+      <title>米警察がエヌビディア半導体回収 320億円相当、盗難被害</title>
+      <link>https://www.47news.jp/15389565.html</link>
+      <description>【ワシントン共同】米西部カリフォルニア州フォンタナの警察当局は15日、盗まれた貨物車2台の中から半導体大手エヌビディアの半導体を発見し、回収したとX（旧ツイッター）で発表した。推定価格は2億ドル（約 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15389565.html</guid>
     </item>
     <item>
-      <title>【速報】NY円、162円02～12銭</title>
-      <link>https://www.47news.jp/15389378.html</link>
-      <description>【ニューヨーク共同】16日のニューヨーク外国為替市場の円相場は午前8時40分現 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15389378.html</guid>
+      <title>米国の4州、AI大手を提訴 安全立証前の公開停止要求</title>
+      <link>https://www.47news.jp/15389555.html</link>
+      <description>【ニューヨーク共同】米東部ロードアイランド州や西部ニューメキシコ州など4州の司法長官は16日、オープンAIやディープシークなど米国と中国の大手人工知能（AI）企業を相手取り、安全性を立証するまで高リ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15389555.html</guid>
+    </item>
+    <item>
+      <title>【速報】米4州が米中のAI大手を提訴</title>
+      <link>https://www.47news.jp/15389510.html</link>
+      <description>【ニューヨーク共同】米東部ロードアイランド州など4州は16日、オープンAIやディープシークなど米中の大手人工知能（AI）企業を相手取り、安全性を立証するまで高リスクなAIの訓練や公開を停止するよう求 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15389510.html</guid>
+    </item>
+    <item>
+      <title>【速報】NY株、続落して始まる</title>
+      <link>https://www.47news.jp/15389511.html</link>
+      <description>【ニューヨーク共同】16日のニューヨーク株式市場のダウ工業株30種平均は続落し、午前 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15389511.html</guid>
+    </item>
+    <item>
+      <title>【速報】長崎県川棚町で住宅火災3人と連絡取れず</title>
+      <link>https://www.47news.jp/15389542.html</link>
+      <description>長崎県警によると、16日午後7時45分ごろ、同県川棚町の住宅で「炎が出ている」と通行人から119番があっ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15389542.html</guid>
+    </item>
+    <item>
+      <title>【速報】スタート社が河合郁人さんの契約解除</title>
+      <link>https://www.47news.jp/15389572.html</link>
+      <description>芸能事務所「STARTO ENTERTAINMENT」は16日付で、所属タレントの河合郁人さん（39 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15389572.html</guid>
+    </item>
+    <item>
+      <title>【速報】習主席、米国訪問終え帰国の途</title>
+      <link>https://www.47news.jp/15389582.html</link>
+      <description>【マイアミ共同】米南部マイアミを訪問中の中国の習近平国家主席は16日、 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15389582.html</guid>
     </item>
   </channel>
 </rss>
