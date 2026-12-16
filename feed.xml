@@ -8,13 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:21:15 +0000</lastBuildDate>
-    <item>
-      <title>日本語試験でイヤホン使用 香港、40人の資格取り消し</title>
-      <link>https://www.47news.jp/15384315.html</link>
-      <description>【香港共同】香港で日本語能力試験（JLPT）を実施する香港日本語教育研究会は15日、今月6日の試験で受信装置（イヤホン）を不正に使用したり、使用が強く疑われたりした受験生40人の受験資格を取り消した ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15384315.html</guid>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 02:50:46 +0000</lastBuildDate>
     <item>
       <title>民主支持層ハリス氏望まず 28年米大統領選、世論調査</title>
       <link>https://www.47news.jp/15384821.html</link>
@@ -76,12 +70,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15385107.html</guid>
     </item>
     <item>
-      <title>移民摘発抗議で射殺、捜査官訴追 米中西部州</title>
-      <link>https://www.47news.jp/15385137.html</link>
-      <description>【ニューヨーク共同】米中西部ミネソタ州ミネアポリスで今年1月に強硬な移民摘発に抗議した男性看護師が射殺された事件で、同州の検察は15日、発砲した国境警備隊の連邦捜査官を殺人罪で訴追した。州当局が連邦 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15385137.html</guid>
-    </item>
-    <item>
       <title>【速報】米大統領、ウクライナにも一定の譲歩要求</title>
       <link>https://www.47news.jp/15385206.html</link>
       <description>【マイアミ共同】トランプ米大統領は15日、ロシアとウクライナの和平実現を巡り「取引には（両国首脳の） ...</description>
@@ -124,46 +112,52 @@
       <guid isPermaLink="false">https://www.47news.jp/15385384.html</guid>
     </item>
     <item>
-      <title>G20、輸出制限回避を要求 首脳宣言、中国の重要鉱物念頭か</title>
-      <link>https://www.47news.jp/15385113.html</link>
-      <description>【マイアミ共同】米ホワイトハウスは15日、米南部マイアミで閉幕した20カ国・地域首脳会議（G20サミット）の首脳宣言を発表した。世界的な供給網が正常に機能し続けるよう不要な輸出制限の回避を要求。レア ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15385113.html</guid>
-    </item>
-    <item>
       <title>急進左派のロサンゼルス市長就任 ラマン氏、初のアジア系</title>
       <link>https://www.47news.jp/15385717.html</link>
       <description>【ロサンゼルス共同】全米の都市で人口が2番目に多い西部ロサンゼルスの市長に14日、急進左派の政治団体、米国民主社会主義者（DSA）に所属する民主党のニティヤ・ラマン元市議（45）が就任した。インド系 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15385717.html</guid>
     </item>
     <item>
-      <title>【速報】東証、1235円安</title>
-      <link>https://www.47news.jp/15385464.html</link>
-      <description>16日の東京株式市場の日経平均株価（225種）は午前9時15分現在、前 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15385464.html</guid>
+      <title>G20、輸出制限回避を要求 首脳宣言、中国の重要鉱物念頭か</title>
+      <link>https://www.47news.jp/15385113.html</link>
+      <description>【マイアミ共同】米ホワイトハウスは15日、米南部マイアミで閉幕した20カ国・地域首脳会議（G20サミット）の首脳宣言を発表した。世界的な供給網が正常に機能し続けるよう不要な輸出制限の回避を要求。レア ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15385113.html</guid>
     </item>
     <item>
-      <title>【速報】3等陸尉死亡事件巡り17日に参院委員会</title>
-      <link>https://www.47news.jp/15385577.html</link>
-      <description>参院外交防衛委員会は16日の理事懇談会で、陸上自衛隊の3等陸尉が私的訓練の参加後に死亡した事件を巡り、1 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15385577.html</guid>
-    </item>
-    <item>
-      <title>【速報】北陸新幹線大阪延伸「着工調整費」計上へ</title>
-      <link>https://www.47news.jp/15385581.html</link>
-      <description>北陸新幹線敦賀（福井県）―新大阪延伸を巡り、政府は2027年度予算案で、着工条件が整った場合に延 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15385581.html</guid>
-    </item>
-    <item>
-      <title>【速報】大阪の中堅ゼネコン銭高組が2億円申告漏れ</title>
-      <link>https://www.47news.jp/15385597.html</link>
-      <description>大阪市の中堅ゼネコン銭高組が大阪国税局の税務調査を受け、2024年3月期までの6年間で法人税と ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15385597.html</guid>
+      <title>移民摘発抗議で射殺、捜査官訴追 米中西部州</title>
+      <link>https://www.47news.jp/15385137.html</link>
+      <description>【ニューヨーク共同】米中西部ミネソタ州ミネアポリスで今年1月に強硬な移民摘発に抗議した男性看護師が射殺された事件で、同州の検察は15日、発砲した国境警備隊の連邦捜査官を殺人罪で訴追した。州当局が連邦 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15385137.html</guid>
     </item>
     <item>
       <title>【速報】防衛省は報告の在り方含め反省をと首相</title>
       <link>https://www.47news.jp/15385376.html</link>
       <description>【マイアミ共同】高市首相は会見で、陸上自衛隊の3等陸尉が私的訓練の参加後に死亡した事件を巡り「私へ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15385376.html</guid>
+    </item>
+    <item>
+      <title>【速報】三幸製菓火災、元幹部4人が起訴内容認める</title>
+      <link>https://www.47news.jp/15385767.html</link>
+      <description>2022年、新潟県村上市の三幸製菓工場で6人が死亡した火災で、業務上過失致死罪に問われた元最高経営責 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15385767.html</guid>
+    </item>
+    <item>
+      <title>【速報】フアン氏、別の外国人と交際、証言矛盾も</title>
+      <link>https://www.47news.jp/15385851.html</link>
+      <description>【ニューヨーク共同】米紙ニューヨーク・タイムズは15日、エヌビディアのフアン最高経営責任者（CEO）が下院の非公開の聴取で、他の外国人女性とも性的関係を持ったと証言したと報じた。議会は過去の証言と矛 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15385851.html</guid>
+    </item>
+    <item>
+      <title>【速報】立民羽田氏、新党結成視野に離党届提出へ</title>
+      <link>https://www.47news.jp/15385854.html</link>
+      <description>立憲民主党の羽田次郎参院議員が16日に離党届を提出する方針を固めた。羽田氏は小沢一郎元衆院議員のグ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15385854.html</guid>
+    </item>
+    <item>
+      <title>【速報】首相、G20サミット出席終え帰国の途</title>
+      <link>https://www.47news.jp/15385921.html</link>
+      <description>【マイアミ共同】高市早苗首相は15日（日本時間16日）、20カ国・地域首脳会議（G20サミット）出席など ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15385921.html</guid>
     </item>
   </channel>
 </rss>
