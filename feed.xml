@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:49:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:51:52 +0000</lastBuildDate>
     <item>
       <title>民主支持層ハリス氏望まず 28年米大統領選、世論調査</title>
       <link>https://www.47news.jp/15384821.html</link>
@@ -112,6 +112,12 @@
       <guid isPermaLink="false">https://www.47news.jp/15389277.html</guid>
     </item>
     <item>
+      <title>【速報】米4州が米中のAI大手を提訴</title>
+      <link>https://www.47news.jp/15389510.html</link>
+      <description>【ニューヨーク共同】米東部ロードアイランド州など4州は16日、オープンAIやディープシークなど米中の大手人工知能（AI）企業を相手取り、安全性を立証するまで高リスクなAIの訓練や公開を停止するよう求 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15389510.html</guid>
+    </item>
+    <item>
       <title>米警察がエヌビディア半導体回収 320億円相当、盗難被害</title>
       <link>https://www.47news.jp/15389565.html</link>
       <description>【ワシントン共同】米西部カリフォルニア州フォンタナの警察当局は15日、盗まれた貨物車2台の中から半導体大手エヌビディアの半導体を発見し、回収したとX（旧ツイッター）で発表した。推定価格は2億ドル（約 ...</description>
@@ -122,12 +128,6 @@
       <link>https://www.47news.jp/15389555.html</link>
       <description>【ニューヨーク共同】米東部ロードアイランド州や西部ニューメキシコ州など4州の司法長官は16日、オープンAIやディープシークなど米国と中国の大手人工知能（AI）企業を相手取り、安全性を立証するまで高リ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15389555.html</guid>
-    </item>
-    <item>
-      <title>【速報】米4州が米中のAI大手を提訴</title>
-      <link>https://www.47news.jp/15389510.html</link>
-      <description>【ニューヨーク共同】米東部ロードアイランド州など4州は16日、オープンAIやディープシークなど米中の大手人工知能（AI）企業を相手取り、安全性を立証するまで高リスクなAIの訓練や公開を停止するよう求 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15389510.html</guid>
     </item>
     <item>
       <title>【速報】NY株、続落して始まる</title>
@@ -152,6 +152,12 @@
       <link>https://www.47news.jp/15389582.html</link>
       <description>【マイアミ共同】米南部マイアミを訪問中の中国の習近平国家主席は16日、 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15389582.html</guid>
+    </item>
+    <item>
+      <title>【速報】高市首相が帰国</title>
+      <link>https://www.47news.jp/15389657.html</link>
+      <description>高市早苗首相は17日、米南部マイアミでの20カ国・地域首脳会議（G20 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15389657.html</guid>
     </item>
   </channel>
 </rss>
