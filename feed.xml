@@ -8,13 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:49:43 +0000</lastBuildDate>
-    <item>
-      <title>民主支持層ハリス氏望まず 28年米大統領選、世論調査</title>
-      <link>https://www.47news.jp/15384821.html</link>
-      <description>【ワシントン共同】米紙ワシントン・ポストが15日公表した世論調査結果によると、2028年大統領選の野党民主党候補指名争いへの出馬を検討しているハリス前副大統領（62）を巡り、同党支持層の54％が「出 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15384821.html</guid>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 18:51:27 +0000</lastBuildDate>
     <item>
       <title>英BBC受信料が全世帯負担へ テレビ離れ、抜本改革踏み切る</title>
       <link>https://www.47news.jp/15389277.html</link>
@@ -100,6 +94,12 @@
       <guid isPermaLink="false">https://www.47news.jp/15395041.html</guid>
     </item>
     <item>
+      <title>【速報】今年の制圧面積は前年比25％増とロ国防相</title>
+      <link>https://www.47news.jp/15395092.html</link>
+      <description>【モスクワ共同】ロシアのベロウソフ国防相は17日、今年の国防省の活動を総括する会合で、ウクライナとの戦闘でロシア軍は今年新たに8352平方キロを制圧したと主張した。前年の制圧面積より約25％広く、東 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395092.html</guid>
+    </item>
+    <item>
       <title>ロシア、今年は東京の4倍制圧 東部州は9割超と国防相</title>
       <link>https://www.47news.jp/15395096.html</link>
       <description>【モスクワ共同】ロシアのベロウソフ国防相は17日、今年の国防省の活動を総括する会合で、ウクライナとの戦闘でロシア軍が今年新たに8352平方キロを制圧したと主張した。前年の制圧面積より約25％広く、東 ...</description>
@@ -124,12 +124,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15393378.html</guid>
     </item>
     <item>
-      <title>【速報】今年の制圧面積は前年比25％増とロ国防相</title>
-      <link>https://www.47news.jp/15395092.html</link>
-      <description>【モスクワ共同】ロシアのベロウソフ国防相は17日、今年の国防省の活動を総括する会合で、ウクライナとの戦闘でロシア軍は今年新たに8352平方キロを制圧したと主張した。前年の制圧面積より約25％広く、東 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395092.html</guid>
-    </item>
-    <item>
       <title>【速報】「国家安保に弱腰とは言わせない」と米長官</title>
       <link>https://www.47news.jp/15395095.html</link>
       <description>【ワシントン共同】ラトニック米商務長官はエヌビディアの半導体流出問題を巡る上院公聴会で ...</description>
@@ -152,6 +146,12 @@
       <link>https://www.47news.jp/15395118.html</link>
       <description>【ワシントン共同】ラトニック米商務長官はエヌビディアの半導体流出問題を巡る上院公聴会で、フアン最高経営 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15395118.html</guid>
+    </item>
+    <item>
+      <title>【速報】NY株、一時1000ドル超高</title>
+      <link>https://www.47news.jp/15395144.html</link>
+      <description>【ニューヨーク共同】17日のニューヨーク株式市場のダウ工業株30種平均は大幅に続伸し、前日終値と比べた上げ幅が一時、1000ドルを超えた。人工知能（AI）産業に対する懸念が和らぎ、ハイテク株を中心に ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395144.html</guid>
     </item>
   </channel>
 </rss>
