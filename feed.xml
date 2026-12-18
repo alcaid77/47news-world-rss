@@ -8,25 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:44:59 +0000</lastBuildDate>
-    <item>
-      <title>米議会、大統領拒否権覆す エプスタイン文書の開示法成立</title>
-      <link>https://www.47news.jp/15395259.html</link>
-      <description>【ワシントン共同】米上下両院は17日、少女らの性的人身売買罪で起訴されて自殺した富豪エプスタイン氏に関する資料を政府に追加開示させる法案をそれぞれ3分の2以上の賛成で再可決し、同法は成立した。トラン ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395259.html</guid>
-    </item>
-    <item>
-      <title>ICAN、非核三原則維持を歓迎 安保3文書改定巡り</title>
-      <link>https://www.47news.jp/15395405.html</link>
-      <description>【ジュネーブ共同】非政府組織（NGO）の核兵器廃絶国際キャンペーン（ICAN）は17日、日本の安全保障関連3文書の改定を巡り、非核三原則の「持ち込ませず」の例外明文化を見送る政府案を与党が了承したこ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395405.html</guid>
-    </item>
-    <item>
-      <title>ロシア、対NATO部隊増強へ 加盟国拡大で「脅威」</title>
-      <link>https://www.47news.jp/15395407.html</link>
-      <description>【モスクワ共同】ロシアのプーチン大統領は17日、今年の国防省の活動を総括する会合で演説し、北大西洋条約機構（NATO）の加盟国拡大を受け「脅威にさらされている方面に相応の部隊を配置せざるを得ない」と ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395407.html</guid>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 18:53:55 +0000</lastBuildDate>
     <item>
       <title>バンス、ルビオ両氏ペアも 次期大統領選でトランプ氏</title>
       <link>https://www.47news.jp/15395767.html</link>
@@ -136,18 +118,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15400960.html</guid>
     </item>
     <item>
-      <title>【速報】後発地震注意情報を発表、4月以来3回目</title>
-      <link>https://www.47news.jp/15400957.html</link>
-      <description>北海道別海町で震度5強を観測した地震で、気象庁は19日、北海道・ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15400957.html</guid>
-    </item>
-    <item>
-      <title>【速報】政府、午前1時45分から災害警戒会議</title>
-      <link>https://www.47news.jp/15400974.html</link>
-      <description>北海道・三陸沖後発地震注意情報の発表を受け、政府は、関係府省庁による ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15400974.html</guid>
-    </item>
-    <item>
       <title>【速報】十分注意払い、日常生活継続をと防災相</title>
       <link>https://www.47news.jp/15400978.html</link>
       <description>細野豪志防災相は、北海道・三陸沖後発地震注意情報の発表を受け、自身のX（旧ツイッター）に「十分に注意を払 ...</description>
@@ -164,6 +134,18 @@
       <link>https://www.47news.jp/15400982.html</link>
       <description>気象庁は、北海道で震度5強を観測した地震の規模をマグニチュード ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15400982.html</guid>
+    </item>
+    <item>
+      <title>【速報】米「攻撃抑止」と安保3文書決定を支持</title>
+      <link>https://www.47news.jp/15401026.html</link>
+      <description>【ワシントン共同】米当局者は18日、新たな国家安全保障戦略など安保関連3文書の閣議決定について「攻撃 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15401026.html</guid>
+    </item>
+    <item>
+      <title>【速報】安保理、国連レバノン軍の限定活動容認決議</title>
+      <link>https://www.47news.jp/15401027.html</link>
+      <description>【ニューヨーク共同】国連安全保障理事会は18日、レバノン南部で平和維持活動を担う国連レバノン暫定軍（UNIFIL）の任務を予定通り今年末で終了することを再確認し、撤収期間中に限定的な活動を認める決議 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15401027.html</guid>
     </item>
   </channel>
 </rss>
