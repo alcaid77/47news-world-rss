@@ -8,19 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:42:31 +0000</lastBuildDate>
-    <item>
-      <title>【速報】英、貴族院廃止し公選制の上院設置計画</title>
-      <link>https://www.47news.jp/15394937.html</link>
-      <description>【ロンドン共同】英政府は17日、選挙を経ていない貴族や聖職者で構成される終身制の上院（貴族 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15394937.html</guid>
-    </item>
-    <item>
-      <title>英貴族院の廃止計画発表 次期総選挙で公選制に</title>
-      <link>https://www.47news.jp/15394974.html</link>
-      <description>【ロンドン共同】英政府は17日、選挙を経ていない貴族や聖職者で構成される終身制の上院（貴族院）を廃止し、選挙で選ばれた議員からなる新たな上院を設置する計画を発表した。2029年までに実施される次期総 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15394974.html</guid>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 01:01:42 +0000</lastBuildDate>
     <item>
       <title>【速報】G7財務相、ウクライナ支援を協議</title>
       <link>https://www.47news.jp/15395011.html</link>
@@ -82,6 +70,18 @@
       <guid isPermaLink="false">https://www.47news.jp/15393378.html</guid>
     </item>
     <item>
+      <title>【速報】米富豪文書開示法案、拒否権覆し成立</title>
+      <link>https://www.47news.jp/15395160.html</link>
+      <description>【ワシントン共同】米上院は17日、トランプ大統領が拒否権を行使した富豪エプスタイン氏に関する資料の追加開 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395160.html</guid>
+    </item>
+    <item>
+      <title>【速報】富豪文書「隠すこと何もない」とトランプ氏</title>
+      <link>https://www.47news.jp/15395258.html</link>
+      <description>【ワシントン共同】トランプ米大統領は17日、自身が行使した拒否権を上下両院が覆して富豪エプスタイン氏に関する資料の開示法が成立したことを受け「隠すことは何もない」と述べた。南部フロリダ州の会合で語っ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395258.html</guid>
+    </item>
+    <item>
       <title>米議会、大統領拒否権覆す エプスタイン文書の開示法成立</title>
       <link>https://www.47news.jp/15395259.html</link>
       <description>【ワシントン共同】米上下両院は17日、少女らの性的人身売買罪で起訴されて自殺した富豪エプスタイン氏に関する資料を政府に追加開示させる法案をそれぞれ3分の2以上の賛成で再可決し、同法は成立した。トラン ...</description>
@@ -100,10 +100,10 @@
       <guid isPermaLink="false">https://www.47news.jp/15395407.html</guid>
     </item>
     <item>
-      <title>中国、病気疑いの豚肉流通か メディアの調査報道で当局調査</title>
-      <link>https://www.47news.jp/15395451.html</link>
-      <description>【北京共同】中国政府は18日までに、黒竜江省ハルビン市の食肉業者が病気の疑いがある豚の肉を市場に流通させていた可能性があるとして、同省に対し徹底調査と厳正な処罰を指示した。中国メディアの調査報道で問 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395451.html</guid>
+      <title>バンス、ルビオ両氏ペアも 次期大統領選でトランプ氏</title>
+      <link>https://www.47news.jp/15395767.html</link>
+      <description>【ワシントン共同】トランプ米大統領は17日、2028年の次期大統領選で、バンス副大統領とルビオ国務長官が正副大統領候補として出馬すれば「素晴らしい」と述べた。「優秀な人材はほかにもいる」とも付け加え ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395767.html</guid>
     </item>
     <item>
       <title>大戦中の対日「同盟」明記提案か 中国、米国ロシアとの首脳声明で</title>
@@ -112,40 +112,46 @@
       <guid isPermaLink="false">https://www.47news.jp/15395528.html</guid>
     </item>
     <item>
+      <title>中国、病気疑いの豚肉流通か メディアの調査報道で当局調査</title>
+      <link>https://www.47news.jp/15395451.html</link>
+      <description>【北京共同】中国政府は18日までに、黒竜江省ハルビン市の食肉業者が病気の疑いがある豚の肉を市場に流通させていた可能性があるとして、同省に対し徹底調査と厳正な処罰を指示した。中国メディアの調査報道で問 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395451.html</guid>
+    </item>
+    <item>
       <title>イスラエル外相UAE訪問 初外遊、関係重視を強調</title>
       <link>https://www.47news.jp/15395535.html</link>
       <description>【エルサレム共同】イスラエルのラピド外相は17日、新政権発足後の初の外遊先としてアラブ首長国連邦（UAE）を訪問し、アブドラ外相と会談した。両国は近年、安全保障面を含め連携を深めており、ラピド氏は関 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15395535.html</guid>
     </item>
     <item>
-      <title>【速報】米富豪文書開示法案、拒否権覆し成立</title>
-      <link>https://www.47news.jp/15395160.html</link>
-      <description>【ワシントン共同】米上院は17日、トランプ大統領が拒否権を行使した富豪エプスタイン氏に関する資料の追加開 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395160.html</guid>
+      <title>【速報】11月の全国消費者物価指数2.6％上昇</title>
+      <link>https://www.47news.jp/15395784.html</link>
+      <description>総務省が18日発表した11月の全国消費者物価指数（2025年＝100）は、値動きの大 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395784.html</guid>
     </item>
     <item>
-      <title>【速報】富豪文書「隠すこと何もない」とトランプ氏</title>
-      <link>https://www.47news.jp/15395258.html</link>
-      <description>【ワシントン共同】トランプ米大統領は17日、自身が行使した拒否権を上下両院が覆して富豪エプスタイン氏に関する資料の開示法が成立したことを受け「隠すことは何もない」と述べた。南部フロリダ州の会合で語っ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395258.html</guid>
+      <title>【速報】東証、続伸して始まり6万円回復</title>
+      <link>https://www.47news.jp/15395902.html</link>
+      <description>18日の東京株式市場の日経平均株価（225種）は続伸して始まり、前日終値 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395902.html</guid>
     </item>
     <item>
-      <title>【速報】トランプ氏、米中「貿易休戦」延長の意向</title>
-      <link>https://www.47news.jp/15395310.html</link>
-      <description>【ワシントン共同】トランプ米大統領は17日のイベントに電話出演し、来年1月10日に期限を迎える中国 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395310.html</guid>
+      <title>【速報】衆院安保委、防衛相が出席</title>
+      <link>https://www.47news.jp/15395905.html</link>
+      <description>衆院安全保障委員会が18日午前に開かれ、小泉進次郎防衛相が出 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395905.html</guid>
     </item>
     <item>
-      <title>【速報】NY株大幅続伸、1057ドル高</title>
-      <link>https://www.47news.jp/15395512.html</link>
-      <description>【ニューヨーク共同】17日のニューヨーク株式市場のダウ工業株30種平均は大幅に続伸 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395512.html</guid>
+      <title>【速報】米国の移民、1954年以来の流出超過</title>
+      <link>https://www.47news.jp/15395910.html</link>
+      <description>【ロサンゼルス共同】米国勢調査局は17日、2025年7月からの1年間で、米国の移民が1954 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395910.html</guid>
     </item>
     <item>
-      <title>【速報】NY円、161円47～57銭</title>
-      <link>https://www.47news.jp/15395645.html</link>
-      <description>【ニューヨーク共同】17日のニューヨーク外国為替市場の円相場は午後5時現在、 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395645.html</guid>
+      <title>【速報】コメ類、過去最大33.1％下落</title>
+      <link>https://www.47news.jp/15395943.html</link>
+      <description>総務省が18日発表した11月の全国消費者物価指数で、コメ類は前年同月比で33.1％下落した。需給の緩和や在庫の積み上がりが続いていることを背景に、比較可能な1971年以降、単月では最大の下落幅となっ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15395943.html</guid>
     </item>
   </channel>
 </rss>
