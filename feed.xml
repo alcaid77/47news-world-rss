@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:52:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:40:58 +0000</lastBuildDate>
     <item>
       <title>【速報】米大統領、在韓米軍の駐留経費負担増額要求</title>
       <link>https://www.47news.jp/15401502.html</link>
@@ -130,12 +130,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15404274.html</guid>
     </item>
     <item>
-      <title>【速報】駐屯地の衛生隊員から3尉の病院搬送助言</title>
-      <link>https://www.47news.jp/15403501.html</link>
-      <description>陸上自衛隊の3等陸尉が私的「訓練」に参加後、死亡した事件で、逮捕された隊員らが3尉を陸自松本駐屯地に運び込んだ際、容体を確認した衛生担当の隊員から病院搬送するよう助言されていたことが19日、捜査関係 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15403501.html</guid>
-    </item>
-    <item>
       <title>【速報】マンホールに女児転落、意識不明と消防</title>
       <link>https://www.47news.jp/15403718.html</link>
       <description>大阪府の岸和田市消防本部によると、19日午後、同市の公園で人が車の下敷きになっていると119番があり ...</description>
@@ -158,6 +152,12 @@
       <link>https://www.47news.jp/15404301.html</link>
       <description>「北海道・三陸沖後発地震注意情報」が出た北海道の震度5強の地震について、政府の地震調査委員会の小原一成委員長は19日の記者会見で「この地域は続発する可能性があるので、今後の発生に注意してほしい」と述 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15404301.html</guid>
+    </item>
+    <item>
+      <title>【速報】ジャンプ女子の丸山がW杯今季初勝利</title>
+      <link>https://www.47news.jp/15404602.html</link>
+      <description>【エンゲルベルク（スイス）共同】ノルディックスキーのワールドカップ（W杯）ジャンプは19日、スイスのエ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15404602.html</guid>
     </item>
   </channel>
 </rss>
