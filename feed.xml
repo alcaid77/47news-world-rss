@@ -8,19 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:40:00 +0000</lastBuildDate>
-    <item>
-      <title>【速報】国連安保理、年内の次期事務総長選出を断念</title>
-      <link>https://www.47news.jp/15401489.html</link>
-      <description>【ニューヨーク共同】国連安全保障理事会は18日、今年末に任期満了と ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15401489.html</guid>
-    </item>
-    <item>
-      <title>【速報】トランプ氏、来年の米朝首脳会談実現に期待</title>
-      <link>https://www.47news.jp/15401501.html</link>
-      <description>【ワシントン共同】トランプ米大統領は18日、北朝鮮の金正恩朝鮮労働党総書記との会談について「来年のある時 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15401501.html</guid>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 12:52:11 +0000</lastBuildDate>
     <item>
       <title>【速報】米大統領、在韓米軍の駐留経費負担増額要求</title>
       <link>https://www.47news.jp/15401502.html</link>
@@ -130,10 +118,16 @@
       <guid isPermaLink="false">https://www.47news.jp/15403488.html</guid>
     </item>
     <item>
-      <title>【速報】アメフト日大が1部上位リーグに昇格</title>
-      <link>https://www.47news.jp/15403079.html</link>
-      <description>アメリカンフットボールの関東大学リーグで19日、不祥事による廃部を経て、後継組織が再出発した日 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15403079.html</guid>
+      <title>日本の35億ドル追加支援に謝意 ウクライナのゼレンスキー大統領</title>
+      <link>https://www.47news.jp/15404130.html</link>
+      <description>【キーウ共同】ウクライナのゼレンスキー大統領は19日、日本が表明した35億ドル（約5660億円）の追加支援に謝意を表明した。X（旧ツイッター）に「この支援はウクライナの財政的な強靱性を高め、人命保護 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15404130.html</guid>
+    </item>
+    <item>
+      <title>色丹島、地震で住宅17棟が損傷 18日夜、北海道東方沖で発生</title>
+      <link>https://www.47news.jp/15404274.html</link>
+      <description>【モスクワ共同】北海道東方沖で18日夜に起きたマグニチュード（M）7.4の地震に関連し、タス通信は19日、北方領土・色丹島の集合住宅計17棟などで損傷が確認されたと報じた。地元当局者の話としている。 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15404274.html</guid>
     </item>
     <item>
       <title>【速報】駐屯地の衛生隊員から3尉の病院搬送助言</title>
@@ -158,6 +152,12 @@
       <link>https://www.47news.jp/15404069.html</link>
       <description>大阪府警岸和田署によると、岸和田市内の公園で起きた事故で、車の下敷 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15404069.html</guid>
+    </item>
+    <item>
+      <title>【速報】北海道震度5強、続発に注意と調査委員長</title>
+      <link>https://www.47news.jp/15404301.html</link>
+      <description>「北海道・三陸沖後発地震注意情報」が出た北海道の震度5強の地震について、政府の地震調査委員会の小原一成委員長は19日の記者会見で「この地域は続発する可能性があるので、今後の発生に注意してほしい」と述 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15404301.html</guid>
     </item>
   </channel>
 </rss>
