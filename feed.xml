@@ -8,13 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:47:14 +0000</lastBuildDate>
-    <item>
-      <title>【速報】国連暫定トップにポラード事務次長検討へ</title>
-      <link>https://www.47news.jp/15401321.html</link>
-      <description>【ニューヨーク共同】国連安全保障理事会は18日、非公式協議を開き、後任が決まっていないグテレス事務総長の任期満了後の暫定トップとして、キャサリン・ポラード事務次長を任命するかどうかを21日に協議する ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15401321.html</guid>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 06:55:21 +0000</lastBuildDate>
     <item>
       <title>女性と子ども計15人死亡 伊南部、移民ボート遭難</title>
       <link>https://www.47news.jp/15401367.html</link>
@@ -130,10 +124,10 @@
       <guid isPermaLink="false">https://www.47news.jp/15401405.html</guid>
     </item>
     <item>
-      <title>【速報】酒気帯び疑いで在沖縄米兵逮捕、指針違反か</title>
-      <link>https://www.47news.jp/15401851.html</link>
-      <description>沖縄県警は19日、未明に沖縄市の県道で酒気帯び運転をしたとして、道交法違反の疑いで、米軍トリイ通信施設所属の特技兵（29）を現行犯逮捕した。今月改定した米兵の勤務外行動指針「リバティー制度」に違反し ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15401851.html</guid>
+      <title>秘密警察指導者に「復権」の動き ロシア、来年生誕150年控え</title>
+      <link>https://www.47news.jp/15403211.html</link>
+      <description>【モスクワ共同】旧ソ連の秘密警察である国家保安委員会（KGB）の前身機関トップを務め、苛烈な人権弾圧の象徴であるジェルジンスキー（1877～1926年）の生誕150年を来年9月に控え、ロシアで「復権 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15403211.html</guid>
     </item>
     <item>
       <title>【速報】政府の地震調査委が臨時会合開催へ</title>
@@ -158,6 +152,12 @@
       <link>https://www.47news.jp/15402818.html</link>
       <description>サッカーJ1の長崎は19日、元日本代表主将のDF吉 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15402818.html</guid>
+    </item>
+    <item>
+      <title>【速報】アメフト日大が1部上位リーグに昇格</title>
+      <link>https://www.47news.jp/15403079.html</link>
+      <description>アメリカンフットボールの関東大学リーグで19日、不祥事による廃部を経て、後継組織が再出発した日 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15403079.html</guid>
     </item>
   </channel>
 </rss>
