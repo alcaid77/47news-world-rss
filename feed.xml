@@ -8,18 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:47:03 +0000</lastBuildDate>
+    <item>
+      <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
+      <link>https://www.47news.jp/14542276.html</link>
+      <description>【キーウ共同】ウクライナのブラシウク大統領顧問は28日までに共同通信と単独会見し、ロシア軍がウクライナ侵攻で使用している巡航・弾道ミサイルと無人機の機種のうち「約9割に日本企業が製造した部品が含まれ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/14542276.html</guid>
+    </item>
     <item>
       <title>ロシアが核攻撃に踏み切ったらアメリカはどこに報復するか？ 米政権内で行われていた机上演習の衝撃的な中身</title>
       <link>https://www.47news.jp/7733685.html</link>
       <description>ロシアのウクライナ侵攻後、ロシアが通常兵器のみならず、核戦力を使用することに対する懸念が高まっている。ロシアが万が一にも核戦力を行使した場合、米国はどのような対応を取るのか。実は米国はバイデン大統領 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/7733685.html</guid>
-    </item>
-    <item>
-      <title>パリで在留資格求め移民がデモ 国際移住者デー、1万人参加</title>
-      <link>https://www.47news.jp/15402276.html</link>
-      <description>【パリ共同】国際移住者デーの18日、パリ中心部で在留資格のない非正規移民や支援者、労働組合が在留資格の付与を求めデモを実施した。主催者によると1万人近くが参加。参加者は「移住労働者に平等な権利を」と ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15402276.html</guid>
     </item>
     <item>
       <title>フーシ派、サウジの配電施設攻撃 南部ジザン、電力供給に影響</title>
@@ -136,10 +136,10 @@
       <guid isPermaLink="false">https://www.47news.jp/15405300.html</guid>
     </item>
     <item>
-      <title>【速報】北海道震度5強、続発に注意と調査委員長</title>
-      <link>https://www.47news.jp/15404301.html</link>
-      <description>「北海道・三陸沖後発地震注意情報」が出た北海道の震度5強の地震について、政府の地震調査委員会の小原一成委員長は19日の記者会見で「この地域は続発する可能性があるので、今後の発生に注意してほしい」と述 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15404301.html</guid>
+      <title>イスラエル新政権抗議デモで混乱 高速道路を封鎖、警官29人負傷</title>
+      <link>https://www.47news.jp/15405766.html</link>
+      <description>【エルサレム共同】イスラエル各地で19日、発足間もないアイゼンコット新政権への大規模抗議デモが行われた。新政権がアラブ系政党の協力を得ていることに反発するユダヤ系右派中心のデモ。参加者は数千人とされ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15405766.html</guid>
     </item>
     <item>
       <title>【速報】ジャンプ女子の丸山がW杯今季初勝利</title>
@@ -164,6 +164,12 @@
       <link>https://www.47news.jp/15405030.html</link>
       <description>【コッパーマウンテン（米コロラド州）共同】スノーボードのワールドカップ（W杯）は19日、米コロラド州コッパーマウンテンでハーフパイプの決勝が行われ、女子はミラノ・コルティナ冬季五輪銅メダルの小野光希 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15405030.html</guid>
+    </item>
+    <item>
+      <title>【速報】女子で長野東が3連覇</title>
+      <link>https://www.47news.jp/15405925.html</link>
+      <description>全国高校駅伝は20日、京都市のたけびしスタジアム京都発着で行われ、第38回の女子（ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15405925.html</guid>
     </item>
   </channel>
 </rss>
