@@ -8,13 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 17:01:13 +0000</lastBuildDate>
-    <item>
-      <title>台湾製半導体は「中国製」 トランプ氏、同一視か</title>
-      <link>https://www.47news.jp/15402384.html</link>
-      <description>【ワシントン共同】トランプ米大統領は18日、台湾で製造されている人工知能（AI）向け先端半導体「ブラックウェル」について「中国製だ」と述べた。台湾と中国を同一視するかのような発言で、従来の米国の立場 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15402384.html</guid>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 18:53:46 +0000</lastBuildDate>
     <item>
       <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
       <link>https://www.47news.jp/14542276.html</link>
@@ -130,12 +124,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15408283.html</guid>
     </item>
     <item>
-      <title>【速報】M―1グランプリ「豪快キャプテン」が優勝</title>
-      <link>https://www.47news.jp/15408106.html</link>
-      <description>漫才コンクール「M―1グランプリ2026」の決勝が20日、東京都内 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15408106.html</guid>
-    </item>
-    <item>
       <title>【速報】クリミア橋をミサイル攻撃とウクライナ軍</title>
       <link>https://www.47news.jp/15408220.html</link>
       <description>【キーウ共同】ウクライナ軍は20日、保安局（SBU）などとの共同作戦で、ロシアが一方的に併合したウクライナ南部クリミア半島とロシア本土をつなぐクリミア橋をミサイルで攻撃したと発表した。橋の交通を完全 ...</description>
@@ -158,6 +146,12 @@
       <link>https://www.47news.jp/15408248.html</link>
       <description>【テヘラン共同】イラン革命防衛隊に近いタスニム通信は20日、首都テヘラン近郊マラードで車が ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15408248.html</guid>
+    </item>
+    <item>
+      <title>【速報】ジャンプ男子の二階堂は3位</title>
+      <link>https://www.47news.jp/15408416.html</link>
+      <description>【エンゲルベルク（スイス）共同】ノルディックスキーのワールドカップ（W杯）ジャンプは20日、スイスのエンゲルベルクで男子個人第10戦が行われ、二階堂蓮（日本ビール）が3位で2戦連続の表彰台に立った。</description>
+      <guid isPermaLink="false">https://www.47news.jp/15408416.html</guid>
     </item>
   </channel>
 </rss>
