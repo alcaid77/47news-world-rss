@@ -8,24 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:54:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:01:13 +0000</lastBuildDate>
+    <item>
+      <title>台湾製半導体は「中国製」 トランプ氏、同一視か</title>
+      <link>https://www.47news.jp/15402384.html</link>
+      <description>【ワシントン共同】トランプ米大統領は18日、台湾で製造されている人工知能（AI）向け先端半導体「ブラックウェル」について「中国製だ」と述べた。台湾と中国を同一視するかのような発言で、従来の米国の立場 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15402384.html</guid>
+    </item>
     <item>
       <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
       <link>https://www.47news.jp/14542276.html</link>
       <description>【キーウ共同】ウクライナのブラシウク大統領顧問は28日までに共同通信と単独会見し、ロシア軍がウクライナ侵攻で使用している巡航・弾道ミサイルと無人機の機種のうち「約9割に日本企業が製造した部品が含まれ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/14542276.html</guid>
-    </item>
-    <item>
-      <title>日本の35億ドル追加支援に謝意 ウクライナのゼレンスキー大統領</title>
-      <link>https://www.47news.jp/15404130.html</link>
-      <description>【キーウ共同】ウクライナのゼレンスキー大統領は19日、日本が表明した35億ドル（約5660億円）の追加支援に謝意を表明した。X（旧ツイッター）に「この支援はウクライナの財政的な強靱性を高め、人命保護 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15404130.html</guid>
-    </item>
-    <item>
-      <title>色丹島、地震で住宅17棟が損傷 18日夜、北海道東方沖で発生</title>
-      <link>https://www.47news.jp/15404274.html</link>
-      <description>【モスクワ共同】北海道東方沖で18日夜に起きたマグニチュード（M）7.4の地震に関連し、タス通信は19日、北方領土・色丹島の集合住宅計17棟などで損傷が確認されたと報じた。地元当局者の話としている。 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15404274.html</guid>
     </item>
     <item>
       <title>＜社説＞G20サミット／成果に乏しい政治ショー</title>
@@ -130,10 +124,10 @@
       <guid isPermaLink="false">https://www.47news.jp/15407435.html</guid>
     </item>
     <item>
-      <title>【速報】佐賀県知事選で山口氏の4選確実</title>
-      <link>https://www.47news.jp/15408104.html</link>
-      <description>佐賀県知事選は20日、現職山口祥義氏の4 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15408104.html</guid>
+      <title>イラン科学者を殺害か 首都近郊で車爆発</title>
+      <link>https://www.47news.jp/15408283.html</link>
+      <description>【テヘラン共同】イラン革命防衛隊に近いタスニム通信は20日、首都テヘラン近郊マラードで車が爆発し、科学者と運転手が死亡したと報じた。情報筋の話としている。当局は殺害されたとみて調べている。 マラー ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15408283.html</guid>
     </item>
     <item>
       <title>【速報】M―1グランプリ「豪快キャプテン」が優勝</title>
@@ -158,6 +152,12 @@
       <link>https://www.47news.jp/15408245.html</link>
       <description>佐賀県選挙管理委員会によると、20日投開票の知事選の投票率は5 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15408245.html</guid>
+    </item>
+    <item>
+      <title>【速報】イラン首都近郊で爆発、科学者を殺害か</title>
+      <link>https://www.47news.jp/15408248.html</link>
+      <description>【テヘラン共同】イラン革命防衛隊に近いタスニム通信は20日、首都テヘラン近郊マラードで車が ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15408248.html</guid>
     </item>
   </channel>
 </rss>
