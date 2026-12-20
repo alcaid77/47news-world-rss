@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:40:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:55:55 +0000</lastBuildDate>
     <item>
       <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
       <link>https://www.47news.jp/14542276.html</link>
@@ -136,18 +136,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15407435.html</guid>
     </item>
     <item>
-      <title>【速報】立命大が甲子園ボウル3連覇</title>
-      <link>https://www.47news.jp/15406894.html</link>
-      <description>アメリカンフットボールの全日本大学選手権決勝、第81回甲子園ボウルが20日に甲子園球場で ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15406894.html</guid>
-    </item>
-    <item>
-      <title>【速報】島根で釣り中の父子が海中に転落、救助</title>
-      <link>https://www.47news.jp/15406898.html</link>
-      <description>島根県警によると20日午後、「夫と息子が海で釣りをしていて、息子が海に落ちた」と女性から110番が ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15406898.html</guid>
-    </item>
-    <item>
       <title>【速報】通行禁止踏切で特急と車衝突、男性死亡</title>
       <link>https://www.47news.jp/15406500.html</link>
       <description>愛媛県警によると、20日午前、同県伊予市のJR予讃線の踏切で、特急列車と軽乗用車が衝突した。車は大破し、運転していた松山市のアルバイトの男性（60）が死亡した。警報機がない踏切で、車の通行が禁止され ...</description>
@@ -164,6 +152,18 @@
       <link>https://www.47news.jp/15407443.html</link>
       <description>【北京共同】中国税関総署が20日公表した貿易データによると、11月のレアアース（希土類）磁石の ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15407443.html</guid>
+    </item>
+    <item>
+      <title>【速報】島根の釣り中に海転落、小5男児が死亡</title>
+      <link>https://www.47news.jp/15407517.html</link>
+      <description>島根県浜田市で釣りをしていた親子が海中に転落した事故で、浜田海上保安部は20日、搬送先の病院で小学5年生の男児（11）＝同市＝の死亡が確認されたと発表した。父親は意識があり、会話もできる状態だという ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15407517.html</guid>
+    </item>
+    <item>
+      <title>【速報】佐賀県知事選は山口氏と吉田氏が激しく競る</title>
+      <link>https://www.47news.jp/15407632.html</link>
+      <description>佐賀県知事選は20日午後8時に投票が締め切られた。共同通信の出口調査によると、現 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15407632.html</guid>
     </item>
   </channel>
 </rss>
