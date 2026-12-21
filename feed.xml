@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:34:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:58:21 +0000</lastBuildDate>
     <item>
       <title>イスラエル新首相を評価 ネタニヤフ氏決別の元側近</title>
       <link>https://www.47news.jp/15406651.html</link>
@@ -64,12 +64,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15408586.html</guid>
     </item>
     <item>
-      <title>バンス米副大統領に激しいやじ 保守派集会、支持割れる</title>
-      <link>https://www.47news.jp/15408618.html</link>
-      <description>【ワシントン共同】バンス米副大統領は19日、西部アリゾナ州フェニックスで開かれた保守系政治団体の集会で演説した際、一部参加者から「バンスはお断り」といった激しいやじを浴びせられた。バンス氏は2028 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15408618.html</guid>
-    </item>
-    <item>
       <title>イラク南部の港でまた無人機攻撃 タンカー標的に、死傷者はなし</title>
       <link>https://www.47news.jp/15408619.html</link>
       <description>【カイロ共同】イラク南部バスラの港の沖合で、石油タンカーが無人機攻撃を受けた。ロイター通信が20日、港湾関係者の話として伝えた。攻撃の際の破片が別のタンカーに当たったとの報道もある。攻撃の主体は不明 ...</description>
@@ -86,12 +80,6 @@
       <link>https://www.47news.jp/15408633.html</link>
       <description>【キーウ共同】米ブルームバーグ通信は20日までに、ウクライナ軍の元総司令官で駐英大使のザルジニー氏が大使を辞任した上で、次期大統領選への出馬準備を進める意向だと報じた。ザルジニー氏に近い関係筋の話と ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15408633.html</guid>
-    </item>
-    <item>
-      <title>レバノン首都で大規模反政府デモ ヒズボラ支持者ら、武装解除拒否</title>
-      <link>https://www.47news.jp/15408667.html</link>
-      <description>【カイロ共同】レバノンの首都ベイルート中心部で20日、同国のイスラム教シーア派組織ヒズボラの支持者らによる大規模な反政府デモが開かれた。各地から集まった参加者はレバノン政府が目指すヒズボラの武装解除 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15408667.html</guid>
     </item>
     <item>
       <title>サウジ西部ジッダのガス企業攻撃 フーシ派、連合軍「民間標的に」</title>
@@ -130,16 +118,16 @@
       <guid isPermaLink="false">https://www.47news.jp/15408585.html</guid>
     </item>
     <item>
-      <title>【速報】山陽新幹線が一部区間で運転見合わせ</title>
-      <link>https://www.47news.jp/15409065.html</link>
-      <description>JR西日本によると、山陽新幹線は21日、信号設備の不具合で小倉―博多の上下 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15409065.html</guid>
+      <title>バンス米副大統領に激しいやじ 保守派集会、支持割れる</title>
+      <link>https://www.47news.jp/15408618.html</link>
+      <description>【ワシントン共同】バンス米副大統領は19日、西部アリゾナ州フェニックスで開かれた保守系政治団体の集会で演説した際、一部参加者から「バンスはお断り」といった激しいやじを浴びせられた。バンス氏は2028 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15408618.html</guid>
     </item>
     <item>
-      <title>【速報】山陽新幹線、見合わせ区間の運転を再開</title>
-      <link>https://www.47news.jp/15409221.html</link>
-      <description>JR西日本によると、信号設備の不具合で21日始発から小倉―博多の上下線で運 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15409221.html</guid>
+      <title>レバノン首都で大規模反政府デモ ヒズボラ支持者ら、武装解除拒否</title>
+      <link>https://www.47news.jp/15408667.html</link>
+      <description>【カイロ共同】レバノンの首都ベイルート中心部で20日、同国のイスラム教シーア派組織ヒズボラの支持者らによる大規模な反政府デモが開かれた。各地から集まった参加者はレバノン政府が目指すヒズボラの武装解除 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15408667.html</guid>
     </item>
     <item>
       <title>【速報】東証、続伸して始まり一時600円超高</title>
@@ -158,6 +146,18 @@
       <link>https://www.47news.jp/15409350.html</link>
       <description>週明け21日の東京株式市場の日経平均株価（225種）は午前9時15分現在、 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15409350.html</guid>
+    </item>
+    <item>
+      <title>【速報】ボクシング井上尚弥がフェザー級で世界挑戦</title>
+      <link>https://www.47news.jp/15410223.html</link>
+      <description>ボクシングの世界スーパーバンタム級4団体統一王者の井上尚弥（大橋）がフェザー級に階級を上げて、来年3月に ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15410223.html</guid>
+    </item>
+    <item>
+      <title>【速報】福岡百条委、正副議長経験者の尋問始まる</title>
+      <link>https://www.47news.jp/15410244.html</link>
+      <description>福岡県議会は21日、金銭授受疑惑や海外視察不正を調べる百条委員会を開き、正副議長経験 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15410244.html</guid>
     </item>
   </channel>
 </rss>
