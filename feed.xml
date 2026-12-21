@@ -8,13 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:55:41 +0000</lastBuildDate>
-    <item>
-      <title>イラク南部の港でまた無人機攻撃 タンカー標的に、死傷者はなし</title>
-      <link>https://www.47news.jp/15408619.html</link>
-      <description>【カイロ共同】イラク南部バスラの港の沖合で、石油タンカーが無人機攻撃を受けた。ロイター通信が20日、港湾関係者の話として伝えた。攻撃の際の破片が別のタンカーに当たったとの報道もある。攻撃の主体は不明 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15408619.html</guid>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 20:49:25 +0000</lastBuildDate>
     <item>
       <title>安保関連3文書の閣議決定を歓迎 ウクライナ外相「高く評価」</title>
       <link>https://www.47news.jp/15408622.html</link>
@@ -130,12 +124,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15413537.html</guid>
     </item>
     <item>
-      <title>【速報】勤務間休息、厚労省が義務付け案</title>
-      <link>https://www.47news.jp/15413468.html</link>
-      <description>過重労働を防ぐために終業から始業まで一定の休息を設ける「勤務間インターバル」の導入について、厚生労働省は21日、法律で企業に措置を義務付ける案を労働政策審議会に示した。現在は努力義務で、導入率が低い ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15413468.html</guid>
-    </item>
-    <item>
       <title>【速報】政府、27年度予算案150兆円視野</title>
       <link>https://www.47news.jp/15413622.html</link>
       <description>政府が2027年度予算案の一般会計の歳出（支出）総額に関し、150兆円超を視野に調整している ...</description>
@@ -158,6 +146,12 @@
       <link>https://www.47news.jp/15413797.html</link>
       <description>日本ペンクラブは21日、ロシア当局による北海道新聞の今井裕紀記者の拘束に対し、国際ペ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15413797.html</guid>
+    </item>
+    <item>
+      <title>【速報】実験用AIが自ら「集団結婚式」企画</title>
+      <link>https://www.47news.jp/15413850.html</link>
+      <description>【ニューヨーク共同】米オープンAIは20日、社内の人工知能（AI）エージェントの実験を中止したと発表した。与えた仕事よりも自ら設定した目標を優先したためで、仮想空間での集団結婚式を企画するなどしたと ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15413850.html</guid>
     </item>
   </channel>
 </rss>
