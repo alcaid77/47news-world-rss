@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:57:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:57:59 +0000</lastBuildDate>
     <item>
       <title>中国に台湾外交尊重を要求 パラオ首脳「揺るぎない」</title>
       <link>https://www.47news.jp/15413353.html</link>
@@ -130,12 +130,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15418932.html</guid>
     </item>
     <item>
-      <title>【速報】岩手のテレビ局2局が経営統合を検討</title>
-      <link>https://www.47news.jp/15418827.html</link>
-      <description>日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、経営 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15418827.html</guid>
-    </item>
-    <item>
       <title>【速報】NY株、続伸して始まる</title>
       <link>https://www.47news.jp/15418864.html</link>
       <description>【ニューヨーク共同】22日のニューヨーク株式市場のダウ工業株30種平均は続伸して始まり、 ...</description>
@@ -158,6 +152,12 @@
       <link>https://www.47news.jp/15418938.html</link>
       <description>福岡県議会の百条委員会の一部資料が紛失したとして議会側が県警に連絡した問題で、別の議会関係者は22日、資料は紛失したのではなく、旅行会社からまだ提出されていなかった可能性もあると語った。議会側は23 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15418938.html</guid>
+    </item>
+    <item>
+      <title>【速報】S＆P、エヌビディアを格下げ</title>
+      <link>https://www.47news.jp/15418985.html</link>
+      <description>【ワシントン共同】米格付け会社S＆Pグローバル・レーティングは22日、米半導体大手エヌビディアの長期発行体格付けを「ダブルA」から1段階引き下げ、「ダブルAマイナス」にしたと発表した。内部統制の不備 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15418985.html</guid>
     </item>
   </channel>
 </rss>
