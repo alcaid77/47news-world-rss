@@ -8,18 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:54:12 +0000</lastBuildDate>
-    <item>
-      <title>中国に台湾外交尊重を要求 パラオ首脳「揺るぎない」</title>
-      <link>https://www.47news.jp/15413353.html</link>
-      <description>来日中の太平洋島しょ国パラオのウィップス大統領（58）は21日、台湾との断交を促す中国に対し「台湾とパラオの外交関係を尊重すべきだ」と要求した。パラオは台湾と外交関係を持つ12カ国の一つ。島しょ国で ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15413353.html</guid>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 13:03:15 +0000</lastBuildDate>
     <item>
       <title>米軍、キューバ周辺で演習 近く海兵隊を派遣と報道</title>
       <link>https://www.47news.jp/15419368.html</link>
       <description>【ワシントン共同】米南方軍の報道官は22日、共同通信の取材に、キューバのグアンタナモ米海軍基地周辺を含むカリブ海で海上と水陸両用の演習を実施していると明らかにした。反米的なキューバ指導部への圧力の一 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15419368.html</guid>
+    </item>
+    <item>
+      <title>中国に台湾外交尊重を要求 パラオ首脳「揺るぎない」</title>
+      <link>https://www.47news.jp/15413353.html</link>
+      <description>来日中の太平洋島しょ国パラオのウィップス大統領（58）は21日、台湾との断交を促す中国に対し「台湾とパラオの外交関係を尊重すべきだ」と要求した。パラオは台湾と外交関係を持つ12カ国の一つ。島しょ国で ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15413353.html</guid>
     </item>
     <item>
       <title>【速報】マラドーナさん担当医に禁錮10年の判決</title>
@@ -136,34 +136,40 @@
       <guid isPermaLink="false">https://www.47news.jp/15422488.html</guid>
     </item>
     <item>
-      <title>【速報】ジャックスで免許証やマイナカード画像流出</title>
-      <link>https://www.47news.jp/15423359.html</link>
-      <description>信販会社大手ジャックスは23日、業務委託先が不正アクセスを受け、顧客らの運転免許証画像8件やマ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15423359.html</guid>
+      <title>【速報】沖縄で180万人がPFAS汚染恐れと米紙</title>
+      <link>https://www.47news.jp/15423686.html</link>
+      <description>【ニューヨーク共同】沖縄県の米軍基地周辺で検出された有機フッ素化合物（PFAS）について、周辺住民や米軍関係者の計約180万人が水道水を飲むなどして汚染にさらされた恐れがあるとの推計を米紙が23日ま ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15423686.html</guid>
     </item>
     <item>
-      <title>【速報】東京23区大学定員規制、成長分野で緩和へ</title>
-      <link>https://www.47news.jp/15423374.html</link>
-      <description>政府は、東京23区にある大学の定員増を原則禁じる規制を緩和する調整に入った。定員増を例外的に認める学部を半導体など成長分野に拡大する方向だ。2028年3月末とする規制の期限を延長することも検討。関係 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15423374.html</guid>
+      <title>【速報】防衛省対応、現時点で評価段階にないと首相</title>
+      <link>https://www.47news.jp/15423723.html</link>
+      <description>高市首相は、自衛隊の3等陸尉が死亡した事件に関し「現時点で防衛省の対応の評価を断定的に申し上げる段階にない。特別防衛監察を通じ、情報共有や報告に問題がなかったのかを明らかにし、再発防止を徹底するのが ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15423723.html</guid>
     </item>
     <item>
-      <title>【速報】支援金、27年度は最大2万7千円支給</title>
-      <link>https://www.47news.jp/15423395.html</link>
-      <description>政府は2027年度に導入する所得連動型の現金給付制度「就業者負担軽減支援金」を巡り、27年度の支給額を1人当たり最大2万7千円とする方向で最終調整していることが23日分かった。これまでは2万5千円に ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15423395.html</guid>
+      <title>【速報】首相、関文科相の続投明言せず</title>
+      <link>https://www.47news.jp/15423726.html</link>
+      <description>高市首相は関芳弘文部科学相の進退について問われ「所管行政に没頭できない状況が続く事態 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15423726.html</guid>
     </item>
     <item>
-      <title>【速報】スプレーかけられたか、名古屋市で3人搬送</title>
-      <link>https://www.47news.jp/15423402.html</link>
-      <description>名古屋市消防局によると、23日午後6時5分ごろ、同市東区の路上で「スプレーをかけられた」と119番があった。男女3人が病院に搬送され、いずれも意識はある。近くでは22日にもスプレーを使ったとみられる ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15423402.html</guid>
+      <title>【速報】名古屋のスプレー噴射疑い、1億円超被害</title>
+      <link>https://www.47news.jp/15423747.html</link>
+      <description>愛知県警によると、名古屋市東区で23日にスプレーを噴射されたとみられる30代ぐらいの男 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15423747.html</guid>
     </item>
     <item>
-      <title>【速報】BGM使用料の徴収団体を指定</title>
-      <link>https://www.47news.jp/15423405.html</link>
-      <description>文化庁は23日、カフェなどで流れるBGM使用料を歌手らに配分する新たな仕組みに関し、使用料の徴収と分配を担う団体として「日本レコード協会」など2団体を指定したと発表した。今後、BGM使用料の具体額を ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15423405.html</guid>
+      <title>【速報】アップル天気予報は無許可か、気象庁指摘</title>
+      <link>https://www.47news.jp/15423754.html</link>
+      <description>米アップルのiPhoneアプリなどで日本に提供されている天気予報サービスが無許可での予報業務に当たるとし、気象庁が気象業務法違反の疑いがあると指摘したことが23日、関係者への取材で分かった。同社側は ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15423754.html</guid>
+    </item>
+    <item>
+      <title>【速報】悪性脳腫瘍の広島市長、5選不出馬意向</title>
+      <link>https://www.47news.jp/15423803.html</link>
+      <description>広島市の松井一実市長が来年4月の任期満了に伴う市長選への出馬を取りやめる意向を固めたことが23日、関係者への取材で分かった。今年6月に5選を目指し立候補を表明したが、頭部に悪性脳腫瘍が見つかり治療し ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15423803.html</guid>
     </item>
   </channel>
 </rss>
