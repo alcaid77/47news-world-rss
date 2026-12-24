@@ -8,36 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:10:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:59:29 +0000</lastBuildDate>
     <item>
       <title>ICC対米交渉に日本指名 締約国会議、協議団11カ国</title>
       <link>https://www.47news.jp/15420940.html</link>
       <description>【ブリュッセル共同】国際刑事裁判所（ICC）締約国会議は22日、加盟国が非加盟国との協議に向けて構成する「コンタクトグループ」のメンバーに、日本を含む11カ国を議長が指名したと発表した。締約国会議は ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15420940.html</guid>
-    </item>
-    <item>
-      <title>イラン無人機に米企業の半導体 エヌビディア製、攻撃利用</title>
-      <link>https://www.47news.jp/15421258.html</link>
-      <description>【ワシントン共同】米紙ニューヨーク・タイムズは22日、米エヌビディア製の半導体がイランのドローンに搭載され、中東に展開する米軍への攻撃に利用されていたと報じた。米国は1995年にイランへの販売を禁止 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15421258.html</guid>
-    </item>
-    <item>
-      <title>ロシア関与の無人機が攻撃か セルビア工場爆発巡り米紙報道</title>
-      <link>https://www.47news.jp/15421834.html</link>
-      <description>【ワシントン共同】米紙ニューヨーク・タイムズ電子版は22日、セルビアの爆発物製造工場で12日に起きた大規模爆発について、ロシアの指示で飛来した複数の無人機が攻撃したとみられると報じた。捜査情報を知る ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15421834.html</guid>
-    </item>
-    <item>
-      <title>韓国の半導体高校に志願者殺到 巨額の成果給が追い風、政府も支援 道内では高専4校がタッグ</title>
-      <link>https://www.47news.jp/15422352.html</link>
-      <description>世界的な半導体メーカーを複数抱える韓国で、高校段階から専門人材を育成する「半導体高校」の開設が相次いでいる。半導体大手の好業績や巨額の成果給が追い風となり、入学希望者が殺到。日本を含む各国が半導体や ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15422352.html</guid>
-    </item>
-    <item>
-      <title>【速報】フィリピン議会、新副大統領を承認</title>
-      <link>https://www.47news.jp/15422101.html</link>
-      <description>【マニラ共同】フィリピンの上下両院は23日、不正蓄財疑惑を巡る弾劾裁判で副大統領を罷免されたサラ・ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15422101.html</guid>
     </item>
     <item>
       <title>【速報】ロ軍が停戦期間前に攻撃激化、14人死亡</title>
@@ -130,34 +106,64 @@
       <guid isPermaLink="false">https://www.47news.jp/15427409.html</guid>
     </item>
     <item>
-      <title>【速報】農水省、GI保護に稲庭うどんなど4品</title>
-      <link>https://www.47news.jp/15427425.html</link>
-      <description>農林水産省は24日、地域ならではの食品ブランドを守る地理的表示（GI）保護制度の対象に、 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15427425.html</guid>
-    </item>
-    <item>
-      <title>【速報】JR九州新駅に不正生コンか</title>
-      <link>https://www.47news.jp/15427428.html</link>
-      <description>麻生コンクリート工業の不正なコンクリート出荷問題で、JR九州は24日、来年3月に開業を予定する新駅の建 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15427428.html</guid>
-    </item>
-    <item>
-      <title>【速報】経産省が再処理工場審査の面談に異例同席</title>
-      <link>https://www.47news.jp/15427501.html</link>
-      <description>日本原燃の使用済み核燃料再処理工場を巡り、原燃と原子力規制委員会が審査会合の進め方を協議する非公開の面談に、経済産業省が同席していることが24日、分かった。規制当局の審査に関する面談に、経産省が関わ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15427501.html</guid>
-    </item>
-    <item>
       <title>【速報】韓国軍が定例の竹島防衛訓練</title>
       <link>https://www.47news.jp/15427508.html</link>
       <description>【ソウル共同】韓国軍は24日、島根県・竹島（韓国名・独島）の防衛を想定した定例訓練を22日に行っ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15427508.html</guid>
     </item>
     <item>
-      <title>【速報】免許流用、警察庁が関連部署を業務指導</title>
-      <link>https://www.47news.jp/15427523.html</link>
-      <description>失効した旧運転免許証の不正流用問題で、警察庁は24日、都道府県警などに個人情報保護法の周知といっ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15427523.html</guid>
+      <title>【速報】旧統一教会総裁、二審は懲役2年4月</title>
+      <link>https://www.47news.jp/15427891.html</link>
+      <description>【ソウル共同】韓国のソウル高裁は24日、政治資金法違反罪などに問われた世界平和統一家庭連合（旧統一教会）総裁の韓鶴子被告（83）の控訴審判決で、懲役2年とした一審判決を破棄し、懲役2年4月の実刑判決 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15427891.html</guid>
+    </item>
+    <item>
+      <title>和平協議に手詰まり感漂う ロシアとウクライナ</title>
+      <link>https://www.47news.jp/15427980.html</link>
+      <description>【キーウ共同】ロシアとウクライナはモスクワ時間24日午前0時1分に一時停戦期間に入った一方、和平協議には手詰まり感が漂っている。仲介する米国はロシア、ウクライナとの3カ国和平協議を11月に再開させ、 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15427980.html</guid>
+    </item>
+    <item>
+      <title>台湾総統、実戦力強化を指示 陸海空軍の統合演習視察</title>
+      <link>https://www.47news.jp/15427997.html</link>
+      <description>【屏東共同】台湾の頼清徳総統は24日、南部・屏東県で陸海空軍による統合軍事演習を視察した。「平和は実力によって守られる」と訓示し、各軍が連携して実戦力をさらに強化するよう指示した。台湾統一を目指す中 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15427997.html</guid>
+    </item>
+    <item>
+      <title>韓鶴子総裁、二審も実刑 旧統一教会、懲役2年4月</title>
+      <link>https://www.47news.jp/15428014.html</link>
+      <description>【ソウル共同】韓国のソウル高裁は24日、尹錫悦前政権側に金品を贈ったとして政治資金法違反罪などに問われた世界平和統一家庭連合（旧統一教会）総裁の韓鶴子被告（83）の控訴審判決で、懲役2年とした一審判 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15428014.html</guid>
+    </item>
+    <item>
+      <title>【速報】日米、普天間返還期日の明確化へ協議開始</title>
+      <link>https://www.47news.jp/15428026.html</link>
+      <description>高市首相は24日、米軍普天間飛行場（沖縄県宜野湾市）を巡る地元の負担軽減に向けた会議 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15428026.html</guid>
+    </item>
+    <item>
+      <title>【速報】総務省、3度の5G障害でドコモ厳重注意</title>
+      <link>https://www.47news.jp/15428029.html</link>
+      <description>総務省は24日、第5世代（5G）移動通信システムで11月に3度の障害 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15428029.html</guid>
+    </item>
+    <item>
+      <title>【速報】富山市人口水増し、職員21人書類送検</title>
+      <link>https://www.47news.jp/15428047.html</link>
+      <description>富山市が2025年国勢調査の人口を2千人以上水増ししたとされる事件で、市は24日、統計 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15428047.html</guid>
+    </item>
+    <item>
+      <title>【速報】フリーランス法違反で北九州FM局に勧告</title>
+      <link>https://www.47news.jp/15428051.html</link>
+      <description>業務委託の際に取引条件を明示しなかったり、報酬を不当に減額したりしたとして、公正取引委員会は24日、北九州市のFMラジオ局「CROSS FM（クロスエフエム）」にフリーランス法違反を認定し、再発防止 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15428051.html</guid>
+    </item>
+    <item>
+      <title>【速報】ウィシュマさん訴訟で国が控訴</title>
+      <link>https://www.47news.jp/15428288.html</link>
+      <description>2021年、入管施設収容中に死亡したスリランカ人女性ウィシュマ・サンダマリさんの遺族が国に損害賠償を求めた訴訟で、国は24日、入管側の責任を認め、計約2600万円の支払いを命じた名古屋地裁判決を不服 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15428288.html</guid>
     </item>
   </channel>
 </rss>
