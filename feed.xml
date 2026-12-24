@@ -8,13 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:55:08 +0000</lastBuildDate>
-    <item>
-      <title>フランスで記者情報15万件流出 サイバー攻撃、19歳男拘束</title>
-      <link>https://www.47news.jp/15425430.html</link>
-      <description>【パリ共同】フランスで記者証を発行する独立機関「CCIJP」は22日、記者証に関するシステムがサイバー攻撃を受け、個人情報が流出したと発表した。記者証申請者がつくるアカウント15万6839件が被害に ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15425430.html</guid>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 18:54:34 +0000</lastBuildDate>
     <item>
       <title>トランプ氏一族の企業から撤退 UAE高官、米民主の調査懸念か</title>
       <link>https://www.47news.jp/15425431.html</link>
@@ -130,12 +124,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15429679.html</guid>
     </item>
     <item>
-      <title>【速報】競輪、25日は一部で順延、打ち切り</title>
-      <link>https://www.47news.jp/15429729.html</link>
-      <description>競輪を統括するJKAは24日、不正アクセスの影響により25日 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15429729.html</guid>
-    </item>
-    <item>
       <title>【速報】NY円、161円90銭～162円00銭</title>
       <link>https://www.47news.jp/15429836.html</link>
       <description>【ニューヨーク共同】24日のニューヨーク外国為替市場の円相場は午前8時40分現在、前 ...</description>
@@ -158,6 +146,12 @@
       <link>https://www.47news.jp/15430057.html</link>
       <description>関係者によると、特別防衛監察の初期報告は、防衛省の内部部局と陸上幕僚監部それぞれ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15430057.html</guid>
+    </item>
+    <item>
+      <title>【速報】プーチン氏、一時停戦は「おおむね順守」</title>
+      <link>https://www.47news.jp/15430146.html</link>
+      <description>【キーウ共同】ロイター通信によると、ロシアのプーチン大統領は24日、ウクライナとの一時停戦 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15430146.html</guid>
     </item>
   </channel>
 </rss>
