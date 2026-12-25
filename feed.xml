@@ -8,24 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:11:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:56:52 +0000</lastBuildDate>
     <item>
       <title>韓鶴子総裁、二審も実刑 旧統一教会、懲役2年4月</title>
       <link>https://www.47news.jp/15428014.html</link>
       <description>【ソウル共同】韓国のソウル高裁は24日、尹錫悦前政権側に金品を贈ったとして政治資金法違反罪などに問われた世界平和統一家庭連合（旧統一教会）総裁の韓鶴子被告（83）の控訴審判決で、懲役2年とした一審判 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15428014.html</guid>
-    </item>
-    <item>
-      <title>【速報】日本企業幹部ら16人を入国禁止とロ外務省</title>
-      <link>https://www.47news.jp/15430366.html</link>
-      <description>【モスクワ共同】ロシア外務省は24日、ウクライナ侵攻開始後の日本政府による制裁の対抗措置として、日本企業幹部ら計16人のロシア入国を無期限で禁止すると発表した。無人機開発を手がける「テラドローン」（ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15430366.html</guid>
-    </item>
-    <item>
-      <title>メガスピード起訴へ シンガポール、収益移転罪</title>
-      <link>https://www.47news.jp/15430474.html</link>
-      <description>【バンコク共同】シンガポールのメディアは24日、検察当局が28日、犯罪収益の移転に関わる罪などで、米エヌビディアの半導体を中国に密輸した疑いがあるシンガポール拠点のデータセンター企業「メガスピード」 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15430474.html</guid>
     </item>
     <item>
       <title>ロシア、日本企業幹部入国禁止 無人機開発社長ら16人</title>
@@ -136,34 +124,46 @@
       <guid isPermaLink="false">https://www.47news.jp/15432681.html</guid>
     </item>
     <item>
-      <title>【速報】中部電、原子力本部長に静岡地域本部長</title>
-      <link>https://www.47news.jp/15433380.html</link>
-      <description>中部電力は25日、静岡地域本部長を務める植田光紀常務執行役員を2027年2月1日付で原子力本部長に充て ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15433380.html</guid>
+      <title>米サーバー大手、中国密輸関与か エヌビディア製の半導体</title>
+      <link>https://www.47news.jp/15434001.html</link>
+      <description>【ニューヨーク共同】米紙ニューヨーク・タイムズは24日、米半導体大手エヌビディア製半導体の中国への密輸に、取引先の米サーバー大手「スーパーマイクロ」の元幹部らが関与した疑いがあると報じた。米連邦検察 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434001.html</guid>
     </item>
     <item>
-      <title>【速報】通常国会へのサイバー法改正案提出検討</title>
-      <link>https://www.47news.jp/15433452.html</link>
-      <description>高市早苗首相は25日、サイバーセキュリティ戦略本部を官邸で開き、不正アクセス事案の急増を踏まえ、 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15433452.html</guid>
+      <title>米国防総省宗教局トップに任命 ヘグセス氏側近、差別や陰謀論も</title>
+      <link>https://www.47news.jp/15434008.html</link>
+      <description>【ワシントン共同】米国防総省は24日、9月に新設した「宗教局」の初代局長に、ヘグセス国防長官の側近ライアン・ヒギンズ氏を任命したと発表した。CNNテレビは、SNSで人種差別や同性愛嫌悪、陰謀論などを ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434008.html</guid>
     </item>
     <item>
-      <title>【速報】大阪メトロ、万博バスを1億円で処分へ</title>
-      <link>https://www.47news.jp/15433459.html</link>
-      <description>大阪メトロは25日、大阪・関西万博で不具合が相次ぎ、使用停止に追い込まれた電気自動車（EV）バスに関 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15433459.html</guid>
+      <title>【速報】東京の抹茶生産後押し、都が予算措置へ</title>
+      <link>https://www.47news.jp/15434420.html</link>
+      <description>東京都の小池百合子知事は25日、共同通信のインタビューに応じ、茶葉などを生産する農家が抹茶に転換を ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434420.html</guid>
     </item>
     <item>
-      <title>【速報】冬の大手ボーナス104万9991円で最高</title>
-      <link>https://www.47news.jp/15433550.html</link>
-      <description>経団連が25日発表した大手企業の冬の賞与・一時金（ボーナス）集計によると、平均妥結額は昨冬と比べ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15433550.html</guid>
+      <title>【速報】中道、来年分の政党交付金を受領せずと明言</title>
+      <link>https://www.47news.jp/15434425.html</link>
+      <description>中道の渡辺代表は会見で、来年分の政党交付 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434425.html</guid>
     </item>
     <item>
-      <title>【速報】岩手県の元企画理事、パワハラで停職4カ月</title>
-      <link>https://www.47news.jp/15433608.html</link>
-      <description>岩手県は25日、第三者委員会が15件のパワハラ行為を認定していた元県企画理事を停職4カ月の懲戒 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15433608.html</guid>
+      <title>【速報】昨年の全国の農業総産出額、過去最高</title>
+      <link>https://www.47news.jp/15434427.html</link>
+      <description>農林水産省は25日、2025年の全国の農業総産出額が前年比14.9％増の12兆385 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434427.html</guid>
+    </item>
+    <item>
+      <title>【速報】麻生グループ商社で従業員が3億円着服か</title>
+      <link>https://www.47news.jp/15434486.html</link>
+      <description>麻生グループの商社「麻生商事」の従業員が、約3億円を着服した疑いがあると、親会社が25日までに明らかにした。少なくとも2020年から、発注先の会社を利用して水増し請求する手法で資金を流出させていたと ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434486.html</guid>
+    </item>
+    <item>
+      <title>【速報】コメ5キロ2727円、2週ぶり値下がり</title>
+      <link>https://www.47news.jp/15434492.html</link>
+      <description>農林水産省は25日、全国約千店舗のスーパーで14～20日に販売したコメ5キロの平均価 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434492.html</guid>
     </item>
   </channel>
 </rss>
