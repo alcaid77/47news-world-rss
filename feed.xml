@@ -8,18 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:56:52 +0000</lastBuildDate>
-    <item>
-      <title>韓鶴子総裁、二審も実刑 旧統一教会、懲役2年4月</title>
-      <link>https://www.47news.jp/15428014.html</link>
-      <description>【ソウル共同】韓国のソウル高裁は24日、尹錫悦前政権側に金品を贈ったとして政治資金法違反罪などに問われた世界平和統一家庭連合（旧統一教会）総裁の韓鶴子被告（83）の控訴審判決で、懲役2年とした一審判 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15428014.html</guid>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 10:51:28 +0000</lastBuildDate>
     <item>
       <title>ロシア、日本企業幹部入国禁止 無人機開発社長ら16人</title>
       <link>https://www.47news.jp/15430556.html</link>
       <description>【モスクワ共同】ロシア外務省は24日、ウクライナ侵攻を受けて日本政府が発動した対ロ制裁への対抗措置として、新たに日本企業幹部ら16人のロシア入国を無期限で禁止すると発表した。無人機開発を手がける「テ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15430556.html</guid>
+    </item>
+    <item>
+      <title>韓鶴子総裁、二審も実刑 旧統一教会、懲役2年4月</title>
+      <link>https://www.47news.jp/15428014.html</link>
+      <description>【ソウル共同】韓国のソウル高裁は24日、尹錫悦前政権側に金品を贈ったとして政治資金法違反罪などに問われた世界平和統一家庭連合（旧統一教会）総裁の韓鶴子被告（83）の控訴審判決で、懲役2年とした一審判 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15428014.html</guid>
     </item>
     <item>
       <title>米、キューバ介入策検討 ルビオ氏ら軍事行動慎重か</title>
@@ -136,34 +136,40 @@
       <guid isPermaLink="false">https://www.47news.jp/15434008.html</guid>
     </item>
     <item>
-      <title>【速報】東京の抹茶生産後押し、都が予算措置へ</title>
-      <link>https://www.47news.jp/15434420.html</link>
-      <description>東京都の小池百合子知事は25日、共同通信のインタビューに応じ、茶葉などを生産する農家が抹茶に転換を ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15434420.html</guid>
+      <title>東京の抹茶生産後押し 小池知事、27年度予算に計上へ</title>
+      <link>https://www.47news.jp/15435219.html</link>
+      <description>東京都の小池百合子知事は25日、共同通信のインタビューに応じ、茶葉などを生産する農家が抹茶生産へ転換を図る際、品種の植え替え費用を支援する考えを明らかにした。関連経費を2027年度予算に盛り込む方針 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15435219.html</guid>
     </item>
     <item>
-      <title>【速報】中道、来年分の政党交付金を受領せずと明言</title>
-      <link>https://www.47news.jp/15434425.html</link>
-      <description>中道の渡辺代表は会見で、来年分の政党交付 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15434425.html</guid>
+      <title>【速報】責任は政治家一人一人が考えることと防衛相</title>
+      <link>https://www.47news.jp/15434865.html</link>
+      <description>小泉進次郎防衛相は記者会見で、最終報告が出たら責任を取るのかとの質問に対し「責任の取り方は政治家一人一人が考えることだと思う。課題から逃げるつもりはないし、責任を果たすべく向き合っていきたい」と述べ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434865.html</guid>
     </item>
     <item>
-      <title>【速報】昨年の全国の農業総産出額、過去最高</title>
-      <link>https://www.47news.jp/15434427.html</link>
-      <description>農林水産省は25日、2025年の全国の農業総産出額が前年比14.9％増の12兆385 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15434427.html</guid>
+      <title>【速報】いのち、天畠共同代表ら5人の離党認めず</title>
+      <link>https://www.47news.jp/15434876.html</link>
+      <description>いのちの党の高井崇志幹事長は25日の記者会見で、天畠大輔共同代表ら参院議員 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434876.html</guid>
     </item>
     <item>
-      <title>【速報】麻生グループ商社で従業員が3億円着服か</title>
-      <link>https://www.47news.jp/15434486.html</link>
-      <description>麻生グループの商社「麻生商事」の従業員が、約3億円を着服した疑いがあると、親会社が25日までに明らかにした。少なくとも2020年から、発注先の会社を利用して水増し請求する手法で資金を流出させていたと ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15434486.html</guid>
+      <title>【速報】長生炭鉱の安全な潜水調査難しいと厚労省</title>
+      <link>https://www.47news.jp/15434998.html</link>
+      <description>戦時中の事故で朝鮮人労働者らが犠牲になった山口県の海底にある長生炭鉱を巡り、厚生労働省は25日、遺骨収 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434998.html</guid>
     </item>
     <item>
-      <title>【速報】コメ5キロ2727円、2週ぶり値下がり</title>
-      <link>https://www.47news.jp/15434492.html</link>
-      <description>農林水産省は25日、全国約千店舗のスーパーで14～20日に販売したコメ5キロの平均価 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15434492.html</guid>
+      <title>【速報】陸上幕僚監部担当者が「イベント」に修正</title>
+      <link>https://www.47news.jp/15435253.html</link>
+      <description>防衛省防衛監察本部は25日、特別防衛監察の初期報告で、死亡した3尉が参加した私的「訓練」について、東北方面総監部からの「サバイバル、格闘などの訓練」との報告を、陸上幕僚監部担当者が「イベント」と修正 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15435253.html</guid>
+    </item>
+    <item>
+      <title>【速報】タモリさん、Mステの司会降板を発表</title>
+      <link>https://www.47news.jp/15435256.html</link>
+      <description>タレントのタモリさん（81）が25日、テレビ朝日系の音楽番組「ミュージックステ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15435256.html</guid>
     </item>
   </channel>
 </rss>
