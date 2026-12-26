@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:04:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:52:46 +0000</lastBuildDate>
     <item>
       <title>韓国で流行のヨーグルトアイス専門店、盛岡にオープン 北東北初「ヨーグルトワールド」</title>
       <link>https://www.47news.jp/15432293.html</link>
@@ -124,12 +124,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15437312.html</guid>
     </item>
     <item>
-      <title>【速報】遺族に寄り添うべきだったと福島県警本部長</title>
-      <link>https://www.47news.jp/15435842.html</link>
-      <description>福島県警の森末治本部長は25日、記者会見し、20代の男性巡査長がパワハラを受けて自殺した問題に関し「遺族に寄り添った丁寧な対応をすべきだった。警察庁から指導を受けたことも重く受け止めており、大変反省 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15435842.html</guid>
-    </item>
-    <item>
       <title>【速報】ホンダ、日産へ数％の出資検討</title>
       <link>https://www.47news.jp/15435881.html</link>
       <description>日産自動車から資本支援の要請を受けたホンダが、数％の出資を検討していることが25日分かった。ホンダとGSユアサが共同で手がける電気自動車電池工場に日産が投資し、電池の供給を受けることを条件とする案が ...</description>
@@ -152,6 +146,12 @@
       <link>https://www.47news.jp/15436749.html</link>
       <description>【キーウ、モスクワ共同】ロシアとウクライナによるクリスマスに合わせた48時間の一時停戦期間がモスクワ時間 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15436749.html</guid>
+    </item>
+    <item>
+      <title>【速報】京成押上線が一部区間で運転再開</title>
+      <link>https://www.47news.jp/15437534.html</link>
+      <description>京成電鉄は26日、脱線事故の影響で23日から見合わせていた押上線のうち青砥―八広間 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15437534.html</guid>
     </item>
   </channel>
 </rss>
