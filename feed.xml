@@ -8,18 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 07:01:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:50:10 +0000</lastBuildDate>
     <item>
-      <title>米国防総省宗教局トップに任命 ヘグセス氏側近、差別や陰謀論も</title>
-      <link>https://www.47news.jp/15434008.html</link>
-      <description>【ワシントン共同】米国防総省は24日、9月に新設した「宗教局」の初代局長に、ヘグセス国防長官の側近ライアン・ヒギンズ氏を任命したと発表した。CNNテレビは、SNSで人種差別や同性愛嫌悪、陰謀論などを ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15434008.html</guid>
-    </item>
-    <item>
-      <title>東京の抹茶生産後押し 小池知事、27年度予算に計上へ</title>
-      <link>https://www.47news.jp/15435219.html</link>
-      <description>東京都の小池百合子知事は25日、共同通信のインタビューに応じ、茶葉などを生産する農家が抹茶生産へ転換を図る際、品種の植え替え費用を支援する考えを明らかにした。関連経費を2027年度予算に盛り込む方針 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15435219.html</guid>
+      <title>米サーバー大手、中国密輸関与か エヌビディア製の半導体</title>
+      <link>https://www.47news.jp/15434001.html</link>
+      <description>【ニューヨーク共同】米紙ニューヨーク・タイムズは24日、米半導体大手エヌビディア製半導体の中国への密輸に、取引先の米サーバー大手「スーパーマイクロ」の元幹部らが関与した疑いがあると報じた。米連邦検察 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434001.html</guid>
     </item>
     <item>
       <title>【速報】フィンランド領空でロ巡航ミサイル撃墜か</title>
@@ -118,10 +112,16 @@
       <guid isPermaLink="false">https://www.47news.jp/15438811.html</guid>
     </item>
     <item>
-      <title>【速報】J1鹿島、練習拠点のクラブハウス移転断念</title>
-      <link>https://www.47news.jp/15438107.html</link>
-      <description>サッカーJ1鹿島アントラーズは26日、チームの練習拠点であるクラブハウスの移転を断念したと明らかにした。 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15438107.html</guid>
+      <title>毛沢東生誕日、故郷は厳重警戒 当局、体制批判に神経とがらす</title>
+      <link>https://www.47news.jp/15439110.html</link>
+      <description>【韶山共同】中国建国の父、毛沢東の生誕日である26日、例年多くの人が詰めかける故郷の湖南省韶山で、今年は毛の像がある広場での無許可の標語掲示やデモを禁じる規定が設けられ、厳重な警戒態勢が敷かれた。 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15439110.html</guid>
+    </item>
+    <item>
+      <title>ガザ支援、紙製の管使い仮設住宅 建築家・坂茂氏、能登でも実績</title>
+      <link>https://www.47news.jp/15439196.html</link>
+      <description>【パリ共同】能登半島をはじめ国内外で被災者や紛争避難民への支援活動を続ける建築家の坂茂氏（69）は、イスラエル軍の攻撃で壊滅的被害を受けたパレスチナ自治区ガザへの支援を希望していると共同通信の取材に ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15439196.html</guid>
     </item>
     <item>
       <title>【速報】京成押上線が一部区間で運転再開</title>
@@ -146,6 +146,12 @@
       <link>https://www.47news.jp/15438770.html</link>
       <description>京成電鉄は26日午後3時ごろ、脱線事故があった押上線の全線で運転を ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15438770.html</guid>
+    </item>
+    <item>
+      <title>【速報】不正取得ポイントで詐欺か中国籍9人逮捕</title>
+      <link>https://www.47news.jp/15438863.html</link>
+      <description>不正取得されたポイントを使いディスカウント店「ドン・キホーテ」で高級な酒などを買ったとして、警視庁は26日、詐欺などの疑いで、中国籍の男女9人を逮捕した。運営会社のシステムに不正アクセスがあったとい ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15438863.html</guid>
     </item>
   </channel>
 </rss>
