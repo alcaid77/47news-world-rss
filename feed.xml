@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:54:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:41:06 +0000</lastBuildDate>
     <item>
       <title>米サーバー大手、中国密輸関与か エヌビディア製の半導体</title>
       <link>https://www.47news.jp/15434001.html</link>
@@ -112,12 +112,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15439196.html</guid>
     </item>
     <item>
-      <title>クリスマス停戦終了で攻撃再開 キーウに弾道ミサイル、1人死亡</title>
-      <link>https://www.47news.jp/15438811.html</link>
-      <description>【キーウ、モスクワ共同】ロシアとウクライナのクリスマスに合わせた48時間の一時停戦期間がモスクワ時間26日午前0時1分（日本時間同6時1分）、終了した。ウクライナ首都キーウには弾道ミサイル攻撃があり ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15438811.html</guid>
-    </item>
-    <item>
       <title>中国、台湾東方で活動終了 海上取り締まり日比に対抗</title>
       <link>https://www.47news.jp/15439481.html</link>
       <description>【北京共同】中国交通運輸省は、台湾東方の海域で23日から行っていた海上交通の特別取り締まり活動を26日に終了した。中国国営通信新華社が報じた。日本とフィリピンが海洋境界の画定に向けた交渉開始で合意し ...</description>
@@ -136,10 +130,10 @@
       <guid isPermaLink="false">https://www.47news.jp/15439844.html</guid>
     </item>
     <item>
-      <title>【速報】新潟で男児意識不明、雪遊びの活動中か</title>
-      <link>https://www.47news.jp/15439587.html</link>
-      <description>新潟県警によると26日正午ごろ、雪遊びの課外活動で同県湯沢町を訪れていた幼稚園関係者から「3歳児がいなくなった」と110番があった。消防隊が午後2時20分ごろ、側溝内で意識不明の男児を発見。行方不明 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15439587.html</guid>
+      <title>クリスマス停戦終了で攻撃再開 キーウに弾道ミサイル、1人死亡</title>
+      <link>https://www.47news.jp/15438811.html</link>
+      <description>【キーウ、モスクワ共同】ロシアとウクライナのクリスマスに合わせた48時間の一時停戦期間がモスクワ時間26日午前0時1分（日本時間同6時1分）、終了した。ウクライナ首都キーウには弾道ミサイル攻撃があり ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15438811.html</guid>
     </item>
     <item>
       <title>【速報】大雪で日航と全日空計117便が欠航</title>
@@ -164,6 +158,12 @@
       <link>https://www.47news.jp/15439907.html</link>
       <description>新潟県警によると26日、同県湯沢町の側溝で意識不明の状態で見つかった男児の死 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15439907.html</guid>
+    </item>
+    <item>
+      <title>【速報】漫画家の日野日出志さん死去</title>
+      <link>https://www.47news.jp/15440196.html</link>
+      <description>ホラー作品を多数生み出した漫画家の日野日出志さんが21日午前6時8分、 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15440196.html</guid>
     </item>
   </channel>
 </rss>
