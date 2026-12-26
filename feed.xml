@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:41:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:43:41 +0000</lastBuildDate>
     <item>
       <title>米サーバー大手、中国密輸関与か エヌビディア製の半導体</title>
       <link>https://www.47news.jp/15434001.html</link>
@@ -136,12 +136,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15438811.html</guid>
     </item>
     <item>
-      <title>【速報】大雪で日航と全日空計117便が欠航</title>
-      <link>https://www.47news.jp/15439621.html</link>
-      <description>大雪のため、日航と全日空は26日午後3時までに計117便の欠航を ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15439621.html</guid>
-    </item>
-    <item>
       <title>【速報】日航と全日空の欠航、約2万4千人に影響</title>
       <link>https://www.47news.jp/15439899.html</link>
       <description>全日空は26日、大雪による欠航が計95便になり、約1万4700人に影響したと発表した。日航は109便が ...</description>
@@ -164,6 +158,12 @@
       <link>https://www.47news.jp/15440196.html</link>
       <description>ホラー作品を多数生み出した漫画家の日野日出志さんが21日午前6時8分、 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15440196.html</guid>
+    </item>
+    <item>
+      <title>【速報】今井記者「応援に心から感謝」と伝言</title>
+      <link>https://www.47news.jp/15440271.html</link>
+      <description>ロシア当局に拘束されている北海道新聞記者今井裕紀さんの解放を求める集会が26日、東京都内であり、妻のぞみさんのメッセージの中で、今井さんからの伝言として「応援に心から感謝しています」との言葉が紹介さ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15440271.html</guid>
     </item>
   </channel>
 </rss>
