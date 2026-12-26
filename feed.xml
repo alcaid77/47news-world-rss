@@ -8,24 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:50:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:41:28 +0000</lastBuildDate>
     <item>
       <title>米サーバー大手、中国密輸関与か エヌビディア製の半導体</title>
       <link>https://www.47news.jp/15434001.html</link>
       <description>【ニューヨーク共同】米紙ニューヨーク・タイムズは24日、米半導体大手エヌビディア製半導体の中国への密輸に、取引先の米サーバー大手「スーパーマイクロ」の元幹部らが関与した疑いがあると報じた。米連邦検察 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15434001.html</guid>
-    </item>
-    <item>
-      <title>【速報】フィンランド領空でロ巡航ミサイル撃墜か</title>
-      <link>https://www.47news.jp/15435590.html</link>
-      <description>【ロンドン共同】フィンランドのストゥブ大統領は25日、空軍が23日に領空内で撃墜した飛行体について、ロ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15435590.html</guid>
-    </item>
-    <item>
-      <title>ロシアの巡航ミサイルを撃墜か フィンランド空軍、領空内で</title>
-      <link>https://www.47news.jp/15435719.html</link>
-      <description>【ロンドン共同】フィンランドのストゥブ大統領は25日、空軍が23日に領空内で撃墜した飛行体について、爆発物を搭載したロシアの巡航ミサイルだった可能性が「非常に高い」と記者会見で明らかにした。フィンラ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15435719.html</guid>
     </item>
     <item>
       <title>中国の一部でクリスマス行事中止 西洋文化の浸透に警戒か、報道</title>
@@ -100,16 +88,22 @@
       <guid isPermaLink="false">https://www.47news.jp/15437312.html</guid>
     </item>
     <item>
+      <title>【速報】ウクライナ首都に複数の弾道ミサイル攻撃</title>
+      <link>https://www.47news.jp/15438552.html</link>
+      <description>【キーウ共同】ウクライナ空軍は26日、ロシアとの一時停戦期間終了の約1時間後から、首都キーウに複数の弾道ミサイルが飛来したと発表した。キーウ市当局などによると、インフラ施設や住宅が被害を受け、多数の ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15438552.html</guid>
+    </item>
+    <item>
+      <title>【速報】クリスマス一時停戦終了で攻撃とロ国防省</title>
+      <link>https://www.47news.jp/15438638.html</link>
+      <description>【モスクワ共同】ロシア国防省は26日、クリスマスに伴う一時停戦が終了したことに伴い、ウクライナの首 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15438638.html</guid>
+    </item>
+    <item>
       <title>米国、冬の嵐で停電や欠航相次ぐ クリスマス、強力な寒冷前線通過</title>
       <link>https://www.47news.jp/15436821.html</link>
       <description>【ニューヨーク共同】クリスマスを迎えた25日、米国各地では冬の嵐による荒天となった。倒木などによる停電が相次いだほか、全米の空港で航空便に欠航や遅れが出て、休日で移動する人たちの足に影響した。 平 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15436821.html</guid>
-    </item>
-    <item>
-      <title>ウクライナ首都に複数の弾道弾 Xマス停戦、終了1時間後から</title>
-      <link>https://www.47news.jp/15438811.html</link>
-      <description>【キーウ、モスクワ共同】ロシアとウクライナのクリスマスに合わせた48時間の一時停戦期間がモスクワ時間26日午前0時1分（日本時間同6時1分）、終了した。ウクライナ空軍によると、首都キーウには停戦期間 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15438811.html</guid>
     </item>
     <item>
       <title>毛沢東生誕日、故郷は厳重警戒 当局、体制批判に神経とがらす</title>
@@ -124,22 +118,22 @@
       <guid isPermaLink="false">https://www.47news.jp/15439196.html</guid>
     </item>
     <item>
-      <title>【速報】京成押上線が一部区間で運転再開</title>
-      <link>https://www.47news.jp/15437534.html</link>
-      <description>京成電鉄は26日、脱線事故の影響で24日から見合わせていた押上線の青砥―八広間で ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15437534.html</guid>
+      <title>クリスマス停戦終了で攻撃再開 キーウに弾道ミサイル、1人死亡</title>
+      <link>https://www.47news.jp/15438811.html</link>
+      <description>【キーウ、モスクワ共同】ロシアとウクライナのクリスマスに合わせた48時間の一時停戦期間がモスクワ時間26日午前0時1分（日本時間同6時1分）、終了した。ウクライナ首都キーウには弾道ミサイル攻撃があり ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15438811.html</guid>
     </item>
     <item>
-      <title>【速報】ウクライナ首都に複数の弾道ミサイル攻撃</title>
-      <link>https://www.47news.jp/15438552.html</link>
-      <description>【キーウ共同】ウクライナ空軍は26日、ロシアとの一時停戦期間終了の約1時間後から、首都キーウに複数の弾道ミサイルが飛来したと発表した。キーウ市当局などによると、インフラ施設や住宅が被害を受け、多数の ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15438552.html</guid>
+      <title>中国、台湾東方で活動終了 海上取り締まり日比に対抗</title>
+      <link>https://www.47news.jp/15439481.html</link>
+      <description>【北京共同】中国交通運輸省は、台湾東方の海域で23日から行っていた海上交通の特別取り締まり活動を26日に終了した。中国国営通信新華社が報じた。日本とフィリピンが海洋境界の画定に向けた交渉開始で合意し ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15439481.html</guid>
     </item>
     <item>
-      <title>【速報】クリスマス一時停戦終了で攻撃とロ国防省</title>
-      <link>https://www.47news.jp/15438638.html</link>
-      <description>【モスクワ共同】ロシア国防省は26日、クリスマスに伴う一時停戦が終了したことに伴い、ウクライナの首 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15438638.html</guid>
+      <title>インドネシア移転報道を否定 トルコのロシア製ミサイル</title>
+      <link>https://www.47news.jp/15439547.html</link>
+      <description>【ジャカルタ共同】ロイター通信は26日、トルコが第三国への移転を模索しているロシア製地対空ミサイルS400を巡り、インドネシア国防省が同国への移転計画を否定したと報じた。ロイター通信が24日、インド ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15439547.html</guid>
     </item>
     <item>
       <title>【速報】脱線事故の京成押上線、全線で運転再開</title>
@@ -152,6 +146,24 @@
       <link>https://www.47news.jp/15438863.html</link>
       <description>不正取得されたポイントを使いディスカウント店「ドン・キホーテ」で高級な酒などを買ったとして、警視庁は26日、詐欺などの疑いで、中国籍の男女9人を逮捕した。運営会社のシステムに不正アクセスがあったとい ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15438863.html</guid>
+    </item>
+    <item>
+      <title>【速報】列車運休で新千歳空港到着便受け入れ停止</title>
+      <link>https://www.47news.jp/15439478.html</link>
+      <description>新千歳空港を運営する北海道エアポートによると、26日の大雪で空港と札幌方面を結ぶ列車の運休が相次 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15439478.html</guid>
+    </item>
+    <item>
+      <title>【速報】新潟で男児意識不明、雪遊びの活動中か</title>
+      <link>https://www.47news.jp/15439587.html</link>
+      <description>新潟県警によると26日正午ごろ、雪遊びの課外活動で同県湯沢町を訪れていた幼稚園関係者から「3歳児がいなくなった」と110番があった。消防隊が午後2時20分ごろ、側溝内で意識不明の男児を発見。行方不明 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15439587.html</guid>
+    </item>
+    <item>
+      <title>【速報】大雪で日航と全日空計117便が欠航</title>
+      <link>https://www.47news.jp/15439621.html</link>
+      <description>大雪のため、日航と全日空は26日午後3時までに計117便の欠航を ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15439621.html</guid>
     </item>
   </channel>
 </rss>
