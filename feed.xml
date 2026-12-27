@@ -8,18 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:55:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:56:25 +0000</lastBuildDate>
     <item>
       <title>米サーバー大手、中国密輸関与か エヌビディア製の半導体</title>
       <link>https://www.47news.jp/15434001.html</link>
       <description>【ニューヨーク共同】米紙ニューヨーク・タイムズは24日、米半導体大手エヌビディア製半導体の中国への密輸に、取引先の米サーバー大手「スーパーマイクロ」の元幹部らが関与した疑いがあると報じた。米連邦検察 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15434001.html</guid>
-    </item>
-    <item>
-      <title>ローマ教皇、子どもらの苦難嘆く ウクライナやガザの平和祈る</title>
-      <link>https://www.47news.jp/15436454.html</link>
-      <description>【ローマ共同】ローマ教皇レオ14世は25日、ウクライナやパレスチナ自治区ガザで「子どもたちが暗闇の中で寒さに苦しんでいる」と嘆き、人間の「良心の覚醒」を呼びかけて平和の実現を祈った。バチカンのサンピ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15436454.html</guid>
     </item>
     <item>
       <title>AI時代にも人間らしさ尊重を 英国王がクリスマスメッセージ</title>
@@ -136,10 +130,10 @@
       <guid isPermaLink="false">https://www.47news.jp/15441066.html</guid>
     </item>
     <item>
-      <title>【速報】新潟の側溝で発見の男児死亡、横浜の3歳</title>
-      <link>https://www.47news.jp/15439907.html</link>
-      <description>新潟県警によると26日、同県湯沢町の側溝で意識不明の状態で見つかった男児の死 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15439907.html</guid>
+      <title>地下アイドルのプロデューサー、社会になじめぬ人の代弁者 国際通年企画「はたらく世界地図」（３４）中国編 オタク手がけるアイドル</title>
+      <link>https://www.47news.jp/15105189.html</link>
+      <description>中国湖南省の小さなライブハウス。趙北辰（ちょう・ほくしん）（３２）は舞台袖に集まった女性メンバーの背中をたたき、ステージに送り出した。緊張した表情から一転、笑顔が戻った彼女たちは歌とダ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15105189.html</guid>
     </item>
     <item>
       <title>【速報】漫画家の日野日出志さん死去</title>
@@ -164,6 +158,12 @@
       <link>https://www.47news.jp/15441410.html</link>
       <description>北海道岩内町の住宅火災で地元消防によると、焼 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15441410.html</guid>
+    </item>
+    <item>
+      <title>【速報】路線バスがマンション衝突で15人負傷、神戸</title>
+      <link>https://www.47news.jp/15441537.html</link>
+      <description>27日午前9時50分ごろ、神戸市垂水区の市道で「バスが路肩に突っ込み負傷者が複数発生している」と119番があった。兵庫県警や地元消防によると、バスがマンションの外壁に衝突し計15人が負傷した。いずれ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15441537.html</guid>
     </item>
   </channel>
 </rss>
