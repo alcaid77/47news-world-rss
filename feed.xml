@@ -8,7 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:04:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:55:46 +0000</lastBuildDate>
+    <item>
+      <title>米サーバー大手、中国密輸関与か エヌビディア製の半導体</title>
+      <link>https://www.47news.jp/15434001.html</link>
+      <description>【ニューヨーク共同】米紙ニューヨーク・タイムズは24日、米半導体大手エヌビディア製半導体の中国への密輸に、取引先の米サーバー大手「スーパーマイクロ」の元幹部らが関与した疑いがあると報じた。米連邦検察 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15434001.html</guid>
+    </item>
     <item>
       <title>ローマ教皇、子どもらの苦難嘆く ウクライナやガザの平和祈る</title>
       <link>https://www.47news.jp/15436454.html</link>
@@ -130,12 +136,6 @@
       <guid isPermaLink="false">https://www.47news.jp/15441066.html</guid>
     </item>
     <item>
-      <title>【速報】フィギュア女子は中井が初の日本一</title>
-      <link>https://www.47news.jp/15439902.html</link>
-      <description>フィギュアスケートの全日本選手権は26日、大阪府の東和薬品ラクタブドームで行われ、女子は18歳の中井亜美（TOKIOインカラミ）が初優勝し世界選手権代表に決まった。住吉りをん（オリエンタルバイオ）が ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15439902.html</guid>
-    </item>
-    <item>
       <title>【速報】新潟の側溝で発見の男児死亡、横浜の3歳</title>
       <link>https://www.47news.jp/15439907.html</link>
       <description>新潟県警によると26日、同県湯沢町の側溝で意識不明の状態で見つかった男児の死 ...</description>
@@ -158,6 +158,12 @@
       <link>https://www.47news.jp/15441033.html</link>
       <description>北海道警によると、27日午前1時ごろ、北海道岩内町万代の住宅で火災が発生した。消防によると、「逃げ遅れ ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15441033.html</guid>
+    </item>
+    <item>
+      <title>【速報】北海道岩内町の火災で2遺体発見</title>
+      <link>https://www.47news.jp/15441410.html</link>
+      <description>北海道岩内町の住宅火災で地元消防によると、焼 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15441410.html</guid>
     </item>
   </channel>
 </rss>
