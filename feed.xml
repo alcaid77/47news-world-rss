@@ -8,114 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:08:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:44:47 +0000</lastBuildDate>
     <item>
-      <title>韓国大学入試に見直し議論 導入30年、「AI時代へ」</title>
-      <link>https://www.47news.jp/15441957.html</link>
-      <description>【ソウル共同】韓国で人工知能（AI）搭載のスマートグラスなどを悪用したカンニングの発覚をきっかけに、日本の共通テストに当たる大学修学能力試験（修能）の見直し議論が起きている。激しい学歴社会の韓国で「 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15441957.html</guid>
-    </item>
-    <item>
-      <title>【速報】イスラエルのデモで約100人逮捕と報道</title>
-      <link>https://www.47news.jp/15442368.html</link>
-      <description>【エルサレム共同】イスラエルメディアは27日、商都テルアビブで26日夜に行われたアイゼンコット新政権 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15442368.html</guid>
-    </item>
-    <item>
-      <title>韓国、中高生も弾劾反対で行進 最高裁長官の訴追に抗議拡大</title>
-      <link>https://www.47news.jp/15442814.html</link>
-      <description>【ソウル共同】韓国で、李在明政権の革新系与党「共に民主党」が主導したチョ喜大最高裁長官の弾劾訴追に反対する中高生らが27日、ソウルの国会周辺を行進し、三権分立の原則を脅かすとして抗議の声を上げた。2 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15442814.html</guid>
-    </item>
-    <item>
-      <title>【速報】浅田真央さんら指導のタラソワさんが死去</title>
-      <link>https://www.47news.jp/15443244.html</link>
-      <description>【モスクワ共同】タス通信は27日、フィギュアスケート元世界女王の浅田真央さんや荒川静香さんらを指導 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443244.html</guid>
-    </item>
-    <item>
-      <title>【速報】ウクライナ、ロ領内の工場を弾道弾で攻撃</title>
-      <link>https://www.47news.jp/15443395.html</link>
-      <description>【キーウ共同】ウクライナのゼレンスキー大統領は27日、ロシア西部ブリャンスク州のミサイル部品の製造工場をウクライナ製の弾道ミサイルで攻撃したと発表した。国産の弾道ミサイルがロシア領内の軍事目標に命中 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443395.html</guid>
-    </item>
-    <item>
-      <title>カリブ海諸国が仲介意欲 米キューバ緊張巡り声明</title>
-      <link>https://www.47news.jp/15443652.html</link>
-      <description>【ワシントン共同】カリブ海諸国の地域共同体、カリブ共同体（カリコム）は27日、米キューバ両政府の同意を得た上で仲介役を務めることに意欲を示した。声明で、緊張の緩和や軍事衝突の回避、キューバの経済・社 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443652.html</guid>
-    </item>
-    <item>
-      <title>【速報】米、イランに直接協議提案</title>
-      <link>https://www.47news.jp/15443743.html</link>
-      <description>【ワシントン共同】米ニュースサイト、アクシオスは27日、バンス副大統領とベセント ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443743.html</guid>
-    </item>
-    <item>
-      <title>【速報】イラン、米側提案に「まだ返答していない」</title>
-      <link>https://www.47news.jp/15443749.html</link>
-      <description>【ワシントン共同】イラン高官は米東部時間27日、ロイター通信に米国側が今月初めに直接協議を求 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443749.html</guid>
-    </item>
-    <item>
-      <title>【速報】セルビア大統領選で大学教授が勝利宣言</title>
-      <link>https://www.47news.jp/15443753.html</link>
-      <description>【ベオグラード共同】旧ユーゴスラビアのセルビアで27日、大統領選が実施され、10月の議会選で勝利した学生主導の新興政治勢力「学生リスト」の候補で、ベオグラード大化学部教授のラドミル・サイチッチ氏が勝 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443753.html</guid>
-    </item>
-    <item>
-      <title>セルビア大統領に大学教授 学生主導の新興政治勢力の候補</title>
-      <link>https://www.47news.jp/15443810.html</link>
-      <description>【ベオグラード共同】旧ユーゴスラビアのセルビアで27日、大統領選が実施された。選挙管理当局によると、10月の議会選で勝利して政権交代を決めた学生主導の新興政治勢力「学生リスト」の候補で、ベオグラード ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443810.html</guid>
-    </item>
-    <item>
-      <title>米、イランに直接協議を提案 戦闘再燃回避へ、返答なく</title>
-      <link>https://www.47news.jp/15443808.html</link>
-      <description>【ワシントン共同】米国とイランの戦闘終結に向けた交渉が行き詰まる中、ニュースサイト、アクシオスは27日、バンス副大統領とベセント財務長官が5日付の書簡でイラン側に直接協議を提案したと報じた。戦闘再燃 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443808.html</guid>
-    </item>
-    <item>
-      <title>駐エチオピア大使を呼び戻し スーダン、越境攻撃受け</title>
-      <link>https://www.47news.jp/15443824.html</link>
-      <description>【カイロ共同】スーダン政府は27日、駐エチオピア大使を協議のため呼び戻したと発表した。ロイター通信が報じた。スーダン国軍によると、国軍と対立する準軍事組織、即応支援部隊（RSF）が25日にエチオピア ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443824.html</guid>
+      <title>米大統領「キューバ解放の機会」 無人機を問題視、議員は攻撃反対</title>
+      <link>https://www.47news.jp/15443614.html</link>
+      <description>【ワシントン共同】米政府が反米的なキューバ指導部への対応方針を検討する中、トランプ米大統領は27日、FOXニュースの電話取材に「われわれにはキューバを解放する機会がある」と述べた。脅威になり得る無人 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15443614.html</guid>
     </item>
     <item>
       <title>ロシア領にウクライナ製弾道弾 長距離攻撃の応酬再開</title>
       <link>https://www.47news.jp/15443599.html</link>
       <description>【キーウ、モスクワ共同】ウクライナのゼレンスキー大統領は27日、ロシア西部ブリャンスク州のミサイル部品製造工場をウクライナ製の弾道ミサイルで攻撃したと発表した。国産の弾道ミサイルがロシア領内の軍事目 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15443599.html</guid>
-    </item>
-    <item>
-      <title>イスラエル、軍事圧力を継続 地域不安定化とハマス幹部</title>
-      <link>https://www.47news.jp/15443825.html</link>
-      <description>【エルサレム共同】イスラエルはアイゼンコット新政権発足後もパレスチナ自治区ガザやレバノンを攻撃し、軍事圧力を継続している。26日には親イラン民兵組織ヒズボラの軍事トップを標的に首都ベイルート近郊を攻 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443825.html</guid>
-    </item>
-    <item>
-      <title>【速報】「キューバ解放の機会」とトランプ米大統領</title>
-      <link>https://www.47news.jp/15444079.html</link>
-      <description>【ワシントン共同】トランプ米大統領は27日、FOXニュースの電話取材に「われわれにはキュ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15444079.html</guid>
-    </item>
-    <item>
-      <title>イエメン南部で民間人18人死亡 サウジが攻撃とフーシ派</title>
-      <link>https://www.47news.jp/15444083.html</link>
-      <description>【カイロ共同】イエメンの親イラン武装組織フーシ派系のメディアは27日、サウジアラビア主導の連合軍の攻撃により、イエメン南部タイズの市場で民間人18人が死亡、20人以上が負傷したと伝えた。一方、イエメ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15444083.html</guid>
-    </item>
-    <item>
-      <title>金正恩体制への忠誠宣誓 憲法記念日で党幹部ら</title>
-      <link>https://www.47news.jp/15444102.html</link>
-      <description>【北京共同】北朝鮮メディアは28日、同国の憲法記念日の27日に平壌議事堂で国旗の掲揚式や、国威発揚に貢献した今年の功労者を激励する式典が開かれ、金正恩朝鮮労働党総書記が出席したと報じた。国旗掲揚式に ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15444102.html</guid>
-    </item>
-    <item>
-      <title>米大統領「キューバ解放の機会」 無人機を問題視、議員は攻撃反対</title>
-      <link>https://www.47news.jp/15443614.html</link>
-      <description>【ワシントン共同】米政府が反米的なキューバ指導部への対応方針を検討する中、トランプ米大統領は27日、FOXニュースの電話取材に「われわれにはキューバを解放する機会がある」と述べた。脅威になり得る無人 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15443614.html</guid>
     </item>
     <item>
       <title>ロシア服役のブラジル選手帰国 相互に引き渡し</title>
@@ -130,34 +34,142 @@
       <guid isPermaLink="false">https://www.47news.jp/15444562.html</guid>
     </item>
     <item>
-      <title>【速報】死刑執行は2人</title>
-      <link>https://www.47news.jp/15444358.html</link>
-      <description>関係者によると、死刑執行は植松聖 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15444358.html</guid>
+      <title>セルビア大統領に大学教授 学生主導の新興政治勢力の候補</title>
+      <link>https://www.47news.jp/15443810.html</link>
+      <description>【ベオグラード共同】旧ユーゴスラビアのセルビアで27日、大統領選が実施された。選挙管理当局によると、10月の議会選で勝利して政権交代を決めた学生主導の新興政治勢力「学生リスト」の候補で、ベオグラード ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15443810.html</guid>
     </item>
     <item>
-      <title>【速報】相模原殺傷事件、植松聖死刑囚の刑執行</title>
-      <link>https://www.47news.jp/15444386.html</link>
-      <description>相模原市の知的障害者施設「津久井やまゆり園」で2016年、入所者ら45人が殺傷された事件で、殺人などの罪で死刑判決が確定した元職員植松聖死刑囚（36）の刑が28日午前、執行された。関係者への取材で分 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15444386.html</guid>
+      <title>半導体規制法で共和党議員に警告 ホワイトハウス、台湾攻撃招くと</title>
+      <link>https://www.47news.jp/15445261.html</link>
+      <description>【ワシントン共同】米ニュースサイトのアクシオスは27日、先端半導体の輸出規制を強化する包括法案を巡り、ホワイトハウスが最近、法案は中国の台湾攻撃が「避けられない」事態を招くと共和党議員に警告したと報 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15445261.html</guid>
     </item>
     <item>
-      <title>【速報】刑執行もう1人は西山省三死刑囚</title>
-      <link>https://www.47news.jp/15444503.html</link>
-      <description>28日午前に死刑が執行されたもう1人は、強盗殺人事件で服役、仮釈放中の1992年、広島県福山市で女性を殺害し預金通帳を奪ったとして再び強盗殺人罪などで死刑が確定した西山省三死刑囚。関係者が明らかにし ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15444503.html</guid>
+      <title>【速報】バングラデシュ前首相がインド国境に到着</title>
+      <link>https://www.47news.jp/15446176.html</link>
+      <description>【バンコク共同】インドのメディアによると、2024年の政変でインドに逃れたバングラデシュのハシナ前首相が28日、帰国のためインド東部のバングラデシュとの国境周辺に到着した。実際に入国できるかどうかは ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446176.html</guid>
     </item>
     <item>
-      <title>【速報】文科相辞任、遅きに失したと国民代表</title>
-      <link>https://www.47news.jp/15444593.html</link>
-      <description>国民民主党の玉木雄一郎代表は28日、自身のX（旧ツイッター）で、辞任表明した関芳弘文部科学相について「遅 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15444593.html</guid>
+      <title>【速報】キューバ攻撃と米大統領</title>
+      <link>https://www.47news.jp/15446393.html</link>
+      <description>国内外約100の拠点を軸に、世界情勢から地域の話題まで、旬のニュースを的確に、いち早くお届けします。</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446393.html</guid>
     </item>
     <item>
-      <title>【速報】植松死刑囚は再審請求中</title>
-      <link>https://www.47news.jp/15444630.html</link>
-      <description>植松聖死刑囚の弁護人によると、死刑囚 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15444630.html</guid>
+      <title>【速報】キューバ攻撃とトランプ米大統領</title>
+      <link>https://www.47news.jp/15446396.html</link>
+      <description>【ワシントン共同】トランプ米大統領は28日、米軍がキューバに対し ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446396.html</guid>
+    </item>
+    <item>
+      <title>【速報】キューバ攻撃は無人機破壊のためと米大統領</title>
+      <link>https://www.47news.jp/15446466.html</link>
+      <description>【ワシントン共同】トランプ米大統領は28日、米軍によるキューバ攻撃について、キュー ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446466.html</guid>
+    </item>
+    <item>
+      <title>【速報】キューバ攻撃「完全に成功」とトランプ氏</title>
+      <link>https://www.47news.jp/15446538.html</link>
+      <description>【ワシントン共同】トランプ米大統領は28日、キューバ攻撃が「完全に成功した」 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446538.html</guid>
+    </item>
+    <item>
+      <title>【速報】「作戦は限定的」と米当局者</title>
+      <link>https://www.47news.jp/15446542.html</link>
+      <description>【ワシントン共同】米CBSテレビは28日、米軍によるキューバ攻撃について、2人 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446542.html</guid>
+    </item>
+    <item>
+      <title>【速報】キューバ政権の存続許さずと米大統領</title>
+      <link>https://www.47news.jp/15446543.html</link>
+      <description>【ワシントン共同】トランプ米大統領は、キューバの政権について「過去も現在も残忍な独 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446543.html</guid>
+    </item>
+    <item>
+      <title>【速報】キューバが報復すれば強力な攻撃と米大統領</title>
+      <link>https://www.47news.jp/15446544.html</link>
+      <description>【ワシントン共同】トランプ米大統領は28日、キューバが米国に報復した場合には ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446544.html</guid>
+    </item>
+    <item>
+      <title>【速報】キューバ首都の軍事施設破壊とトランプ氏</title>
+      <link>https://www.47news.jp/15446666.html</link>
+      <description>【ワシントン共同】トランプ米大統領は28日、キューバ攻撃で首 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446666.html</guid>
+    </item>
+    <item>
+      <title>【速報】F35で攻撃と米国防長官</title>
+      <link>https://www.47news.jp/15446669.html</link>
+      <description>【ワシントン共同】ヘグセス米国防長官は28日、キューバ攻撃は南方軍が指揮し、米国製の最新鋭 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446669.html</guid>
+    </item>
+    <item>
+      <title>【速報】キューバの無人機計画「脅威」と米国務長官</title>
+      <link>https://www.47news.jp/15446677.html</link>
+      <description>【ワシントン共同】ルビオ米国務長官は28日「キューバ政権が開発した無人機計画は、米国の国家安全保障上 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446677.html</guid>
+    </item>
+    <item>
+      <title>【速報】キューバが「秘密裏に」無人機調達と米主張</title>
+      <link>https://www.47news.jp/15446735.html</link>
+      <description>【ワシントン共同】ヘグセス米国防長官は28日、キューバが「秘密裏に」攻撃用無人機の調達や保管、試験をしてきたと主張した。「米国は自国沿岸や本土の射程圏内に、こうした兵器があるのを許容しない」とした。</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446735.html</guid>
+    </item>
+    <item>
+      <title>中国、AI法案審議入り 産業発展と安全管理両立</title>
+      <link>https://www.47news.jp/15446763.html</link>
+      <description>【北京共同】中国の全国人民代表大会（全人代）常務委員会の会議が28日、北京で開かれ「人工知能（AI）法」案が審議入りした。国営通信新華社が伝えた。米国と激しい開発競争を繰り広げる中、包括的な法制定で ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446763.html</guid>
+    </item>
+    <item>
+      <title>【速報】キューバ首都で数回爆発音</title>
+      <link>https://www.47news.jp/15446849.html</link>
+      <description>【ハバナ共同】キューバの首都ハバナで28日未明、米 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446849.html</guid>
+    </item>
+    <item>
+      <title>【速報】バングラデシュ前首相、帰国できず</title>
+      <link>https://www.47news.jp/15446938.html</link>
+      <description>【バンコク共同】インドメディアによると、バングラデシュのハシナ前首相は28日、政変で逃れた ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446938.html</guid>
+    </item>
+    <item>
+      <title>米軍、キューバに精密攻撃 トランプ氏「完全に成功」</title>
+      <link>https://www.47news.jp/15446400.html</link>
+      <description>【ワシントン共同】トランプ米大統領は28日、米軍がキューバに対して精密攻撃を実施したとSNSで発表した。キューバが製造、試験を進める攻撃用無人機やミサイルを排除するのが目的で「完全に成功した」と主張 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446400.html</guid>
+    </item>
+    <item>
+      <title>【速報】追加攻撃「考えず」とトランプ氏</title>
+      <link>https://www.47news.jp/15446939.html</link>
+      <description>【ワシントン共同】トランプ米大統領は28日、ウォールストリート・ジャーナル紙に対し、キューバが ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446939.html</guid>
+    </item>
+    <item>
+      <title>【速報】キューバに地上部隊投入せずとトランプ氏</title>
+      <link>https://www.47news.jp/15446940.html</link>
+      <description>【ワシントン共同】米紙ニューヨーク・タイムズは28日、トランプ大統領 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446940.html</guid>
+    </item>
+    <item>
+      <title>【速報】日イスラエル首相が電話会談</title>
+      <link>https://www.47news.jp/15446987.html</link>
+      <description>高市早苗首相は28日、イスラエルのアイゼンコット首相と電話会談した。イスラエルの新 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446987.html</guid>
+    </item>
+    <item>
+      <title>【速報】「重責に緊張感」と文科相就任の高階氏</title>
+      <link>https://www.47news.jp/15446992.html</link>
+      <description>文部科学相に就任した高階恵美子氏は28日、就任記者会見で「文科相の重責を担うことに ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446992.html</guid>
+    </item>
+    <item>
+      <title>【速報】関氏は「丁寧に説明していた」と高階氏</title>
+      <link>https://www.47news.jp/15446993.html</link>
+      <description>高階氏は就任記者会見で、文部科学相を辞任した関芳弘氏に関し「国会や会見の場 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15446993.html</guid>
     </item>
   </channel>
 </rss>
